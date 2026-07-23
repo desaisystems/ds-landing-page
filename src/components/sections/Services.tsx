@@ -82,39 +82,54 @@ export default function Services() {
             const Icon = service.icon;
 
             return (
-              <div
-                key={service.title}
-                className="group rounded-2xl border border-gray-200 bg-white p-p-6 sm:p-8 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--ds-systems)] hover:shadow-xl"
-              >
-                <div
-                  className="inline-flex rounded-xl p-3 transition-colors"
-                  style={{
-                    backgroundColor: "rgba(1,75,184,0.08)",
-                  }}
-                >
-                  <Icon size={28} style={{ color: "var(--ds-systems)" }} />
-                </div>
+<div
+  key={service.title}
+  className="
+    group
+    flex h-full flex-col
+    rounded-2xl
+    border border-gray-200
+    bg-white
+    p-6
+    transition-all
+    duration-300
+    hover:border-[var(--ds-systems)]
+    hover:shadow-xl
+    sm:p-8
+  "
+>
+  <div
+    className="inline-flex w-fit rounded-xl p-3"
+    style={{
+      backgroundColor: "rgba(1,75,184,0.08)",
+    }}
+  >
+    <Icon
+      className="h-6 w-6 sm:h-7 sm:w-7"
+      style={{ color: "var(--ds-systems)" }}
+    />
+  </div>
 
-                <h3
-                  className="mt-6 text-xl font-bold"
-                  style={{ color: "var(--ds-desai)" }}
-                >
-                  {service.title}
-                </h3>
+  <h3
+    className="mt-5 text-xl font-bold sm:text-2xl"
+    style={{ color: "var(--ds-desai)" }}
+  >
+    {service.title}
+  </h3>
 
-                <p className="mt-3 leading-7 text-gray-600">
-                  {service.description}
-                </p>
+  <p className="mt-3 flex-1 text-sm leading-7 text-gray-600 sm:text-base">
+    {service.description}
+  </p>
 
-                <Link
-                  href="/services"
-                  className="mt-6 inline-flex items-center gap-2 font-semibold transition group-hover:gap-3"
-                  style={{ color: "var(--ds-systems)" }}
-                >
-                  Learn More
-                  <ArrowRight size={18} />
-                </Link>
-              </div>
+  <Link
+    href="/services"
+    className="mt-6 inline-flex items-center gap-2 font-semibold transition-all duration-300 group-hover:gap-3"
+    style={{ color: "var(--ds-systems)" }}
+  >
+    Learn More
+    <ArrowRight className="h-4 w-4" />
+  </Link>
+</div>
             );
           })}
         </div>
