@@ -3,7 +3,6 @@ import Container from "@/components/layout/Container";
 import { Button } from "@/components/ui/Button";
 import {
   Mail,
-  Phone,
   MapPin,
   Clock3,
   MessageCircleMore,
@@ -21,13 +20,6 @@ const contactDetails = [
     href: "mailto:hello@desaisystems.com",
     description: siteCopy["components_contact_ContactInfo"]["property_description_003"],
     icon: Mail,
-  },
-  {
-    title: siteCopy["components_contact_ContactInfo"]["property_title_004"],
-    value: siteCopy["components_contact_ContactInfo"]["property_value_005"],
-    href: "tel:+918160026509",
-    description: siteCopy["components_contact_ContactInfo"]["property_description_006"],
-    icon: Phone,
   },
   {
     title: siteCopy["components_contact_ContactInfo"]["property_title_007"],
@@ -73,7 +65,7 @@ export default function ContactInfo() {
             {siteCopy["components_contact_ContactInfo"]["text_015"]}</p>
         </div>
 
-        <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {contactDetails.map((item) => {
             const Icon = item.icon;
 
@@ -143,10 +135,6 @@ export default function ContactInfo() {
                 <span>{siteCopy["components_contact_ContactInfo"]["text_019"]}</span>
               </div>
 
-              <div className="flex items-center gap-3">
-                <Phone size={20} />
-                <span>{siteCopy["components_contact_ContactInfo"]["text_020"]}</span>
-              </div>
             </div>
 
             <div className="flex items-center justify-start lg:justify-end">

@@ -27,6 +27,23 @@ export const metadata: Metadata = {
 };
 
 export default function BlogTagsPage() {
+  const tagsSchema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${url}/#webpage`,
+    url,
+    name: title,
+    description,
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: blogTags.map((tag, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: tag.name,
+        url: `${siteUrl}/blog/tag/${tag.slug}`,
+      })),
+    },
+  };
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -44,6 +61,10 @@ export default function BlogTagsPage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(tagsSchema) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

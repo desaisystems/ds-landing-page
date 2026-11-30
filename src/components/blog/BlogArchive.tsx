@@ -24,6 +24,24 @@ export default function BlogArchive({
   archiveName,
 }: BlogArchiveProps) {
   const archiveUrl = `/blog/${archiveType}/${archiveName}`;
+  const collectionSchema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `https://desaisystems.com${archiveUrl}/#webpage`,
+    url: `https://desaisystems.com${archiveUrl}`,
+    name: title,
+    description,
+    isPartOf: { "@id": "https://desaisystems.com/blog/#blog" },
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: posts.map((post, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: post.title,
+        url: `https://desaisystems.com/blog/${post.slug}`,
+      })),
+    },
+  };
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -46,6 +64,12 @@ export default function BlogArchive({
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(collectionSchema),
+        }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

@@ -6,6 +6,7 @@ import { getIndustry, industries } from "@/data/industries";
 import { services } from "@/data/services";
 import { siteCopy } from "@/data/content/shared";
 import { createSocialMetadata } from "@/lib/seo";
+import { createFaqPageSchema } from "@/lib/structured-data";
 
 const siteUrl = "https://desaisystems.com";
 type IndustryPageProps = {
@@ -69,6 +70,7 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
     provider: { "@id": `${siteUrl}/#organization` },
     areaServed: siteCopy["app_layout"]["list_area_served"],
   };
+  const faqSchema = createFaqPageSchema(industry.faqs);
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -94,6 +96,10 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <IndustryDetail industry={industry} relatedServices={relatedServices} />
     </>

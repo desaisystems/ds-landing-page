@@ -6,8 +6,6 @@ export const siteCopy = {
     "text_004": "Contact Information",
     "text_005": "Email",
     "text_006": "hello@desaisystems.com",
-    "text_007": "Phone",
-    "text_008": "+91 81600 26509",
     "text_009": "Location",
     "text_010": "India",
     "text_011": "Website",
@@ -102,7 +100,7 @@ export const siteCopy = {
   },
   "components_privacy_InformationCollected": {
     "property_title_001": "Personal Information",
-    "property_description_002": "Information such as your name, company name, email address, phone number, and other contact details that you voluntarily provide.",
+    "property_description_002": "Information such as your name, company name, email address, and other details that you voluntarily provide.",
     "property_title_003": "Contact Details",
     "property_description_004": "Information submitted through our contact forms, consultation requests, support inquiries, or email communications.",
     "property_title_005": "Business Information",
@@ -170,7 +168,7 @@ export const siteCopy = {
     "text_011": "Privacy Policy Details",
     "text_012": "Privacy Policy of Desai Systems covering information collection, cookies, analytics, data protection, GDPR compliance, user rights, software development services, web development services, mobile app development, AI solutions, cloud services, and digital consulting.",
 
-    "list_001": ["We may collect personal information such as your name, email address, phone number, company name, and any project details you submit through our contact forms.","We also collect non-personal information including browser type, device information, IP address, pages visited, referral source, and website usage analytics to improve our services."],
+    "list_001": ["We may collect personal information such as your name, email address, company name, and project details you submit through our contact forms.","We also collect non-personal information including browser type, device information, IP address, pages visited, referral source, and website usage analytics to improve our services."],
     "list_002": ["To respond to your inquiries and provide software development, web development, mobile application development, AI solutions, cloud services, UI/UX design, and consulting services.","To communicate regarding projects, proposals, support requests, and updates.","To improve our website, services, security, and user experience.","To comply with applicable legal obligations."],
     "list_003": ["Our website may use cookies and analytics technologies to improve functionality and understand visitor behavior.","Cookies help us remember preferences, measure website performance, and enhance your browsing experience.","You may disable cookies through your browser settings, although certain website features may not function properly."],
     "list_004": ["Desai Systems does not sell, rent, or trade your personal information.","Information may be shared only with trusted third-party providers that help us operate our website or deliver our services, subject to confidentiality obligations.","We may disclose information if required by law or to protect our legal rights."],

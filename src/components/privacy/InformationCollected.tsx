@@ -2,7 +2,7 @@ import Container from "@/components/layout/Container";
 import {
   User,
   Mail,
-  Phone,
+  MessageSquareText,
   Building2,
   Globe,
   FileText,
@@ -39,7 +39,7 @@ const information = [
     title: siteCopy["components_privacy_InformationCollected"]["property_title_009"],
     description:
       siteCopy["components_privacy_InformationCollected"]["property_description_010"],
-    icon: Phone,
+    icon: MessageSquareText,
   },
   {
     title: siteCopy["components_privacy_InformationCollected"]["property_title_011"],

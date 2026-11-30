@@ -72,20 +72,37 @@ export const metadata: Metadata = {
 
   icons: {
     icon: [
-      { url: siteAssets.brand.favicon, sizes: "any" },
       {
         url: siteAssets.brand.favicon32,
         type: "image/png",
         sizes: "32x32",
+        media: "(prefers-color-scheme: light)",
       },
       {
         url: siteAssets.brand.favicon16,
         type: "image/png",
         sizes: "16x16",
+        media: "(prefers-color-scheme: light)",
+      },
+      {
+        url: siteAssets.brand.faviconDark32,
+        type: "image/png",
+        sizes: "32x32",
+        media: "(prefers-color-scheme: dark)",
+      },
+      {
+        url: siteAssets.brand.faviconDark16,
+        type: "image/png",
+        sizes: "16x16",
+        media: "(prefers-color-scheme: dark)",
+      },
+      {
+        url: siteAssets.brand.favicon,
+        sizes: "any",
+        media: "(prefers-color-scheme: light)",
       },
     ],
     apple: siteAssets.brand.appleTouchIcon,
-    shortcut: siteAssets.brand.favicon,
   },
 
   // Add these after verifying ownership
@@ -133,7 +150,6 @@ const organizationSchema = {
 
   contactPoint: {
     "@type": "ContactPoint",
-    telephone: siteCopy["app_layout"]["property_contact_telephone"],
     email: siteCopy["app_layout"]["property_contact_email"],
     contactType: siteCopy["app_layout"]["property_contact_type"],
     areaServed: siteCopy["app_layout"]["list_contact_areas"],

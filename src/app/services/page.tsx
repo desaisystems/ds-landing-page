@@ -12,11 +12,37 @@ import FAQ from "@/components/services/FAQ";
 import CTA from "@/components/services/CTA";
 import Footer from "@/components/sections/Footer";
 import { services } from "@/data/services";
-import { siteAssets } from "@/data/assets";
 import { siteCopy } from "@/data/content/services";
+import { createFaqPageSchema } from "@/lib/structured-data";
 
 
 const url = "https://desaisystems.com/services";
+const servicesFaqSchema = createFaqPageSchema([
+  {
+    question: siteCopy["components_services_FAQ"]["property_question_001"],
+    answer: siteCopy["components_services_FAQ"]["property_answer_002"],
+  },
+  {
+    question: siteCopy["components_services_FAQ"]["property_question_003"],
+    answer: siteCopy["components_services_FAQ"]["property_answer_004"],
+  },
+  {
+    question: siteCopy["components_services_FAQ"]["property_question_005"],
+    answer: siteCopy["components_services_FAQ"]["property_answer_006"],
+  },
+  {
+    question: siteCopy["components_services_FAQ"]["property_question_007"],
+    answer: siteCopy["components_services_FAQ"]["property_answer_008"],
+  },
+  {
+    question: siteCopy["components_services_FAQ"]["property_question_009"],
+    answer: siteCopy["components_services_FAQ"]["property_answer_010"],
+  },
+  {
+    question: siteCopy["components_services_FAQ"]["property_question_011"],
+    answer: siteCopy["components_services_FAQ"]["property_answer_012"],
+  },
+]);
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://desaisystems.com"),
@@ -64,11 +90,6 @@ export const metadata: Metadata = {
     url,
   }),
 
-  icons: {
-    icon: siteAssets.brand.favicon,
-    shortcut: siteAssets.brand.favicon,
-    apple: siteAssets.brand.appleTouchIcon,
-  },
 };
 
 const servicesPageSchema = {
@@ -153,6 +174,11 @@ export default function ServicesPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(breadcrumbSchema),
         }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesFaqSchema) }}
       />
 
       <main>

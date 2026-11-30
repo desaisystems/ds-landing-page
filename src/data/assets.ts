@@ -8,6 +8,8 @@ export const siteAssets = {
     favicon: "/favicon.ico",
     favicon16: "/favicon-16x16.png",
     favicon32: "/favicon-32x32.png",
+    faviconDark16: "/favicon-dark-16x16.png",
+    faviconDark32: "/favicon-dark-32x32.png",
     appleTouchIcon: "/apple-touch-icon.png",
   },
   services: {

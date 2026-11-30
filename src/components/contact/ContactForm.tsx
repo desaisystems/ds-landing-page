@@ -22,7 +22,6 @@ export default function ContactForm() {
     name: siteCopy["components_contact_ContactForm"]["property_name_001"],
     company: "",
     email: "",
-    phone: "",
     message: siteCopy["components_contact_ContactForm"]["property_message_002"],
   });
 
@@ -48,7 +47,6 @@ export default function ContactForm() {
           name: form.name,
           company: form.company,
           email: form.email,
-          phone: form.phone,
           service,
           budget,
           message: form.message,
@@ -65,7 +63,6 @@ export default function ContactForm() {
         name: siteCopy["components_contact_ContactForm"]["property_name_003"],
         company: "",
         email: "",
-        phone: "",
         message: siteCopy["components_contact_ContactForm"]["property_message_004"],
       });
 
@@ -153,19 +150,6 @@ export default function ContactForm() {
                 value={form.email}
                 onChange={handleChange}
                 placeholder={siteCopy["components_contact_ContactForm"]["attribute_013"]}
-                className="block w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:border-[var(--ds-systems)]"
-              />
-            </div>
-
-            <div>
-              <label className="mb-2 block font-semibold">{siteCopy["components_contact_ContactForm"]["text_014"]}</label>
-
-              <input
-                name="phone"
-                type="tel"
-                value={form.phone}
-                onChange={handleChange}
-                placeholder={siteCopy["components_contact_ContactForm"]["attribute_015"]}
                 className="block w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:border-[var(--ds-systems)]"
               />
             </div>

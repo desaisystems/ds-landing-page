@@ -31,7 +31,6 @@ export const siteCopy = {
     "text_014": "Contact",
     "text_015": "India",
     "text_016": "hello@desaisystems.com",
-    "text_017": "+91 81600 26509",
     "text_018": "Mon – Sat • 9:00 AM – 6:00 PM",
     "text_019": "© ",
     "text_020": "Desai Systems. All rights reserved.",
@@ -101,7 +100,6 @@ export const siteCopy = {
     "list_contact_areas": ["India", "Worldwide"],
     "property_contact_type": "customer service",
     "property_contact_email": "hello@desaisystems.com",
-    "property_contact_telephone": "+91-81600-26509",
     "property_language": "English",
     "list_knows_about": [
       "Custom software development",

@@ -11,6 +11,34 @@ import FAQ from "@/components/sections/FAQ";
 import CTA from "@/components/sections/CTA";
 import Footer from "@/components/sections/Footer";
 import { siteCopy } from "@/data/content/home";
+import { createFaqPageSchema } from "@/lib/structured-data";
+
+const homepageFaqSchema = createFaqPageSchema([
+  {
+    question: siteCopy["components_sections_FAQ"]["property_question_001"],
+    answer: siteCopy["components_sections_FAQ"]["property_answer_002"],
+  },
+  {
+    question: siteCopy["components_sections_FAQ"]["property_question_003"],
+    answer: siteCopy["components_sections_FAQ"]["property_answer_004"],
+  },
+  {
+    question: siteCopy["components_sections_FAQ"]["property_question_005"],
+    answer: siteCopy["components_sections_FAQ"]["property_answer_006"],
+  },
+  {
+    question: siteCopy["components_sections_FAQ"]["property_question_007"],
+    answer: siteCopy["components_sections_FAQ"]["property_answer_008"],
+  },
+  {
+    question: siteCopy["components_sections_FAQ"]["property_question_009"],
+    answer: siteCopy["components_sections_FAQ"]["property_answer_010"],
+  },
+  {
+    question: siteCopy["components_sections_FAQ"]["property_question_011"],
+    answer: siteCopy["components_sections_FAQ"]["property_answer_012"],
+  },
+]);
 
 
 export const metadata: Metadata = {
@@ -32,17 +60,23 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   return (
-    <main>
-      <Hero/>
-      <Services/>
-      <WhyChooseUs/>
-      <Process/>
-      <Industries/>
-      <FeaturedProjects/>
-      <Technologies/>
-      <FAQ/>
-      <CTA/>
-      <Footer/>
-    </main>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageFaqSchema) }}
+      />
+      <main>
+        <Hero/>
+        <Services/>
+        <WhyChooseUs/>
+        <Process/>
+        <Industries/>
+        <FeaturedProjects/>
+        <Technologies/>
+        <FAQ/>
+        <CTA/>
+        <Footer/>
+      </main>
+    </>
   );
 }

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { createSocialMetadata } from "@/lib/seo";
-import { siteAssets } from "@/data/assets";
 
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import Hero from "@/components/terms/Hero";
@@ -62,11 +61,6 @@ export const metadata: Metadata = {
     url,
   }),
 
-  icons: {
-    icon: siteAssets.brand.favicon,
-    shortcut: siteAssets.brand.favicon,
-    apple: siteAssets.brand.appleTouchIcon,
-  },
 };
 
 const termsPageSchema = {

@@ -9,6 +9,7 @@ import Footer from "@/components/sections/Footer";
 import { ButtonLink } from "@/components/ui/Button";
 import { services } from "@/data/services";
 import { createSocialMetadata } from "@/lib/seo";
+import { createFaqPageSchema } from "@/lib/structured-data";
 import { siteCopy } from "@/data/content/shared";
 
 
@@ -81,6 +82,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
     },
     areaServed: siteCopy["app_layout"]["list_area_served"],
   };
+  const faqSchema = createFaqPageSchema(service.faqs);
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -118,6 +120,10 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(breadcrumbSchema),
         }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
       <main>

@@ -65,11 +65,6 @@ export const metadata: Metadata = {
     url,
   }),
 
-  icons: {
-    icon: siteAssets.brand.favicon,
-    shortcut: siteAssets.brand.favicon,
-    apple: siteAssets.brand.appleTouchIcon,
-  },
 };
 
 const careersPageSchema = {

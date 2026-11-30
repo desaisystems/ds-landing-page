@@ -3,7 +3,6 @@ import Container from "@/components/layout/Container";
 import { ButtonLink } from "@/components/ui/Button";
 import {
   Mail,
-  Phone,
   Globe,
   MapPin,
   ArrowRight,
@@ -61,22 +60,6 @@ export default function ContactSection() {
                     className="text-gray-600 hover:text-[var(--ds-systems)]"
                   >
                     {siteCopy["components_privacy_ContactSection"]["text_006"]}</Link>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4">
-                <Phone
-                  className="mt-1"
-                  size={22}
-                  style={{ color: "var(--ds-systems)" }}
-                />
-                <div>
-                  <p className="font-semibold">{siteCopy["components_privacy_ContactSection"]["text_007"]}</p>
-                  <Link
-                    href="tel:+918160026509"
-                    className="text-gray-600 hover:text-[var(--ds-systems)]"
-                  >
-                    {siteCopy["components_privacy_ContactSection"]["text_008"]}</Link>
                 </div>
               </div>
 

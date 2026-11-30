@@ -6,6 +6,7 @@ import Container from "@/components/layout/Container";
 import Footer from "@/components/sections/Footer";
 import { blogTopics, getPostsForTopic } from "@/data/blog";
 import { createSocialMetadata } from "@/lib/seo";
+import { siteOrigin } from "@/data/assets";
 import { siteCopy } from "@/data/content/blog";
 
 
@@ -27,6 +28,23 @@ export const metadata: Metadata = {
 };
 
 export default function BlogTopicsPage() {
+  const topicsSchema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${url}/#webpage`,
+    url,
+    name: title,
+    description,
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: blogTopics.map((topic, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: topic.name,
+        url: `${siteOrigin}/blog/topic/${topic.slug}`,
+      })),
+    },
+  };
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -44,6 +62,10 @@ export default function BlogTopicsPage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(topicsSchema) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

@@ -61,11 +61,6 @@ export const metadata: Metadata = {
     url: "https://desaisystems.com/about",
   }),
 
-  icons: {
-    icon: siteAssets.brand.favicon,
-    shortcut: siteAssets.brand.favicon,
-    apple: siteAssets.brand.appleTouchIcon,
-  },
 };
 
 const organizationSchema = {

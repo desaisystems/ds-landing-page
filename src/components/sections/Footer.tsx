@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Container from "@/components/layout/Container";
 import Logo from "@/components/layout/Logo";
-import { Globe, Mail, Phone, MapPin, Clock3, ArrowUpRight } from "lucide-react";
+import { Globe, Mail, MapPin, Clock3, ArrowUpRight } from "lucide-react";
 
 import { FaLinkedin, FaInstagram, FaFacebook } from "react-icons/fa6";
 import { siteCopy } from "@/data/content/shared";
@@ -112,12 +112,6 @@ export default function Footer() {
                   className="hover:text-white"
                 >
                   {siteCopy["components_sections_Footer"]["text_016"]}</Link>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <Phone size={18} className="mt-1 hover:text-white" />
-                <Link href="tel:+918160026509" className="hover:text-white">
-                  {siteCopy["components_sections_Footer"]["text_017"]}</Link>
               </div>
 
               <div className="flex items-start gap-3">
