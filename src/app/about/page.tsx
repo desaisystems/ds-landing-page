@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import { siteAssets, siteOrigin } from "@/data/assets";
+import { createSocialMetadata } from "@/lib/seo";
 
+import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import Hero from "@/components/about/Hero";
 import Story from "@/components/about/Story";
 import MissionVision from "@/components/about/MissionVision";
@@ -9,43 +12,30 @@ import Industries from "@/components/about/Industries";
 import FAQ from "@/components/about/FAQ";
 import CTA from "@/components/about/CTA";
 import Footer from "@/components/sections/Footer";
+import { siteCopy } from "@/data/content/about";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://desaisystems.com"),
 
-  title: "About Desai Systems | Custom Software Development Company",
+  title: siteCopy["app_about_page"]["property_title_001"],
 
   description:
-    "Learn about Desai Systems, a custom software development company specializing in web applications, mobile apps, AI solutions, SaaS platforms, cloud software, enterprise applications, UI/UX design, and digital transformation.",
+    siteCopy["app_about_page"]["property_description_002"],
 
-  keywords: [
-    "Desai Systems",
-    "About Desai Systems",
-    "Software Development Company",
-    "Custom Software Development",
-    "Web Development Company",
-    "Mobile App Development",
-    "AI Development Company",
-    "Cloud Solutions",
-    "Enterprise Software",
-    "SaaS Development",
-    "UI UX Design",
-    "Software Consulting",
-    "Digital Transformation",
-  ],
+  keywords: [...siteCopy["app_about_page"]["list_keywords"]],
 
   authors: [
     {
-      name: "Desai Systems",
+      name: siteCopy["app_about_page"]["property_name_003"],
       url: "https://desaisystems.com",
     },
   ],
 
-  creator: "Desai Systems",
+  creator: siteCopy["app_about_page"]["property_name_003"],
 
-  publisher: "Desai Systems",
+  publisher: siteCopy["app_about_page"]["property_name_003"],
 
-  category: "Technology",
+  category: siteCopy["app_about_page"]["property_category"],
 
   alternates: {
     canonical: "https://desaisystems.com/about",
@@ -64,41 +54,17 @@ export const metadata: Metadata = {
     },
   },
 
-  openGraph: {
-    type: "website",
-    locale: "en_US",
+  ...createSocialMetadata({
+    title: siteCopy["app_about_page"]["property_title_004"],
+    description:
+      siteCopy["app_about_page"]["property_description_005"],
     url: "https://desaisystems.com/about",
-    title: "About Desai Systems | Custom Software Development Company",
-    description:
-      "Discover our story, mission, vision, values, development process, industries we serve, and why businesses trust Desai Systems.",
-
-    siteName: "Desai Systems",
-
-    images: [
-      {
-        url: "/images/og/about-og.jpg",
-        width: 1200,
-        height: 630,
-        alt: "About Desai Systems",
-      },
-    ],
-  },
-
-  twitter: {
-    card: "summary_large_image",
-    title: "About Desai Systems | Desai Systems",
-    description:
-      "Building world-class web, mobile, AI, SaaS and enterprise software solutions.",
-
-    creator: "@desaisystems",
-
-    images: ["/images/og/about-og.jpg"],
-  },
+  }),
 
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: siteAssets.brand.favicon,
+    shortcut: siteAssets.brand.favicon,
+    apple: siteAssets.brand.appleTouchIcon,
   },
 };
 
@@ -108,28 +74,28 @@ const organizationSchema = {
 
   "@id": "https://desaisystems.com/#organization",
 
-  name: "Desai Systems",
+  name: siteCopy["app_about_page"]["property_name_006"],
 
   url: "https://desaisystems.com",
 
   logo: {
     "@type": "ImageObject",
-    url: "https://desaisystems.com/images/ds_logo.png",
+    url: `${siteOrigin}${siteAssets.brand.logo}`,
   },
 
-  image: "https://desaisystems.com/images/ds_logo.png",
+  image: `${siteOrigin}${siteAssets.brand.logo}`,
 
   description:
-    "Desai Systems is a custom software development company delivering web development, mobile applications, AI solutions, cloud software, SaaS products, enterprise software, UI/UX design, and software consulting services.",
+    siteCopy["app_about_page"]["property_description_007"],
 
   foundingLocation: {
     "@type": "Place",
-    name: "India",
+    name: siteCopy["app_about_page"]["property_name_008"],
   },
 
   areaServed: {
     "@type": "Place",
-    name: "Worldwide",
+    name: siteCopy["app_about_page"]["property_name_009"],
   },
 
   sameAs: [
@@ -147,10 +113,10 @@ const aboutPageSchema = {
 
   url: "https://desaisystems.com/about",
 
-  name: "About Desai Systems",
+  name: siteCopy["app_about_page"]["property_name_010"],
 
   description:
-    "Learn about Desai Systems, our mission, vision, values, development process, and the industries we serve.",
+    siteCopy["app_about_page"]["property_description_011"],
 
   isPartOf: {
     "@type": "WebSite",
@@ -170,13 +136,13 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 1,
-      name: "Home",
+      name: siteCopy["app_about_page"]["property_name_012"],
       item: "https://desaisystems.com",
     },
     {
       "@type": "ListItem",
       position: 2,
-      name: "About",
+      name: siteCopy["app_about_page"]["property_name_013"],
       item: "https://desaisystems.com/about",
     },
   ],
@@ -207,6 +173,7 @@ export default function AboutPage() {
       />
 
       <main>
+        <Breadcrumbs items={[{ label: siteCopy["app_about_page"]["property_label_014"], href: "/" }, { label: siteCopy["app_about_page"]["property_label_015"] }]} />
         <Hero />
         <Story />
         <MissionVision />

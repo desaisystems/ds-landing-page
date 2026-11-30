@@ -1,74 +1,9 @@
+import Image from "next/image";
 import Link from "next/link";
 import Container from "@/components/layout/Container";
-import {
-  Globe,
-  Smartphone,
-  Cloud,
-  Palette,
-  BrainCircuit,
-  LayoutTemplate,
-  ShoppingCart,
-  Building2,
-  Boxes,
-  ArrowRight,
-} from "lucide-react";
+import { services } from "@/data/services";
+import { siteCopy } from "@/data/content/services";
 
-const services = [
-  {
-    title: "Web Development",
-    description:
-      "High-performance, responsive websites and web applications built using modern technologies for startups, businesses, and enterprises.",
-    icon: Globe,
-  },
-  {
-    title: "Mobile App Development",
-    description:
-      "Native and cross-platform Android and iOS applications designed for performance, scalability, and exceptional user experiences.",
-    icon: Smartphone,
-  },
-  {
-    title: "Cloud Solutions",
-    description:
-      "Cloud-native infrastructure, migration, deployment, DevOps, and scalable hosting solutions for modern businesses.",
-    icon: Cloud,
-  },
-  {
-    title: "UI/UX Design",
-    description:
-      "User-centered interface and experience design that improves usability, engagement, accessibility, and conversion rates.",
-    icon: Palette,
-  },
-  {
-    title: "AI & Machine Learning",
-    description:
-      "Intelligent automation, AI-powered applications, chatbots, recommendation systems, and machine learning solutions.",
-    icon: BrainCircuit,
-  },
-  {
-    title: "CMS Development",
-    description:
-      "Flexible content management systems that empower businesses to manage websites efficiently without technical expertise.",
-    icon: LayoutTemplate,
-  },
-  {
-    title: "E-Commerce Development",
-    description:
-      "Secure online stores with payment integration, inventory management, order processing, and seamless shopping experiences.",
-    icon: ShoppingCart,
-  },
-  {
-    title: "CRM & ERP Solutions",
-    description:
-      "Custom CRM and ERP software to streamline operations, customer management, sales, finance, and business workflows.",
-    icon: Building2,
-  },
-  {
-    title: "SaaS Product Development",
-    description:
-      "End-to-end SaaS application development with scalable architecture, subscription management, and cloud deployment.",
-    icon: Boxes,
-  },
-];
 
 export default function ServicesGrid() {
   return (
@@ -85,23 +20,17 @@ export default function ServicesGrid() {
               color: "var(--ds-systems)",
             }}
           >
-            Our Expertise
-          </span>
+            {siteCopy["components_services_ServicesGrid"]["text_001"]}</span>
 
           <h2
             id="services-grid-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Comprehensive Software Development Services
-          </h2>
+            {siteCopy["components_services_ServicesGrid"]["text_002"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Whether you're launching a startup, scaling your business, or
-            modernizing enterprise systems, Desai Systems delivers reliable,
-            scalable, and future-ready digital solutions tailored to your
-            business goals.
-          </p>
+            {siteCopy["components_services_ServicesGrid"]["text_003"]}</p>
         </div>
 
         <div className="mt-14 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
@@ -109,46 +38,52 @@ export default function ServicesGrid() {
             const Icon = service.icon;
 
             return (
-              <div
+              <Link
                 key={service.title}
-                className="group rounded-3xl border border-gray-200 bg-white p-8 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--ds-systems)] hover:shadow-xl"
+                href={`/services/${service.slug}`}
+                className="group overflow-hidden rounded-3xl border border-gray-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-[var(--ds-systems)] hover:shadow-xl"
               >
-                <div
-                  className="inline-flex rounded-2xl p-4"
-                  style={{
-                    backgroundColor: "rgba(1,75,184,0.08)",
-                  }}
-                >
-                  <Icon
-                    size={32}
-                    style={{ color: "var(--ds-systems)" }}
+                <div className="relative aspect-[16/9] overflow-hidden bg-blue-50">
+                  <Image
+                    src={service.image}
+                    alt={service.imageAlt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                    className="object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                   />
                 </div>
 
-                <h3
-                  className="mt-6 text-2xl font-bold"
-                  style={{ color: "var(--ds-desai)" }}
-                >
-                  {service.title}
-                </h3>
+                <div className="p-7 sm:p-8">
+                  <span
+                    className="inline-flex rounded-2xl p-3"
+                    style={{ backgroundColor: "rgba(1,75,184,0.08)" }}
+                  >
+                    <Icon size={28} style={{ color: "var(--ds-systems)" }} />
+                  </span>
 
-                <p className="mt-4 leading-7 text-gray-600">
-                  {service.description}
-                </p>
+                  <h3
+                    className="mt-5 text-2xl font-bold"
+                    style={{ color: "var(--ds-desai)" }}
+                  >
+                    {service.title}
+                  </h3>
 
-               
-              </div>
+                  <p className="mt-4 leading-7 text-gray-600">
+                    {service.summary}
+                  </p>
+
+                  <span className="mt-6 inline-flex font-semibold text-[var(--ds-systems)]">
+                    {siteCopy["components_services_ServicesGrid"]["text_004"]}<span className="ml-2" aria-hidden="true">
+                      {siteCopy["components_services_ServicesGrid"]["text_005"]}</span>
+                  </span>
+                </div>
+              </Link>
             );
           })}
         </div>
 
         <div className="sr-only">
-          Desai Systems offers web development, mobile application development,
-          cloud solutions, UI UX design, AI and machine learning, CMS
-          development, e-commerce development, CRM ERP software, SaaS product
-          development, enterprise software development, and custom software
-          engineering services.
-        </div>
+          {siteCopy["components_services_ServicesGrid"]["text_006"]}</div>
       </Container>
     </section>
   );

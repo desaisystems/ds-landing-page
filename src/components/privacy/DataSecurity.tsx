@@ -7,42 +7,44 @@ import {
   UserCheck,
   KeyRound,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/privacy";
+
 
 const securityMeasures = [
   {
-    title: "Secure Infrastructure",
+    title: siteCopy["components_privacy_DataSecurity"]["property_title_001"],
     description:
-      "We use secure servers, modern hosting environments, and trusted cloud infrastructure to help protect your information.",
+      siteCopy["components_privacy_DataSecurity"]["property_description_002"],
     icon: Server,
   },
   {
-    title: "Data Encryption",
+    title: siteCopy["components_privacy_DataSecurity"]["property_title_003"],
     description:
-      "Sensitive information is protected using industry-standard encryption technologies during transmission and, where applicable, while stored.",
+      siteCopy["components_privacy_DataSecurity"]["property_description_004"],
     icon: Lock,
   },
   {
-    title: "Access Control",
+    title: siteCopy["components_privacy_DataSecurity"]["property_title_005"],
     description:
-      "Only authorized personnel with a legitimate business need can access personal information, following strict internal security policies.",
+      siteCopy["components_privacy_DataSecurity"]["property_description_006"],
     icon: UserCheck,
   },
   {
-    title: "Database Protection",
+    title: siteCopy["components_privacy_DataSecurity"]["property_title_007"],
     description:
-      "Our databases are protected using security best practices, regular updates, monitoring, and restricted access controls.",
+      siteCopy["components_privacy_DataSecurity"]["property_description_008"],
     icon: Database,
   },
   {
-    title: "Security Monitoring",
+    title: siteCopy["components_privacy_DataSecurity"]["property_title_009"],
     description:
-      "We continuously monitor our systems for suspicious activities, vulnerabilities, and potential security threats.",
+      siteCopy["components_privacy_DataSecurity"]["property_description_010"],
     icon: ShieldCheck,
   },
   {
-    title: "Authentication & Credentials",
+    title: siteCopy["components_privacy_DataSecurity"]["property_title_011"],
     description:
-      "Strong authentication mechanisms and secure credential management help prevent unauthorized access to our systems.",
+      siteCopy["components_privacy_DataSecurity"]["property_description_012"],
     icon: KeyRound,
   },
 ];
@@ -62,24 +64,17 @@ export default function DataSecurity() {
               color: "var(--ds-systems)",
             }}
           >
-            Data Security
-          </span>
+            {siteCopy["components_privacy_DataSecurity"]["text_013"]}</span>
 
           <h2
             id="data-security-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            How We Protect Your Information
-          </h2>
+            {siteCopy["components_privacy_DataSecurity"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            At Desai Systems, protecting your personal and business information
-            is one of our highest priorities. We implement appropriate
-            administrative, technical, and organizational security measures to
-            safeguard the information you share with us against unauthorized
-            access, disclosure, alteration, or destruction.
-          </p>
+            {siteCopy["components_privacy_DataSecurity"]["text_015"]}</p>
         </div>
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -123,25 +118,15 @@ export default function DataSecurity() {
             className="text-2xl font-bold"
             style={{ color: "var(--ds-desai)" }}
           >
-            Our Security Commitment
-          </h3>
+            {siteCopy["components_privacy_DataSecurity"]["text_016"]}</h3>
 
           <p className="mt-5 leading-8 text-gray-600">
-            While no method of electronic storage or internet transmission can
-            guarantee absolute security, Desai Systems continuously improves its
-            security practices to reduce risks and protect your information
-            using industry-recognized standards, secure technologies, and
-            regular system maintenance.
-          </p>
+            {siteCopy["components_privacy_DataSecurity"]["text_017"]}</p>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Learn how Desai Systems protects customer information through secure
-          servers, encrypted data transmission, access controls, database
-          security, authentication, cybersecurity best practices, software
-          security, cloud security, and information protection measures.
-        </div>
+          {siteCopy["components_privacy_DataSecurity"]["text_018"]}</div>
       </Container>
     </section>
   );

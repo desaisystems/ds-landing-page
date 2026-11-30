@@ -1,6 +1,8 @@
-import Link from "next/link";
 import Container from "@/components/layout/Container";
+import { ButtonLink } from "@/components/ui/Button";
 import { ArrowRight, BriefcaseBusiness } from "lucide-react";
+import { siteCopy } from "@/data/content/careers";
+
 
 export default function OpenPositions() {
   return (
@@ -18,22 +20,17 @@ export default function OpenPositions() {
               color: "var(--ds-systems)",
             }}
           >
-            Careers
-          </span>
+            {siteCopy["components_careers_OpenPositions"]["text_001"]}</span>
 
           <h2
             id="open-positions-heading"
             className="mt-4 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Current Career Opportunities
-          </h2>
+            {siteCopy["components_careers_OpenPositions"]["text_002"]}</h2>
 
           <p className="mx-auto mt-5 max-w-3xl text-lg leading-8 text-gray-600">
-            We're always looking for talented software developers, designers,
-            AI engineers, and technology enthusiasts. While we don't have any
-            active openings at the moment, we'd love to hear from you.
-          </p>
+            {siteCopy["components_careers_OpenPositions"]["text_003"]}</p>
         </div>
 
         <div className="mx-auto mt-12 max-w-3xl rounded-3xl border border-gray-200 bg-blue-50 p-10 text-center shadow-sm">
@@ -53,41 +50,26 @@ export default function OpenPositions() {
             className="mt-6 text-2xl font-bold"
             style={{ color: "var(--ds-desai)" }}
           >
-            No Current Openings
-          </h3>
+            {siteCopy["components_careers_OpenPositions"]["text_004"]}</h3>
 
           <p className="mt-4 leading-8 text-gray-600">
-            We don't have any active job openings right now. However, we're
-            continuously growing and regularly hire talented professionals for
-            software development, web development, mobile app development, AI,
-            UI/UX design, DevOps, QA, and other technology roles.
-          </p>
+            {siteCopy["components_careers_OpenPositions"]["text_005"]}</p>
 
           <p className="mt-4 leading-8 text-gray-600">
-            If you're passionate about building innovative digital products,
-            feel free to send us your resume. We'll keep your profile on file
-            and reach out when a suitable opportunity becomes available.
-          </p>
+            {siteCopy["components_careers_OpenPositions"]["text_006"]}</p>
 
-          <Link
+          <ButtonLink
             href="/contact"
-            className="mt-8 inline-flex items-center gap-2 rounded-xl px-6 py-3 font-semibold text-white transition hover:opacity-90"
-            style={{ backgroundColor: "var(--ds-systems)" }}
+            className="mt-8"
+            size="sm"
           >
-            Submit Your Resume
-            <ArrowRight size={18} />
-          </Link>
+            {siteCopy["components_careers_OpenPositions"]["text_007"]}<ArrowRight size={18} />
+          </ButtonLink>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Careers at Desai Systems. Currently there are no open software
-          developer jobs. We welcome resumes from frontend developers, backend
-          developers, full-stack developers, Flutter developers, React
-          developers, Node.js developers, AI engineers, DevOps engineers,
-          UI/UX designers, QA engineers, and software professionals interested
-          in future career opportunities.
-        </div>
+          {siteCopy["components_careers_OpenPositions"]["text_008"]}</div>
       </Container>
     </section>
   );

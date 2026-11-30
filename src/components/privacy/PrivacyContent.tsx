@@ -1,76 +1,47 @@
 import Container from "@/components/layout/Container";
+import { siteCopy } from "@/data/content/privacy";
+
 
 const sections = [
   {
-    title: "1. Information We Collect",
-    content: [
-      "We may collect personal information such as your name, email address, phone number, company name, and any project details you submit through our contact forms.",
-      "We also collect non-personal information including browser type, device information, IP address, pages visited, referral source, and website usage analytics to improve our services.",
-    ],
+    title: siteCopy["components_privacy_PrivacyContent"]["property_title_001"],
+    content: siteCopy["components_privacy_PrivacyContent"]["list_001"],
   },
   {
-    title: "2. How We Use Your Information",
-    content: [
-      "To respond to your inquiries and provide software development, web development, mobile application development, AI solutions, cloud services, UI/UX design, and consulting services.",
-      "To communicate regarding projects, proposals, support requests, and updates.",
-      "To improve our website, services, security, and user experience.",
-      "To comply with applicable legal obligations.",
-    ],
+    title: siteCopy["components_privacy_PrivacyContent"]["property_title_002"],
+    content: siteCopy["components_privacy_PrivacyContent"]["list_002"],
   },
   {
-    title: "3. Cookies & Analytics",
-    content: [
-      "Our website may use cookies and analytics technologies to improve functionality and understand visitor behavior.",
-      "Cookies help us remember preferences, measure website performance, and enhance your browsing experience.",
-      "You may disable cookies through your browser settings, although certain website features may not function properly.",
-    ],
+    title: siteCopy["components_privacy_PrivacyContent"]["property_title_003"],
+    content: siteCopy["components_privacy_PrivacyContent"]["list_003"],
   },
   {
-    title: "4. Data Sharing",
-    content: [
-      "Desai Systems does not sell, rent, or trade your personal information.",
-      "Information may be shared only with trusted third-party providers that help us operate our website or deliver our services, subject to confidentiality obligations.",
-      "We may disclose information if required by law or to protect our legal rights.",
-    ],
+    title: siteCopy["components_privacy_PrivacyContent"]["property_title_004"],
+    content: siteCopy["components_privacy_PrivacyContent"]["list_004"],
   },
   {
-    title: "5. Data Security",
-    content: [
-      "We implement appropriate technical and organizational security measures to protect your information against unauthorized access, alteration, disclosure, or destruction.",
-      "While we strive to use commercially acceptable methods, no method of internet transmission or electronic storage is completely secure.",
-    ],
+    title: siteCopy["components_privacy_PrivacyContent"]["property_title_005"],
+    content: siteCopy["components_privacy_PrivacyContent"]["list_005"],
   },
   {
-    title: "6. Data Retention",
-    content: [
-      "We retain your information only for as long as necessary to fulfill the purposes outlined in this Privacy Policy or to comply with legal requirements.",
-    ],
+    title: siteCopy["components_privacy_PrivacyContent"]["property_title_006"],
+    content: siteCopy["components_privacy_PrivacyContent"]["list_006"],
   },
   {
-    title: "7. Your Rights",
-    content: [
-      "Depending on your jurisdiction, you may have the right to access, update, correct, or delete your personal information.",
-      "You may also object to certain processing activities or request a copy of your stored data.",
-      "To exercise these rights, please contact us using the details provided below.",
-    ],
+    title: siteCopy["components_privacy_PrivacyContent"]["property_title_007"],
+    content: siteCopy["components_privacy_PrivacyContent"]["list_007"],
   },
   {
-    title: "8. Third-Party Links",
-    content: [
-      "Our website may contain links to third-party websites. We are not responsible for the privacy practices or content of external websites.",
-    ],
+    title: siteCopy["components_privacy_PrivacyContent"]["property_title_008"],
+    content: siteCopy["components_privacy_PrivacyContent"]["list_008"],
   },
   {
-    title: "9. Children's Privacy",
-    content: [
-      "Our services are not directed toward children under the age of 13. We do not knowingly collect personal information from children.",
-    ],
+    title: siteCopy["components_privacy_PrivacyContent"]["property_title_009"],
+    content: siteCopy["components_privacy_PrivacyContent"]["list_009"],
   },
   {
-    title: "10. Changes to This Privacy Policy",
-    content: [
-      "We may update this Privacy Policy from time to time. Any revisions will be posted on this page together with the updated effective date.",
-    ],
+    title: siteCopy["components_privacy_PrivacyContent"]["property_title_010"],
+    content: siteCopy["components_privacy_PrivacyContent"]["list_010"],
   },
 ];
 
@@ -86,8 +57,7 @@ export default function PrivacyContent() {
             id="privacy-content-heading"
             className="sr-only"
           >
-            Privacy Policy Details
-          </h2>
+            {siteCopy["components_privacy_PrivacyContent"]["text_011"]}</h2>
 
           <div className="space-y-8">
             {sections.map((section) => (
@@ -114,11 +84,7 @@ export default function PrivacyContent() {
 
         {/* SEO */}
         <div className="sr-only">
-          Privacy Policy of Desai Systems covering information collection, cookies,
-          analytics, data protection, GDPR compliance, user rights, software
-          development services, web development services, mobile app development,
-          AI solutions, cloud services, and digital consulting.
-        </div>
+          {siteCopy["components_privacy_PrivacyContent"]["text_012"]}</div>
       </Container>
     </section>
   );

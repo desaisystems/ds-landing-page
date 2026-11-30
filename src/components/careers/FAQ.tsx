@@ -3,29 +3,10 @@
 import { useState } from "react";
 import Container from "@/components/layout/Container";
 import { ChevronDown } from "lucide-react";
+import { siteCopy } from "@/data/content/careers";
 
-const faqs = [
-  {
-    q: "Do you hire freshers?",
-    a: "Yes. We welcome applications from freshers with strong programming fundamentals, internships, personal projects, or open-source contributions.",
-  },
-  {
-    q: "Is remote work available?",
-    a: "Yes. Depending on the role, we offer remote, hybrid, and on-site opportunities for qualified candidates.",
-  },
-  {
-    q: "What technologies does Desai Systems use?",
-    a: "Our team works with React, Next.js, Node.js, TypeScript, Flutter, MongoDB, PostgreSQL, Docker, cloud platforms, AI technologies, and modern software development tools.",
-  },
-  {
-    q: "How long does the hiring process take?",
-    a: "The hiring process typically takes between one and two weeks depending on the position and interview availability.",
-  },
-  {
-    q: "Can I apply even if there are no open positions?",
-    a: "Absolutely. You can submit your resume through our contact page, and we'll reach out when a suitable opportunity becomes available.",
-  },
-];
+
+const faqs = siteCopy["components_careers_FAQ"]["list_faqs"];
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -66,22 +47,17 @@ export default function FAQ() {
               color: "var(--ds-systems)",
             }}
           >
-            FAQs
-          </span>
+            {siteCopy["components_careers_FAQ"]["text_001"]}</span>
 
           <h2
             id="faq-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Frequently Asked Questions
-          </h2>
+            {siteCopy["components_careers_FAQ"]["text_002"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Find answers to common questions about careers, hiring,
-            internships, remote work, and software development opportunities at
-            Desai Systems.
-          </p>
+            {siteCopy["components_careers_FAQ"]["text_003"]}</p>
         </div>
 
         {/* Accordion */}
@@ -133,11 +109,7 @@ export default function FAQ() {
 
         {/* SEO */}
         <div className="sr-only">
-          Frequently asked questions about careers at Desai Systems including
-          software developer jobs, internships, fresher hiring, remote work,
-          Flutter jobs, React developer careers, AI engineer opportunities,
-          hiring process, and software engineering careers.
-        </div>
+          {siteCopy["components_careers_FAQ"]["text_004"]}</div>
       </Container>
     </section>
   );

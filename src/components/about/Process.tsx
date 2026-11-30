@@ -7,42 +7,44 @@ import {
   TestTube2,
   Rocket,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/about";
+
 
 const process = [
   {
-    title: "Discovery",
+    title: siteCopy["components_about_Process"]["property_title_001"],
     description:
-      "We understand your business goals, challenges, target audience, and project requirements to define the right solution.",
+      siteCopy["components_about_Process"]["property_description_002"],
     icon: Search,
   },
   {
-    title: "Planning & Strategy",
+    title: siteCopy["components_about_Process"]["property_title_003"],
     description:
-      "Our experts create a detailed roadmap, architecture, timelines, and technology stack for successful project execution.",
+      siteCopy["components_about_Process"]["property_description_004"],
     icon: Lightbulb,
   },
   {
-    title: "UI/UX Design",
+    title: siteCopy["components_about_Process"]["property_title_005"],
     description:
-      "We design intuitive, modern, and engaging user experiences focused on usability, accessibility, and business goals.",
+      siteCopy["components_about_Process"]["property_description_006"],
     icon: PenTool,
   },
   {
-    title: "Development",
+    title: siteCopy["components_about_Process"]["property_title_007"],
     description:
-      "Our developers build secure, scalable, and high-performance web, mobile, AI, and enterprise software using modern technologies.",
+      siteCopy["components_about_Process"]["property_description_008"],
     icon: Code2,
   },
   {
-    title: "Testing & Quality Assurance",
+    title: siteCopy["components_about_Process"]["property_title_009"],
     description:
-      "Every solution undergoes rigorous functional, security, performance, and compatibility testing before deployment.",
+      siteCopy["components_about_Process"]["property_description_010"],
     icon: TestTube2,
   },
   {
-    title: "Deployment & Support",
+    title: siteCopy["components_about_Process"]["property_title_011"],
     description:
-      "After launch, we provide continuous monitoring, maintenance, updates, and technical support for long-term success.",
+      siteCopy["components_about_Process"]["property_description_012"],
     icon: Rocket,
   },
 ];
@@ -59,21 +61,16 @@ export default function Process() {
               color: "var(--ds-systems)",
             }}
           >
-            Our Process
-          </span>
+            {siteCopy["components_about_Process"]["text_013"]}</span>
 
           <h2
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            How We Transform Ideas Into Digital Products
-          </h2>
+            {siteCopy["components_about_Process"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Our proven software development process ensures every project is
-            delivered with quality, transparency, and efficiency—from initial
-            discovery to long-term support.
-          </p>
+            {siteCopy["components_about_Process"]["text_015"]}</p>
         </div>
 
         <div className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -87,7 +84,7 @@ export default function Process() {
               >
                 <div
                   className="absolute right-6 top-6 flex h-10 w-10 items-center justify-center rounded-full text-sm font-bold text-white"
-                  style={{ backgroundColor: "var(--ds-systems)" }}
+                  style={{ backgroundColor: "var(--ds-action)" }}
                 >
                   {index + 1}
                 </div>
@@ -124,27 +121,14 @@ export default function Process() {
             className="text-2xl font-bold"
             style={{ color: "var(--ds-desai)" }}
           >
-            Transparent, Agile & Client-Focused
-          </h3>
+            {siteCopy["components_about_Process"]["text_016"]}</h3>
 
           <p className="mx-auto mt-5 max-w-4xl text-lg leading-8 text-gray-600">
-            Throughout the project lifecycle, we maintain clear communication,
-            regular progress updates, and agile development practices to ensure
-            your software is delivered on time, within budget, and exceeds
-            expectations.
-          </p>
+            {siteCopy["components_about_Process"]["text_017"]}</p>
         </div>
 
         <div className="mt-14 flex flex-wrap justify-center gap-3">
-          {[
-            "Discovery",
-            "Planning",
-            "UI/UX Design",
-            "Development",
-            "Testing",
-            "Deployment",
-            "Support",
-          ].map((item) => (
+          {siteCopy["components_about_Process"]["list_001"].map((item) => (
             <span
               key={item}
               className="rounded-full border border-blue-200 bg-white px-5 py-2 text-sm font-medium text-gray-700"
@@ -156,12 +140,7 @@ export default function Process() {
 
         {/* SEO */}
         <div className="sr-only">
-          Desai Systems follows a structured software development process
-          including project discovery, planning, UI/UX design, web and mobile
-          application development, AI development, quality assurance, testing,
-          deployment, cloud infrastructure, maintenance, and ongoing technical
-          support for startups, businesses, and enterprises worldwide.
-        </div>
+          {siteCopy["components_about_Process"]["text_018"]}</div>
       </Container>
     </section>
   );

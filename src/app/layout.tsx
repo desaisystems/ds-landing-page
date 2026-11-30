@@ -1,10 +1,14 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 
 import "./globals.css";
 
 import Navbar from "@/components/layout/Navbar";
+import { createSocialMetadata } from "@/lib/seo";
+import { siteAssets, siteOrigin } from "@/data/assets";
+import { siteCopy } from "@/data/content/shared";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,56 +20,35 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = "https://desaisystems.com";
+const siteUrl = siteOrigin;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Desai Systems | Custom Software Development Company",
+    default: siteCopy["app_layout"]["property_title_003"],
     template: "%s",
   },
 
-  applicationName: "Desai Systems",
+  applicationName: siteCopy["app_layout"]["property_name_002"],
 
   description:
-    "Desai Systems is a custom software development company specializing in web development, mobile applications, AI solutions, SaaS platforms, cloud software, enterprise applications, UI/UX design, CRM & ERP solutions, and digital transformation.",
+    siteCopy["app_layout"]["property_description_001"],
 
-  keywords: [
-    "Desai Systems",
-    "Software Development Company",
-    "Custom Software Development",
-    "Web Development",
-    "Mobile App Development",
-    "AI Development",
-    "Cloud Development",
-    "SaaS Development",
-    "Enterprise Software",
-    "CRM Development",
-    "ERP Development",
-    "UI UX Design",
-    "Next.js Development",
-    "React Development",
-    "Flutter Development",
-    "Node.js Development",
-  ],
+  keywords: [...siteCopy["app_layout"]["list_keywords"]],
 
   authors: [
     {
-      name: "Desai Systems",
+      name: siteCopy["app_layout"]["property_name_002"],
       url: siteUrl,
     },
   ],
 
-  creator: "Desai Systems",
+  creator: siteCopy["app_layout"]["property_name_002"],
 
-  publisher: "Desai Systems",
+  publisher: siteCopy["app_layout"]["property_name_002"],
 
-  category: "Technology",
-
-  alternates: {
-    canonical: siteUrl,
-  },
+  category: siteCopy["app_layout"]["property_category_009"],
 
   robots: {
     index: true,
@@ -80,51 +63,29 @@ export const metadata: Metadata = {
     },
   },
 
-  openGraph: {
-    type: "website",
-
-    locale: "en_US",
-
+  ...createSocialMetadata({
+    title: siteCopy["app_layout"]["property_title_003"],
+    description:
+      siteCopy["app_layout"]["property_description_004"],
     url: siteUrl,
-
-    siteName: "Desai Systems",
-
-    title: "Desai Systems | Custom Software Development Company",
-
-    description:
-      "Custom software development company delivering web applications, mobile apps, AI solutions, SaaS products, cloud software, and enterprise systems.",
-
-    images: [
-      {
-        url: "/images/og-home.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Desai Systems",
-      },
-    ],
-  },
-
-  twitter: {
-    card: "summary_large_image",
-
-    title: "Desai Systems",
-
-    description:
-      "Custom Software • Web Development • Mobile Apps • AI • SaaS • Cloud",
-
-    creator: "@desaisystems",
-
-    images: ["/images/og-home.jpg"],
-  },
+  }),
 
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
-      { url: "/favicon-16x16.png", type: "image/png", sizes: "16x16" },
+      { url: siteAssets.brand.favicon, sizes: "any" },
+      {
+        url: siteAssets.brand.favicon32,
+        type: "image/png",
+        sizes: "32x32",
+      },
+      {
+        url: siteAssets.brand.favicon16,
+        type: "image/png",
+        sizes: "16x16",
+      },
     ],
-    apple: "/apple-touch-icon.png",
-    shortcut: "/favicon.ico",
+    apple: siteAssets.brand.appleTouchIcon,
+    shortcut: siteAssets.brand.favicon,
   },
 
   // Add these after verifying ownership
@@ -134,6 +95,14 @@ export const metadata: Metadata = {
   // },
 };
 
+export const viewport: Viewport = {
+  colorScheme: "light dark",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b1422" },
+  ],
+};
+
 const organizationSchema = {
   "@context": "https://schema.org",
 
@@ -141,35 +110,39 @@ const organizationSchema = {
 
   "@id": `${siteUrl}/#organization`,
 
-  name: "Desai Systems",
+  name: siteCopy["app_layout"]["property_name_005"],
 
   url: siteUrl,
 
   logo: {
     "@type": "ImageObject",
-    url: `${siteUrl}/images/ds_logo.png`,
+    url: `${siteUrl}${siteAssets.brand.logo}`,
   },
 
-  image: `${siteUrl}/images/ds_logo.png`,
+  image: `${siteUrl}${siteAssets.brand.logo}`,
 
   description:
-    "Desai Systems is a custom software development company providing web development, mobile app development, AI solutions, cloud software, SaaS development, enterprise applications, UI/UX design, CRM & ERP development, and software consulting.",
+    siteCopy["app_layout"]["property_description_006"],
 
   foundingLocation: {
     "@type": "Place",
-    name: "India",
+    name: siteCopy["app_layout"]["property_name_007"],
   },
 
-  areaServed: {
-    "@type": "Place",
-    name: "Worldwide",
+  areaServed: siteCopy["app_layout"]["list_area_served"],
+
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: siteCopy["app_layout"]["property_contact_telephone"],
+    email: siteCopy["app_layout"]["property_contact_email"],
+    contactType: siteCopy["app_layout"]["property_contact_type"],
+    areaServed: siteCopy["app_layout"]["list_contact_areas"],
+    availableLanguage: siteCopy["app_layout"]["property_language"],
   },
 
-  sameAs: [
-    "https://linkedin.com/company/desaisystems",
-    "https://github.com/desaisystems",
-    "https://x.com/desaisystems",
-  ],
+  knowsAbout: siteCopy["app_layout"]["list_knows_about"],
+
+  sameAs: siteCopy["app_layout"]["list_same_as"],
 };
 
 const websiteSchema = {
@@ -181,7 +154,7 @@ const websiteSchema = {
 
   url: siteUrl,
 
-  name: "Desai Systems",
+  name: siteCopy["app_layout"]["property_name_008"],
 
   publisher: {
     "@id": `${siteUrl}/#organization`,
@@ -189,11 +162,6 @@ const websiteSchema = {
 
   inLanguage: "en",
 
-  potentialAction: {
-    "@type": "SearchAction",
-    target: `${siteUrl}/search?q={search_term_string}`,
-    "query-input": "required name=search_term_string",
-  },
 };
 
 export default function RootLayout({

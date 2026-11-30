@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import { createSocialMetadata } from "@/lib/seo";
+import { siteAssets } from "@/data/assets";
 
+import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import Hero from "@/components/terms/Hero";
 import Introduction from "@/components/terms/Introduction";
 import Services from "@/components/terms/Services";
@@ -8,49 +11,33 @@ import BusinessTerms from "@/components/terms/BusinessTerms";
 import UpdatesContact from "@/components/terms/UpdatesContact";
 import CTA from "@/components/terms/CTA";
 import Footer from "@/components/sections/Footer";
+import { siteCopy } from "@/data/content/terms";
+
 
 const url = "https://desaisystems.com/terms-and-conditions";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://desaisystems.com"),
 
-  title: "Terms & Conditions | Desai Systems",
+  title: siteCopy["app_terms_and_conditions_page"]["property_title_001"],
 
   description:
-    "Read the official Terms and Conditions of Desai Systems governing the use of our website, software development services, web development, mobile app development, AI solutions, cloud services, technology consulting, payments, intellectual property, and client responsibilities.",
+    siteCopy["app_terms_and_conditions_page"]["property_description_002"],
 
-  keywords: [
-    "Terms and Conditions",
-    "Desai Systems Terms",
-    "Software Development Agreement",
-    "Website Terms",
-    "Software Development Company",
-    "Web Development",
-    "Mobile App Development",
-    "Custom Software Development",
-    "AI Solutions",
-    "Cloud Services",
-    "Technology Consulting",
-    "Project Delivery",
-    "Payments and Billing",
-    "Intellectual Property",
-    "User Responsibilities",
-    "Legal Terms",
-    "Software Services",
-  ],
+  keywords: [...siteCopy["app_terms_and_conditions_page"]["list_keywords"]],
 
   authors: [
     {
-      name: "Desai Systems",
+      name: siteCopy["app_terms_and_conditions_page"]["property_name_003"],
       url: "https://desaisystems.com",
     },
   ],
 
-  creator: "Desai Systems",
+  creator: siteCopy["app_terms_and_conditions_page"]["property_name_003"],
 
-  publisher: "Desai Systems",
+  publisher: siteCopy["app_terms_and_conditions_page"]["property_name_003"],
 
-  category: "Legal",
+  category: siteCopy["app_terms_and_conditions_page"]["property_category"],
 
   alternates: {
     canonical: url,
@@ -68,46 +55,17 @@ export const metadata: Metadata = {
     },
   },
 
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-
+  ...createSocialMetadata({
+    title: siteCopy["app_terms_and_conditions_page"]["property_title_004"],
+    description:
+      siteCopy["app_terms_and_conditions_page"]["property_description_005"],
     url,
-
-    siteName: "Desai Systems",
-
-    title: "Terms & Conditions | Desai Systems",
-
-    description:
-      "Review the Terms & Conditions governing the use of Desai Systems' website and software development services.",
-
-    images: [
-      {
-        url: "/images/og-terms.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Terms & Conditions | Desai Systems",
-      },
-    ],
-  },
-
-  twitter: {
-    card: "summary_large_image",
-
-    title: "Terms & Conditions | Desai Systems",
-
-    description:
-      "Read the official Terms & Conditions for Desai Systems' software development services.",
-
-    creator: "@desaisystems",
-
-    images: ["/images/og-terms.jpg"],
-  },
+  }),
 
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: siteAssets.brand.favicon,
+    shortcut: siteAssets.brand.favicon,
+    apple: siteAssets.brand.appleTouchIcon,
   },
 };
 
@@ -120,10 +78,10 @@ const termsPageSchema = {
 
   url,
 
-  name: "Terms & Conditions",
+  name: siteCopy["app_terms_and_conditions_page"]["property_name_006"],
 
   description:
-    "Terms & Conditions governing the use of Desai Systems' website and software development services.",
+    siteCopy["app_terms_and_conditions_page"]["property_description_007"],
 
   isPartOf: {
     "@type": "WebSite",
@@ -144,13 +102,13 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 1,
-      name: "Home",
+      name: siteCopy["app_terms_and_conditions_page"]["property_name_008"],
       item: "https://desaisystems.com",
     },
     {
       "@type": "ListItem",
       position: 2,
-      name: "Terms & Conditions",
+      name: siteCopy["app_terms_and_conditions_page"]["property_name_009"],
       item: url,
     },
   ],
@@ -174,6 +132,12 @@ export default function TermsConditionsPage() {
       />
 
       <main>
+        <Breadcrumbs
+          items={[
+            { label: siteCopy["app_terms_and_conditions_page"]["property_label_010"], href: "/" },
+            { label: siteCopy["app_terms_and_conditions_page"]["property_label_011"] },
+          ]}
+        />
         <Hero />
         <Introduction />
         <Services />

@@ -7,42 +7,44 @@ import {
   Headset,
   TrendingUp,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/home";
+
 
 const features = [
   {
-    title: "Fast Delivery",
+    title: siteCopy["components_sections_WhyChooseUs"]["property_title_001"],
     description:
-      "Agile development and efficient workflows ensure your project launches on time without compromising quality.",
+      siteCopy["components_sections_WhyChooseUs"]["property_description_002"],
     icon: Rocket,
   },
   {
-    title: "Transparent Communication",
+    title: siteCopy["components_sections_WhyChooseUs"]["property_title_003"],
     description:
-      "Regular updates, milestone tracking, and clear communication throughout every stage of development.",
+      siteCopy["components_sections_WhyChooseUs"]["property_description_004"],
     icon: MessagesSquare,
   },
   {
-    title: "Scalable Solutions",
+    title: siteCopy["components_sections_WhyChooseUs"]["property_title_005"],
     description:
-      "We build software designed to grow with your business, from startup MVPs to enterprise platforms.",
+      siteCopy["components_sections_WhyChooseUs"]["property_description_006"],
     icon: TrendingUp,
   },
   {
-    title: "Modern Technologies",
+    title: siteCopy["components_sections_WhyChooseUs"]["property_title_007"],
     description:
-      "Leveraging React, Next.js, Flutter, Node.js, AI, and cloud technologies to build future-ready products.",
+      siteCopy["components_sections_WhyChooseUs"]["property_description_008"],
     icon: Code2,
   },
   {
-    title: "Security First",
+    title: siteCopy["components_sections_WhyChooseUs"]["property_title_009"],
     description:
-      "Following secure coding practices and industry standards to protect your applications and data.",
+      siteCopy["components_sections_WhyChooseUs"]["property_description_010"],
     icon: ShieldCheck,
   },
   {
-    title: "Long-Term Partnership",
+    title: siteCopy["components_sections_WhyChooseUs"]["property_title_011"],
     description:
-      "Beyond launch, we provide maintenance, improvements, and ongoing technical support as your business evolves.",
+      siteCopy["components_sections_WhyChooseUs"]["property_description_012"],
     icon: Headset,
   },
 ];
@@ -60,21 +62,16 @@ export default function WhyChooseUs() {
               color: "var(--ds-systems)",
             }}
           >
-            Why Choose Desai Systems
-          </span>
+            {siteCopy["components_sections_WhyChooseUs"]["text_013"]}</span>
 
           <h2
             className="mt-4 text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Building Software That Creates Real Business Value
-          </h2>
+            {siteCopy["components_sections_WhyChooseUs"]["text_014"]}</h2>
 
           <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-gray-600 sm:text-lg sm:leading-8">
-            We don't just write code—we partner with businesses to design,
-            develop, and scale reliable digital products that deliver measurable
-            results.
-          </p>
+            {siteCopy["components_sections_WhyChooseUs"]["text_015"]}</p>
         </div>
 
         {/* Feature Cards */}

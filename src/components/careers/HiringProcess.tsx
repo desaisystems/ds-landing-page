@@ -1,12 +1,8 @@
 import Container from "@/components/layout/Container";
+import { siteCopy } from "@/data/content/careers";
 
-const steps = [
-  "Apply Online",
-  "Resume Review",
-  "Technical Interview",
-  "HR Discussion",
-  "Offer Letter",
-];
+
+const steps = siteCopy["components_careers_HiringProcess"]["list_steps"];
 
 export default function HiringProcess() {
   return (
@@ -17,8 +13,7 @@ export default function HiringProcess() {
             className="text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Our Hiring Process
-          </h2>
+            {siteCopy["components_careers_HiringProcess"]["text_001"]}</h2>
         </div>
 
         <div className="mt-12 grid gap-6 md:grid-cols-5">
@@ -29,7 +24,7 @@ export default function HiringProcess() {
             >
               <div
                 className="mx-auto flex h-12 w-12 items-center justify-center rounded-full text-lg font-bold text-white"
-                style={{ backgroundColor: "var(--ds-systems)" }}
+                style={{ backgroundColor: "var(--ds-action)" }}
               >
                 {i + 1}
               </div>

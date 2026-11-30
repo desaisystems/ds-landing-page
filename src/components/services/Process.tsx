@@ -7,42 +7,44 @@ import {
   TestTube2,
   Rocket,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/services";
+
 
 const process = [
   {
-    title: "Discovery",
+    title: siteCopy["components_services_Process"]["property_title_001"],
     description:
-      "We understand your business goals, project requirements, target audience, and technical expectations to build the right solution.",
+      siteCopy["components_services_Process"]["property_description_002"],
     icon: MessageSquare,
   },
   {
-    title: "Planning",
+    title: siteCopy["components_services_Process"]["property_title_003"],
     description:
-      "Our team prepares the project roadmap, architecture, technology stack, timeline, and development strategy.",
+      siteCopy["components_services_Process"]["property_description_004"],
     icon: Lightbulb,
   },
   {
-    title: "UI/UX Design",
+    title: siteCopy["components_services_Process"]["property_title_005"],
     description:
-      "We create intuitive wireframes and modern user interfaces that provide exceptional user experiences across all devices.",
+      siteCopy["components_services_Process"]["property_description_006"],
     icon: PenTool,
   },
   {
-    title: "Development",
+    title: siteCopy["components_services_Process"]["property_title_007"],
     description:
-      "Our developers build scalable, secure, and high-performance applications using modern frameworks and best practices.",
+      siteCopy["components_services_Process"]["property_description_008"],
     icon: Code2,
   },
   {
-    title: "Testing & QA",
+    title: siteCopy["components_services_Process"]["property_title_009"],
     description:
-      "Every feature is thoroughly tested for performance, security, compatibility, and reliability before deployment.",
+      siteCopy["components_services_Process"]["property_description_010"],
     icon: TestTube2,
   },
   {
-    title: "Launch & Support",
+    title: siteCopy["components_services_Process"]["property_title_011"],
     description:
-      "We deploy your solution, monitor performance, provide maintenance, updates, and continuous technical support.",
+      siteCopy["components_services_Process"]["property_description_012"],
     icon: Rocket,
   },
 ];
@@ -62,22 +64,17 @@ export default function Process() {
               color: "var(--ds-systems)",
             }}
           >
-            Our Process
-          </span>
+            {siteCopy["components_services_Process"]["text_013"]}</span>
 
           <h2
             id="process-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            From Idea to Successful Product
-          </h2>
+            {siteCopy["components_services_Process"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Our proven software development process ensures every project is
-            delivered with quality, transparency, and scalability while keeping
-            your business goals at the center of every decision.
-          </p>
+            {siteCopy["components_services_Process"]["text_015"]}</p>
         </div>
 
         <div className="relative mt-16">
@@ -113,7 +110,7 @@ export default function Process() {
                       className="text-sm font-semibold"
                       style={{ color: "var(--ds-systems)" }}
                     >
-                      Step {index + 1}
+                      {siteCopy["components_services_Process"]["text_016"]}{index + 1}
                     </span>
 
                     <h3
@@ -134,11 +131,7 @@ export default function Process() {
         </div>
 
         <div className="sr-only">
-          Desai Systems follows a structured software development lifecycle
-          including discovery, planning, UI UX design, development, testing,
-          deployment, and continuous maintenance to deliver high-quality digital
-          solutions.
-        </div>
+          {siteCopy["components_services_Process"]["text_017"]}</div>
       </Container>
     </section>
   );

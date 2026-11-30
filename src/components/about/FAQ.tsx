@@ -3,33 +3,10 @@
 import { useState } from "react";
 import Container from "@/components/layout/Container";
 import { ChevronDown } from "lucide-react";
+import { siteCopy } from "@/data/content/about";
 
-const faqs = [
-  {
-    q: "What does Desai Systems specialize in?",
-    a: "Desai Systems specializes in custom software development, web application development, mobile app development, AI solutions, SaaS platforms, cloud applications, UI/UX design, and enterprise software tailored to business needs.",
-  },
-  {
-    q: "Which industries do you serve?",
-    a: "We build software solutions for healthcare, finance, education, e-commerce, manufacturing, logistics, hospitality, real estate, startups, and enterprises across multiple industries.",
-  },
-  {
-    q: "Do you develop custom software for startups?",
-    a: "Yes. We partner with startups to design, develop, launch, and scale custom digital products including MVPs, SaaS platforms, mobile apps, and web applications.",
-  },
-  {
-    q: "What technologies do you use?",
-    a: "Our team works with React, Next.js, Node.js, TypeScript, Flutter, MongoDB, PostgreSQL, Docker, cloud platforms, AI technologies, APIs, and other modern software development tools.",
-  },
-  {
-    q: "Can you modernize existing software?",
-    a: "Absolutely. We help businesses modernize legacy applications, improve performance, migrate to the cloud, redesign user experiences, and integrate modern technologies.",
-  },
-  {
-    q: "How do I get started with Desai Systems?",
-    a: "Simply contact our team through the Contact page. We'll discuss your requirements, understand your goals, and recommend the best technology solution for your business.",
-  },
-];
+
+const faqs = siteCopy["components_about_FAQ"]["list_faqs"];
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -68,22 +45,17 @@ export default function FAQ() {
               color: "var(--ds-systems)",
             }}
           >
-            FAQs
-          </span>
+            {siteCopy["components_about_FAQ"]["text_001"]}</span>
 
           <h2
             id="about-faq-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Frequently Asked Questions
-          </h2>
+            {siteCopy["components_about_FAQ"]["text_002"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Learn more about Desai Systems, our software development services,
-            technologies, industries, and how we help businesses build
-            world-class digital solutions.
-          </p>
+            {siteCopy["components_about_FAQ"]["text_003"]}</p>
         </div>
 
         <div className="mx-auto mt-14 max-w-4xl space-y-5">
@@ -138,12 +110,7 @@ export default function FAQ() {
 
         {/* SEO */}
         <div className="sr-only">
-          Frequently asked questions about Desai Systems, including custom
-          software development, website development, mobile app development,
-          enterprise software, AI solutions, cloud services, SaaS platforms,
-          software modernization, digital transformation, and technology
-          consulting.
-        </div>
+          {siteCopy["components_about_FAQ"]["text_004"]}</div>
       </Container>
     </section>
   );

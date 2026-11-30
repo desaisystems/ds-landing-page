@@ -6,30 +6,32 @@ import {
   Eye,
   FileCheck,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/privacy";
+
 
 const items = [
   {
-    title: "Privacy First",
+    title: siteCopy["components_privacy_Introduction"]["property_title_001"],
     description:
-      "Protecting your personal information is a fundamental part of how we deliver our software development and digital services.",
+      siteCopy["components_privacy_Introduction"]["property_description_002"],
     icon: ShieldCheck,
   },
   {
-    title: "Secure Information",
+    title: siteCopy["components_privacy_Introduction"]["property_title_003"],
     description:
-      "We implement industry-standard security practices to safeguard your personal and business information.",
+      siteCopy["components_privacy_Introduction"]["property_description_004"],
     icon: Lock,
   },
   {
-    title: "Transparency",
+    title: siteCopy["components_privacy_Introduction"]["property_title_005"],
     description:
-      "This Privacy Policy explains what information we collect, why we collect it, and how it is used.",
+      siteCopy["components_privacy_Introduction"]["property_description_006"],
     icon: Eye,
   },
   {
-    title: "Compliance",
+    title: siteCopy["components_privacy_Introduction"]["property_title_007"],
     description:
-      "Our privacy practices are designed to align with applicable data protection and privacy regulations.",
+      siteCopy["components_privacy_Introduction"]["property_description_008"],
     icon: FileCheck,
   },
 ];
@@ -49,25 +51,17 @@ export default function Introduction() {
               color: "var(--ds-systems)",
             }}
           >
-            Introduction
-          </span>
+            {siteCopy["components_privacy_Introduction"]["text_009"]}</span>
 
           <h2
             id="privacy-introduction-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Your Privacy Matters
-          </h2>
+            {siteCopy["components_privacy_Introduction"]["text_010"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Welcome to Desai Systems. We value your trust and are committed to
-            protecting your personal information. This Privacy Policy explains
-            how we collect, use, store, and safeguard the information you share
-            while using our website, contacting us, or engaging our software
-            development, web development, mobile application development, AI
-            solutions, cloud services, and technology consulting services.
-          </p>
+            {siteCopy["components_privacy_Introduction"]["text_011"]}</p>
         </div>
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -111,25 +105,15 @@ export default function Introduction() {
             className="text-2xl font-bold"
             style={{ color: "var(--ds-desai)" }}
           >
-            Our Commitment
-          </h3>
+            {siteCopy["components_privacy_Introduction"]["text_012"]}</h3>
 
           <p className="mt-4 leading-8 text-gray-600">
-            By accessing or using the Desai Systems website, you acknowledge
-            that you have read and understood this Privacy Policy. We encourage
-            you to review this page regularly to stay informed about how we
-            protect your information and maintain transparency in all of our
-            business practices.
-          </p>
+            {siteCopy["components_privacy_Introduction"]["text_013"]}</p>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Introduction to the Desai Systems Privacy Policy explaining our
-          commitment to data protection, information security, software
-          development services, web development, mobile application
-          development, AI solutions, cloud services, and customer privacy.
-        </div>
+          {siteCopy["components_privacy_Introduction"]["text_014"]}</div>
       </Container>
     </section>
   );

@@ -1,9 +1,143 @@
 @import "tailwindcss";
 
 :root {
-  
+  color-scheme: light;
+  --ds-page: #ffffff;
+  --ds-header-background: #ffffff;
   --ds-desai: #010d20;
   --ds-systems: #014bb8;
+  --ds-action: #014bb8;
+  --ds-panel: #014bb8;
+  --ds-panel-start: #010d20;
+  --ds-footer: #014bb8;
+  --ds-logo-light-display: block;
+  --ds-logo-dark-display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ds-page: #0b1422;
+    --ds-header-background: #101b2c;
+    --ds-desai: #edf3fc;
+    --ds-systems: #8ab7ff;
+    --ds-action: #014bb8;
+    --ds-panel: #12335c;
+    --ds-panel-start: #0c1e34;
+    --ds-footer: #071b34;
+    --ds-logo-light-display: none;
+    --ds-logo-dark-display: block;
+  }
+
+  body {
+    background-color: var(--ds-page);
+    color: #e3eaf3;
+  }
+
+  .bg-white\/80 {
+    background-color: rgb(16 27 44 / 88%);
+  }
+
+  .bg-white {
+    background-color: #101b2c;
+  }
+
+  .bg-gray-50 {
+    background-color: #0b1422;
+  }
+
+  .bg-gray-100 {
+    background-color: #152236;
+  }
+
+  .bg-blue-50 {
+    background-color: #122541;
+  }
+
+  .bg-blue-100 {
+    background-color: #1c3659;
+  }
+
+  .border-gray-100 {
+    border-color: #24354b;
+  }
+
+  .border-gray-200,
+  .border-gray-300 {
+    border-color: #344860;
+  }
+
+  .border-blue-100,
+  .border-blue-200 {
+    border-color: #29486d;
+  }
+
+  .text-gray-400 {
+    color: #98a9bf;
+  }
+
+  .text-gray-500 {
+    color: #adbacb;
+  }
+
+  .text-gray-600 {
+    color: #c1ccda;
+  }
+
+  .text-gray-700 {
+    color: #d3dce8;
+  }
+
+  .text-gray-800 {
+    color: #e3eaf3;
+  }
+
+  .text-gray-900 {
+    color: #f5f7fb;
+  }
+
+  .hover\:bg-gray-50:hover {
+    background-color: #152236;
+  }
+
+  .hover\:bg-gray-100:hover {
+    background-color: #24354b;
+  }
+
+  .hover\:bg-blue-100:hover {
+    background-color: #29486d;
+  }
+
+}
+
+.logo-light {
+  display: var(--ds-logo-light-display);
+}
+
+.logo-dark {
+  display: var(--ds-logo-dark-display);
+}
+
+.technology-logo-surface {
+  background-color: #ffffff;
+}
+
+.technology-badge-scroll {
+  scrollbar-color: #94a3b8 transparent;
+  scrollbar-width: thin;
+}
+
+.technology-badge-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.technology-badge-scroll::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background-color: #94a3b8;
+}
+
+.technology-badge-scroll::-webkit-scrollbar-track {
+  background-color: transparent;
 }
 
 @keyframes marquee {

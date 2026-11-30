@@ -1,5 +1,6 @@
 "use client";
 import Container from "@/components/layout/Container";
+import { Button } from "@/components/ui/Button";
 import {
   Mail,
   Phone,
@@ -10,34 +11,36 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { siteCopy } from "@/data/content/contact";
+
 
 const contactDetails = [
   {
-    title: "Email Us",
-    value: "hello@desaisystems.com",
+    title: siteCopy["components_contact_ContactInfo"]["property_title_001"],
+    value: siteCopy["components_contact_ContactInfo"]["property_value_002"],
     href: "mailto:hello@desaisystems.com",
-    description: "Send us your project requirements anytime.",
+    description: siteCopy["components_contact_ContactInfo"]["property_description_003"],
     icon: Mail,
   },
   {
-    title: "Call Us",
-    value: "+91 81600 26509",
+    title: siteCopy["components_contact_ContactInfo"]["property_title_004"],
+    value: siteCopy["components_contact_ContactInfo"]["property_value_005"],
     href: "tel:+918160026509",
-    description: "Speak directly with our software experts.",
+    description: siteCopy["components_contact_ContactInfo"]["property_description_006"],
     icon: Phone,
   },
   {
-    title: "Location",
-    value: "India",
+    title: siteCopy["components_contact_ContactInfo"]["property_title_007"],
+    value: siteCopy["components_contact_ContactInfo"]["property_value_008"],
     href: "/contact",
-    description: "Serving clients across the globe remotely.",
+    description: siteCopy["components_contact_ContactInfo"]["property_description_009"],
     icon: MapPin,
   },
   {
-    title: "Business Hours",
-    value: "Mon – Sat",
+    title: siteCopy["components_contact_ContactInfo"]["property_title_010"],
+    value: siteCopy["components_contact_ContactInfo"]["property_value_011"],
     href: "/contact",
-    description: "9:00 AM – 6:00 PM (IST)",
+    description: siteCopy["components_contact_ContactInfo"]["property_description_012"],
     icon: Clock3,
   },
 ];
@@ -57,22 +60,17 @@ export default function ContactInfo() {
               color: "var(--ds-systems)",
             }}
           >
-            Contact Information
-          </span>
+            {siteCopy["components_contact_ContactInfo"]["text_013"]}</span>
 
           <h2
             id="contact-info-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            We're Ready to Help
-          </h2>
+            {siteCopy["components_contact_ContactInfo"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Whether you're planning a new software product, scaling an existing
-            platform, or exploring AI-powered solutions, our team is ready to
-            discuss your project.
-          </p>
+            {siteCopy["components_contact_ContactInfo"]["text_015"]}</p>
         </div>
 
         <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -86,7 +84,7 @@ export default function ContactInfo() {
                 className="group rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[var(--ds-systems)] hover:shadow-xl"
               >
                 <div
-                  className="inline-flex rounded-2xl p-4 transition-all duration-300 group-hover:bg-[var(--ds-systems)]"
+                  className="inline-flex rounded-2xl p-4 transition-all duration-300 group-hover:bg-[var(--ds-action)]"
                   style={{
                     backgroundColor: "rgba(1,75,184,0.08)",
                   }}
@@ -120,66 +118,57 @@ export default function ContactInfo() {
         {/* Additional Contact Card */}
         <div
           className="mt-12 rounded-3xl p-8 text-white lg:p-10"
-          style={{ backgroundColor: "var(--ds-systems)" }}
+          style={{ backgroundColor: "var(--ds-panel)" }}
         >
           <div className="grid gap-10 lg:grid-cols-3">
             <div>
               <div className="flex items-center gap-3">
                 <MessageCircleMore size={28} />
                 <h3 className="text-2xl font-bold">
-                  Let's Discuss Your Project
-                </h3>
+                  {siteCopy["components_contact_ContactInfo"]["text_016"]}</h3>
               </div>
 
               <p className="mt-5 leading-8 text-blue-100">
-                From startups to enterprises, we build secure, scalable, and
-                modern digital products tailored to your business goals.
-              </p>
+                {siteCopy["components_contact_ContactInfo"]["text_017"]}</p>
             </div>
 
             <div className="space-y-5">
               <div className="flex items-center gap-3">
                 <Globe size={20} />
-                <span>Worldwide Remote Services</span>
+                <span>{siteCopy["components_contact_ContactInfo"]["text_018"]}</span>
               </div>
 
               <div className="flex items-center gap-3">
                 <Mail size={20} />
-                <span>hello@desaisystems.com</span>
+                <span>{siteCopy["components_contact_ContactInfo"]["text_019"]}</span>
               </div>
 
               <div className="flex items-center gap-3">
                 <Phone size={20} />
-                <span>+91 81600 26509</span>
+                <span>{siteCopy["components_contact_ContactInfo"]["text_020"]}</span>
               </div>
             </div>
 
             <div className="flex items-center justify-start lg:justify-end">
-              <button
+              <Button
                 type="button"
+                variant="light"
                 onClick={() => {
                   document.getElementById("contact-form")?.scrollIntoView({
                     behavior: "smooth",
                     block: "start",
                   });
                 }}
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-semibold transition hover:bg-gray-100 cursor-pointer"
-                style={{ color: "var(--ds-systems)" }}
               >
-                Start Your Project
-                <ArrowRight size={18} />
-              </button>
+                {siteCopy["components_contact_ContactInfo"]["text_021"]}<ArrowRight size={18} />
+              </Button>
             </div>
           </div>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Contact Desai Systems for custom software development, web
-          development, mobile application development, AI solutions, cloud
-          services, SaaS development, enterprise software, UI/UX design,
-          software consulting, and digital transformation services.
-        </div>
+          {siteCopy["components_contact_ContactInfo"]["text_022"]}</div>
       </Container>
     </section>
   );

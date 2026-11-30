@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { createSocialMetadata } from "@/lib/seo";
 
+import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import Hero from "@/components/services/Hero";
 import ServicesGrid from "@/components/services/ServicesGrid";
 import Process from "@/components/services/Process";
@@ -9,52 +11,35 @@ import WhyChooseUs from "@/components/services/WhyChooseUs";
 import FAQ from "@/components/services/FAQ";
 import CTA from "@/components/services/CTA";
 import Footer from "@/components/sections/Footer";
+import { services } from "@/data/services";
+import { siteAssets } from "@/data/assets";
+import { siteCopy } from "@/data/content/services";
+
 
 const url = "https://desaisystems.com/services";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://desaisystems.com"),
 
-  title: "Software Development Services | Desai Systems",
+  title: siteCopy["app_services_page"]["property_title_001"],
 
   description:
-    "Discover software development services offered by Desai Systems including web development, mobile app development, AI solutions, cloud services, UI/UX design, SaaS development, CRM & ERP solutions, CMS development, and e-commerce development.",
+    siteCopy["app_services_page"]["property_description_002"],
 
-  keywords: [
-    "Software Development Services",
-    "Custom Software Development",
-    "Web Development",
-    "Mobile App Development",
-    "Next.js Development",
-    "React Development",
-    "Cloud Solutions",
-    "Cloud Development",
-    "AI Solutions",
-    "Machine Learning",
-    "UI UX Design",
-    "CMS Development",
-    "E-Commerce Development",
-    "CRM Development",
-    "ERP Development",
-    "SaaS Product Development",
-    "Enterprise Software",
-    "Technology Consulting",
-    "Digital Transformation",
-    "Desai Systems",
-  ],
+  keywords: [...siteCopy["app_services_page"]["list_keywords"]],
 
   authors: [
     {
-      name: "Desai Systems",
+      name: siteCopy["app_services_page"]["property_name_003"],
       url: "https://desaisystems.com",
     },
   ],
 
-  creator: "Desai Systems",
+  creator: siteCopy["app_services_page"]["property_name_003"],
 
-  publisher: "Desai Systems",
+  publisher: siteCopy["app_services_page"]["property_name_003"],
 
-  category: "Technology",
+  category: siteCopy["app_services_page"]["property_category"],
 
   alternates: {
     canonical: url,
@@ -72,46 +57,17 @@ export const metadata: Metadata = {
     },
   },
 
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-
+  ...createSocialMetadata({
+    title: siteCopy["app_services_page"]["property_title_004"],
+    description:
+      siteCopy["app_services_page"]["property_description_005"],
     url,
-
-    siteName: "Desai Systems",
-
-    title: "Software Development Services | Desai Systems",
-
-    description:
-      "Explore web development, mobile applications, AI, SaaS, cloud platforms, CRM, ERP, UI/UX design, and enterprise software development services.",
-
-    images: [
-      {
-        url: "/images/og-services.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Software Development Services",
-      },
-    ],
-  },
-
-  twitter: {
-    card: "summary_large_image",
-
-    title: "Software Development Services | Desai Systems",
-
-    description:
-      "Professional software development services for startups, businesses, and enterprises.",
-
-    creator: "@desaisystems",
-
-    images: ["/images/og-services.jpg"],
-  },
+  }),
 
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: siteAssets.brand.favicon,
+    shortcut: siteAssets.brand.favicon,
+    apple: siteAssets.brand.appleTouchIcon,
   },
 };
 
@@ -124,10 +80,10 @@ const servicesPageSchema = {
 
   url,
 
-  name: "Software Development Services",
+  name: siteCopy["app_services_page"]["property_name_006"],
 
   description:
-    "Browse software development services including web development, mobile applications, AI, SaaS, cloud software, CRM, ERP, UI/UX design, CMS, and e-commerce solutions.",
+    siteCopy["app_services_page"]["property_description_007"],
 
   isPartOf: {
     "@type": "WebSite",
@@ -144,64 +100,14 @@ const servicesListSchema = {
 
   "@type": "ItemList",
 
-  name: "Software Development Services",
+  name: siteCopy["app_services_page"]["property_name_008"],
 
-  itemListElement: [
-    {
-      "@type": "ListItem",
-      position: 1,
-      url: "https://desaisystems.com/services/web-development",
-      name: "Web Development",
-    },
-    {
-      "@type": "ListItem",
-      position: 2,
-      url: "https://desaisystems.com/services/mobile-app-development",
-      name: "Mobile App Development",
-    },
-    {
-      "@type": "ListItem",
-      position: 3,
-      url: "https://desaisystems.com/services/ai-development",
-      name: "AI Development",
-    },
-    {
-      "@type": "ListItem",
-      position: 4,
-      url: "https://desaisystems.com/services/cloud-development",
-      name: "Cloud Development",
-    },
-    {
-      "@type": "ListItem",
-      position: 5,
-      url: "https://desaisystems.com/services/saas-development",
-      name: "SaaS Development",
-    },
-    {
-      "@type": "ListItem",
-      position: 6,
-      url: "https://desaisystems.com/services/ui-ux-design",
-      name: "UI/UX Design",
-    },
-    {
-      "@type": "ListItem",
-      position: 7,
-      url: "https://desaisystems.com/services/crm-erp-development",
-      name: "CRM & ERP Development",
-    },
-    {
-      "@type": "ListItem",
-      position: 8,
-      url: "https://desaisystems.com/services/cms-development",
-      name: "CMS Development",
-    },
-    {
-      "@type": "ListItem",
-      position: 9,
-      url: "https://desaisystems.com/services/ecommerce-development",
-      name: "E-Commerce Development",
-    },
-  ],
+  itemListElement: services.map((service, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: service.title,
+    url: `${url}/${service.slug}`,
+  })),
 };
 
 const breadcrumbSchema = {
@@ -213,13 +119,13 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 1,
-      name: "Home",
+      name: siteCopy["app_services_page"]["property_name_009"],
       item: "https://desaisystems.com",
     },
     {
       "@type": "ListItem",
       position: 2,
-      name: "Services",
+      name: siteCopy["app_services_page"]["property_name_010"],
       item: url,
     },
   ],
@@ -250,6 +156,7 @@ export default function ServicesPage() {
       />
 
       <main>
+        <Breadcrumbs items={[{ label: siteCopy["app_services_page"]["property_label_011"], href: "/" }, { label: siteCopy["app_services_page"]["property_label_012"] }]} />
         <Hero />
         <ServicesGrid />
         <Process />

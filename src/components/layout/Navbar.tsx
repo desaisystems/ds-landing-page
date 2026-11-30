@@ -6,6 +6,8 @@ import Logo from "./Logo";
 import MobileNav from "./MobileNav";
 
 import Link from "next/link";
+import { siteCopy } from "@/data/content/shared";
+
 
 export default function Navbar() {
   return (
@@ -13,7 +15,7 @@ export default function Navbar() {
       className="
         sticky top-0 z-50
         border-b border-gray-200
-        bg-white/80
+        bg-[var(--ds-header-background)]
         backdrop-blur-xl
       "
     >
@@ -28,7 +30,7 @@ export default function Navbar() {
               href="/contact"
               className="
                 hidden rounded-xl
-                bg-[var(--ds-systems)]
+                bg-[var(--ds-action)]
                 px-6 py-3
                 font-semibold
                 text-white
@@ -37,8 +39,7 @@ export default function Navbar() {
                 lg:block
               "
             >
-              Get a Quote
-            </Link>
+              {siteCopy["components_layout_Navbar"]["text_001"]}</Link>
 
             <MobileNav />
           </div>

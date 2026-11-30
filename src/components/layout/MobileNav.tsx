@@ -4,39 +4,20 @@ import { useState } from "react";
 import Link from "next/link";
 import Logo from "./Logo";
 import { Menu, X, ArrowRight } from "lucide-react";
+import { navigation } from "@/data/navigation";
+import { ButtonLink } from "@/components/ui/Button";
+import { siteCopy } from "@/data/content/shared";
+
 
 export default function MobileNav() {
   const [open, setOpen] = useState(false);
-
-  const links = [
-    {
-      name: "Home",
-      href: "/",
-    },
-    {
-      name: "About",
-      href: "/about",
-    },
-    {
-      name: "Services",
-      href: "/services",
-    },
-    {
-      name: "Careers",
-      href: "/careers",
-    },
-    {
-      name: "Contact",
-      href: "/contact",
-    },
-  ];
 
   return (
     <>
       <button
         onClick={() => setOpen(!open)}
         className="rounded-xl p-2 transition hover:bg-gray-100 lg:hidden"
-        aria-label="Toggle Menu"
+        aria-label={siteCopy["components_layout_MobileNav"]["attribute_001"]}
       >
         {open ? <X size={28} /> : <Menu size={28} />}
       </button>
@@ -56,33 +37,54 @@ export default function MobileNav() {
           <button
             onClick={() => setOpen(false)}
             className="rounded-lg p-2 transition hover:bg-gray-100"
-            aria-label="Close menu"
+            aria-label={siteCopy["components_layout_MobileNav"]["attribute_002"]}
           >
             <X size={28} />
           </button>
         </div>
 
         <nav className="flex flex-col px-6 py-8">
-          {links.map((link) => (
-            <Link
-              key={link.name}
-              href={link.href}
-              onClick={() => setOpen(false)}
-              className="flex items-center justify-between border-b border-gray-100 py-5 text-lg font-medium transition hover:text-[var(--ds-systems)]"
-            >
-              {link.name}
-              <ArrowRight size={18} />
-            </Link>
+          {navigation.map((item) => (
+            <div key={item.id} className="border-b border-gray-100">
+              <Link
+                href={item.href}
+                onClick={() => setOpen(false)}
+                className="flex items-center justify-between py-5 text-lg font-medium transition hover:text-[var(--ds-systems)]"
+              >
+                {item.label}
+                <ArrowRight size={18} />
+              </Link>
+              {item.children && (
+                <div className="grid grid-cols-1 gap-1 pb-4 pl-4 sm:grid-cols-2">
+                  {item.children.map((child) => (
+                    <Link
+                      key={child.id}
+                      href={child.href}
+                      onClick={() => setOpen(false)}
+                      className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-gray-600 transition hover:bg-gray-50 hover:text-[var(--ds-systems)]"
+                    >
+                      {child.icon && (
+                        <child.icon
+                          size={16}
+                          aria-hidden="true"
+                          className="shrink-0 text-[var(--ds-systems)]"
+                        />
+                      )}
+                      {child.label}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
           ))}
 
-          <Link
+          <ButtonLink
             href="/contact"
             onClick={() => setOpen(false)}
-            className="mt-8 flex items-center justify-center gap-2 rounded-xl bg-[var(--ds-systems)] px-6 py-4 text-base font-semibold text-white transition hover:opacity-90"
+            className="mt-8 w-full"
           >
-            Get a Quote
-            <ArrowRight size={18} />
-          </Link>
+            {siteCopy["components_layout_MobileNav"]["text_003"]}<ArrowRight size={18} />
+          </ButtonLink>
         </nav>
       </div>
     </>

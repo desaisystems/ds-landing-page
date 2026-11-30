@@ -1,7 +1,9 @@
 "use client";
-import Link from "next/link";
 import Container from "@/components/layout/Container";
+import { Button, ButtonLink } from "@/components/ui/Button";
 import { ArrowRight, Sparkles } from "lucide-react";
+import { siteCopy } from "@/data/content/contact";
+
 
 export default function Hero() {
   return (
@@ -25,40 +27,27 @@ export default function Hero() {
             }}
           >
             <Sparkles size={16} />
-            Contact Desai Systems
-          </span>
+            {siteCopy["components_contact_Hero"]["text_001"]}</span>
 
           <h1
             id="contact-heading"
             className="mt-6 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl xl:text-7xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Let's Build Your
-            <span className="block" style={{ color: "var(--ds-systems)" }}>
-              Next Digital Product
-            </span>
+            {siteCopy["components_contact_Hero"]["text_002"]}<span className="block" style={{ color: "var(--ds-systems)" }}>
+              {siteCopy["components_contact_Hero"]["text_003"]}</span>
           </h1>
 
           <p className="mx-auto mt-8 max-w-3xl text-lg leading-8 text-gray-600 sm:text-xl">
-            Looking for a trusted <strong>software development company</strong>?
-            Desai Systems specializes in{" "}
-            <strong>custom software development</strong>,{" "}
-            <strong>web development</strong>,{" "}
-            <strong>mobile app development</strong>,{" "}
-            <strong>AI solutions</strong>, SaaS platforms, cloud applications,
-            UI/UX design, and enterprise software. Tell us about your project,
-            and let's create something exceptional together.
-          </p>
+            {siteCopy["components_contact_Hero"]["text_004"]}<strong>{siteCopy["components_contact_Hero"]["text_005"]}</strong>{siteCopy["components_contact_Hero"]["text_006"]}{siteCopy["components_contact_Hero"]["expression_007"]}
+            <strong>{siteCopy["components_contact_Hero"]["text_008"]}</strong>{siteCopy["components_contact_Hero"]["text_009"]}{siteCopy["components_contact_Hero"]["expression_010"]}
+            <strong>{siteCopy["components_contact_Hero"]["text_011"]}</strong>{siteCopy["components_contact_Hero"]["text_012"]}{siteCopy["components_contact_Hero"]["expression_013"]}
+            <strong>{siteCopy["components_contact_Hero"]["text_014"]}</strong>{siteCopy["components_contact_Hero"]["text_015"]}{siteCopy["components_contact_Hero"]["expression_016"]}
+            <strong>{siteCopy["components_contact_Hero"]["text_017"]}</strong>{siteCopy["components_contact_Hero"]["text_018"]}</p>
 
           {/* Highlights */}
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
-            {[
-              "Free Consultation",
-              "Fast Response",
-              "Custom Solutions",
-              "Latest Technologies",
-              "Worldwide Services",
-            ].map((item) => (
+            {siteCopy["components_contact_Hero"]["list_001"].map((item) => (
               <span
                 key={item}
                 className="rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-medium text-gray-700"
@@ -70,36 +59,30 @@ export default function Hero() {
 
           {/* CTA */}
           <div className="mt-12 flex flex-col justify-center gap-4 sm:flex-row">
-            <button
+            <Button
               type="button"
+              size="md"
               onClick={() => {
                 document.getElementById("contact-form")?.scrollIntoView({
                   behavior: "smooth",
                   block: "start",
                 });
               }}
-              className="inline-flex items-center justify-center gap-2 rounded-xl px-7 py-4 font-semibold text-white transition hover:opacity-90 cursor-pointer"
-              style={{ backgroundColor: "var(--ds-systems)" }}
             >
-              Start Your Project
-              <ArrowRight size={18} />
-            </button>
+              {siteCopy["components_contact_Hero"]["text_019"]}<ArrowRight size={18} />
+            </Button>
 
-            <Link
+            <ButtonLink
               href="mailto:hello@desaisystems.com"
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-gray-300 bg-white px-8 py-4 font-semibold text-gray-700 transition duration-300 hover:border-[var(--ds-systems)] hover:text-[var(--ds-systems)]"
+              variant="outline"
+              size="lg"
             >
-              Email Us
-              <ArrowRight size={18} />
-            </Link>
+              {siteCopy["components_contact_Hero"]["text_020"]}<ArrowRight size={18} />
+            </ButtonLink>
           </div>
 
           <p className="mx-auto mt-8 max-w-3xl text-sm leading-7 text-gray-500">
-            We work with startups, growing businesses, and enterprises to
-            deliver scalable web applications, mobile apps, AI-powered
-            solutions, SaaS platforms, cloud applications, and custom software
-            tailored to business needs.
-          </p>
+            {siteCopy["components_contact_Hero"]["text_021"]}</p>
         </div>
       </Container>
     </section>

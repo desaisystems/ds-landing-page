@@ -1,17 +1,8 @@
 import Container from "@/components/layout/Container";
+import { siteCopy } from "@/data/content/careers";
 
-const tech = [
-  "React",
-  "Next.js",
-  "TypeScript",
-  "Node.js",
-  "Flutter",
-  "MongoDB",
-  "PostgreSQL",
-  "Docker",
-  "Python",
-  "AI / OpenAI",
-];
+
+const tech = siteCopy["components_careers_Technologies"]["list_tech"];
 
 export default function Technologies() {
   return (
@@ -22,8 +13,7 @@ export default function Technologies() {
             className="text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Technologies You&apos;ll Work With
-          </h2>
+            {siteCopy["components_careers_Technologies"]["text_001"]}</h2>
         </div>
 
         <div className="mt-12 flex flex-wrap justify-center gap-4">

@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import { siteAssets, siteOrigin } from "@/data/assets";
+import { createSocialMetadata } from "@/lib/seo";
 
+import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import Hero from "@/components/careers/Hero";
 import WhyJoin from "@/components/careers/WhyJoin";
 import LifeAtDesai from "@/components/careers/LifeAtDesai";
@@ -10,53 +13,33 @@ import Benefits from "@/components/careers/Benefits";
 import FAQ from "@/components/careers/FAQ";
 import CTA from "@/components/careers/CTA";
 import Footer from "@/components/sections/Footer";
+import { siteCopy } from "@/data/content/careers";
 
-const url = "https://desaisystems.com/careers";
+
+const url = `${siteOrigin}/careers`;
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://desaisystems.com"),
 
-  title:
-    "Careers | Software Developer Jobs, AI & Web Development Careers | Desai Systems",
+  title: siteCopy["app_careers_page"]["property_title_001"],
 
   description:
-    "Explore software developer careers at Desai Systems. Join our team for web development, mobile app development, AI engineering, UI/UX design, DevOps, cloud computing, and custom software development opportunities.",
+    siteCopy["app_careers_page"]["property_description_002"],
 
-  keywords: [
-    "Desai Systems Careers",
-    "Software Developer Jobs",
-    "Software Engineer Jobs",
-    "Web Developer Jobs",
-    "React Developer Jobs",
-    "Next.js Careers",
-    "Flutter Developer Jobs",
-    "Node.js Developer Jobs",
-    "Frontend Developer Jobs",
-    "Backend Developer Jobs",
-    "Full Stack Developer Jobs",
-    "AI Engineer Jobs",
-    "DevOps Engineer Jobs",
-    "UI UX Designer Jobs",
-    "Software Company Careers",
-    "IT Jobs India",
-    "Remote Software Jobs",
-    "Software Development Careers",
-    "Technology Jobs",
-    "Engineering Careers",
-  ],
+  keywords: [...siteCopy["app_careers_page"]["list_keywords"]],
 
   authors: [
     {
-      name: "Desai Systems",
+      name: siteCopy["app_careers_page"]["property_name_003"],
       url: "https://desaisystems.com",
     },
   ],
 
-  creator: "Desai Systems",
+  creator: siteCopy["app_careers_page"]["property_name_003"],
 
-  publisher: "Desai Systems",
+  publisher: siteCopy["app_careers_page"]["property_name_003"],
 
-  category: "Technology",
+  category: siteCopy["app_careers_page"]["property_category"],
 
   alternates: {
     canonical: url,
@@ -75,46 +58,17 @@ export const metadata: Metadata = {
     },
   },
 
-  openGraph: {
-    type: "website",
-    locale: "en_US",
+  ...createSocialMetadata({
+    title: siteCopy["app_careers_page"]["property_title_004"],
+    description:
+      siteCopy["app_careers_page"]["property_description_005"],
     url,
-
-    siteName: "Desai Systems",
-
-    title:
-      "Careers | Software Developer Jobs & Technology Careers | Desai Systems",
-
-    description:
-      "Join Desai Systems and build web applications, AI solutions, mobile apps, SaaS products, enterprise software, and cloud platforms.",
-
-    images: [
-      {
-        url: "/images/og-careers.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Careers at Desai Systems",
-      },
-    ],
-  },
-
-  twitter: {
-    card: "summary_large_image",
-
-    title: "Careers | Desai Systems",
-
-    description:
-      "Software engineering, AI, web development, mobile development, DevOps, UI/UX and technology careers at Desai Systems.",
-
-    creator: "@desaisystems",
-
-    images: ["/images/og-careers.jpg"],
-  },
+  }),
 
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: siteAssets.brand.favicon,
+    shortcut: siteAssets.brand.favicon,
+    apple: siteAssets.brand.appleTouchIcon,
   },
 };
 
@@ -126,10 +80,10 @@ const careersPageSchema = {
 
   url,
 
-  name: "Careers at Desai Systems",
+  name: siteCopy["app_careers_page"]["property_name_006"],
 
   description:
-    "Explore career opportunities in software engineering, AI, web development, mobile development, cloud computing, DevOps, UI/UX, and enterprise software.",
+    siteCopy["app_careers_page"]["property_description_007"],
 
   isPartOf: {
     "@type": "WebSite",
@@ -150,13 +104,13 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 1,
-      name: "Home",
+      name: siteCopy["app_careers_page"]["property_name_008"],
       item: "https://desaisystems.com",
     },
     {
       "@type": "ListItem",
       position: 2,
-      name: "Careers",
+      name: siteCopy["app_careers_page"]["property_name_009"],
       item: url,
     },
   ],
@@ -169,53 +123,25 @@ const hiringOrganizationSchema = {
 
   "@id": "https://desaisystems.com/#organization",
 
-  name: "Desai Systems",
+  name: siteCopy["app_careers_page"]["property_name_010"],
 
   url: "https://desaisystems.com",
 
   logo: {
     "@type": "ImageObject",
-    url: "https://desaisystems.com/images/ds_logo.png",
+    url: `${siteOrigin}${siteAssets.brand.logo}`,
   },
 
-  image: "https://desaisystems.com/images/ds_logo.png",
+  image: `${siteOrigin}${siteAssets.brand.logo}`,
 
   description:
-    "Desai Systems is a custom software development company building web applications, mobile apps, AI solutions, SaaS platforms, cloud software, enterprise systems, and digital products.",
+    siteCopy["app_careers_page"]["property_description_011"],
 
   sameAs: [
     "https://linkedin.com/company/desaisystems",
     "https://github.com/desaisystems",
     "https://x.com/desaisystems",
   ],
-};
-
-const jobPostingSchema = {
-  "@context": "https://schema.org",
-
-  "@type": "JobPosting",
-
-  title: "Software Developer",
-
-  description:
-    "Desai Systems regularly hires talented software engineers, frontend developers, backend developers, full-stack developers, AI engineers, UI/UX designers, DevOps engineers, and cloud engineers.",
-
-  hiringOrganization: {
-    "@id": "https://desaisystems.com/#organization",
-  },
-
-  employmentType: "FULL_TIME",
-
-  jobLocationType: "TELECOMMUTE",
-
-  applicantLocationRequirements: {
-    "@type": "Country",
-    name: "India",
-  },
-
-  url,
-
-  directApply: true,
 };
 
 export default function CareersPage() {
@@ -242,14 +168,8 @@ export default function CareersPage() {
         }}
       />
 
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jobPostingSchema),
-        }}
-      />
-
       <main>
+        <Breadcrumbs items={[{ label: siteCopy["app_careers_page"]["property_label_012"], href: "/" }, { label: siteCopy["app_careers_page"]["property_label_013"] }]} />
         <Hero />
         <WhyJoin />
         <LifeAtDesai />

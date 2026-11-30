@@ -7,42 +7,44 @@ import {
   Clock,
   Globe,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/privacy";
+
 
 const cookies = [
   {
-    title: "Essential Cookies",
+    title: siteCopy["components_privacy_Cookies"]["property_title_001"],
     description:
-      "These cookies are necessary for the website to function properly, enabling core features such as page navigation, security, and accessibility.",
+      siteCopy["components_privacy_Cookies"]["property_description_002"],
     icon: Cookie,
   },
   {
-    title: "Analytics Cookies",
+    title: siteCopy["components_privacy_Cookies"]["property_title_003"],
     description:
-      "Analytics cookies help us understand how visitors interact with our website so we can improve performance, usability, and overall user experience.",
+      siteCopy["components_privacy_Cookies"]["property_description_004"],
     icon: BarChart3,
   },
   {
-    title: "Preference Cookies",
+    title: siteCopy["components_privacy_Cookies"]["property_title_005"],
     description:
-      "These cookies remember your preferences and settings to provide a more personalized browsing experience during future visits.",
+      siteCopy["components_privacy_Cookies"]["property_description_006"],
     icon: Settings,
   },
   {
-    title: "Security Cookies",
+    title: siteCopy["components_privacy_Cookies"]["property_title_007"],
     description:
-      "Security-related cookies help protect our website against malicious activity, unauthorized access, and fraudulent behavior.",
+      siteCopy["components_privacy_Cookies"]["property_description_008"],
     icon: ShieldCheck,
   },
   {
-    title: "Session Cookies",
+    title: siteCopy["components_privacy_Cookies"]["property_title_009"],
     description:
-      "Temporary session cookies are automatically deleted when you close your browser and help maintain secure browsing sessions.",
+      siteCopy["components_privacy_Cookies"]["property_description_010"],
     icon: Clock,
   },
   {
-    title: "Third-Party Cookies",
+    title: siteCopy["components_privacy_Cookies"]["property_title_011"],
     description:
-      "Some trusted third-party services integrated into our website may use cookies to provide analytics, functionality, or embedded content.",
+      siteCopy["components_privacy_Cookies"]["property_description_012"],
     icon: Globe,
   },
 ];
@@ -62,24 +64,17 @@ export default function Cookies() {
               color: "var(--ds-systems)",
             }}
           >
-            Cookies
-          </span>
+            {siteCopy["components_privacy_Cookies"]["text_013"]}</span>
 
           <h2
             id="cookies-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Cookies & Tracking Technologies
-          </h2>
+            {siteCopy["components_privacy_Cookies"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Desai Systems uses cookies and similar technologies to enhance your
-            browsing experience, improve website performance, analyze visitor
-            behavior, and provide secure, reliable services. Cookies are small
-            text files stored on your device that help our website function
-            effectively.
-          </p>
+            {siteCopy["components_privacy_Cookies"]["text_015"]}</p>
         </div>
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -123,24 +118,15 @@ export default function Cookies() {
             className="text-2xl font-bold"
             style={{ color: "var(--ds-desai)" }}
           >
-            Managing Cookies
-          </h3>
+            {siteCopy["components_privacy_Cookies"]["text_016"]}</h3>
 
           <p className="mt-4 leading-8 text-gray-600">
-            Most web browsers allow you to control, disable, or delete cookies
-            through your browser settings. Please note that disabling certain
-            cookies may affect the functionality and performance of our website
-            and some features may not work as intended.
-          </p>
+            {siteCopy["components_privacy_Cookies"]["text_017"]}</p>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Learn how Desai Systems uses cookies, analytics cookies, security
-          cookies, session cookies, preference cookies, website tracking
-          technologies, browser cookies, and third-party cookies to improve
-          website functionality, security, and user experience.
-        </div>
+          {siteCopy["components_privacy_Cookies"]["text_018"]}</div>
       </Container>
     </section>
   );

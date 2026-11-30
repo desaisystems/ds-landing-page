@@ -3,29 +3,10 @@
 import { useState } from "react";
 import Container from "@/components/layout/Container";
 import { ChevronDown } from "lucide-react";
+import { siteCopy } from "@/data/content/contact";
 
-const faqs = [
-  {
-    q: "How quickly will you respond to my inquiry?",
-    a: "We usually respond within one business day. For urgent project inquiries, our team aims to reply as quickly as possible.",
-  },
-  {
-    q: "Do you work with international clients?",
-    a: "Yes. Desai Systems works with startups, businesses, and enterprises worldwide through remote collaboration and online meetings.",
-  },
-  {
-    q: "Can you build custom software for my business?",
-    a: "Absolutely. We specialize in custom software development tailored to your business requirements, workflows, and long-term goals.",
-  },
-  {
-    q: "What services does Desai Systems provide?",
-    a: "We provide custom software development, web development, mobile app development, AI solutions, SaaS development, UI/UX design, cloud solutions, API development, and software consulting.",
-  },
-  {
-    q: "Can I request a free project consultation?",
-    a: "Yes. We offer a free initial consultation to understand your project requirements and recommend the best technical approach.",
-  },
-];
+
+const faqs = siteCopy["components_contact_FAQ"]["list_faqs"];
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -64,21 +45,17 @@ export default function FAQ() {
               color: "var(--ds-systems)",
             }}
           >
-            FAQs
-          </span>
+            {siteCopy["components_contact_FAQ"]["text_001"]}</span>
 
           <h2
             id="contact-faq-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Frequently Asked Questions
-          </h2>
+            {siteCopy["components_contact_FAQ"]["text_002"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Find answers to common questions about our software development
-            services, project process, pricing, and consultation.
-          </p>
+            {siteCopy["components_contact_FAQ"]["text_003"]}</p>
         </div>
 
         <div className="mx-auto mt-14 max-w-4xl space-y-5">
@@ -133,11 +110,7 @@ export default function FAQ() {
 
         {/* SEO */}
         <div className="sr-only">
-          Frequently asked questions about contacting Desai Systems including
-          custom software development, web development, mobile application
-          development, AI solutions, SaaS development, consultation, pricing,
-          project timelines, and international software development services.
-        </div>
+          {siteCopy["components_contact_FAQ"]["text_004"]}</div>
       </Container>
     </section>
   );

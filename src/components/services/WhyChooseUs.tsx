@@ -7,42 +7,44 @@ import {
   Clock3,
   Headset,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/services";
+
 
 const reasons = [
   {
-    title: "Experienced Team",
+    title: siteCopy["components_services_WhyChooseUs"]["property_title_001"],
     description:
-      "Our skilled developers, designers, and technology consultants bring expertise across modern web, mobile, cloud, and AI technologies.",
+      siteCopy["components_services_WhyChooseUs"]["property_description_002"],
     icon: Users,
   },
   {
-    title: "Quality First",
+    title: siteCopy["components_services_WhyChooseUs"]["property_title_003"],
     description:
-      "Every solution is built with clean architecture, secure coding practices, rigorous testing, and long-term scalability in mind.",
+      siteCopy["components_services_WhyChooseUs"]["property_description_004"],
     icon: Award,
   },
   {
-    title: "Transparent Communication",
+    title: siteCopy["components_services_WhyChooseUs"]["property_title_005"],
     description:
-      "We keep you informed throughout every stage of development with clear timelines, regular updates, and collaborative planning.",
+      siteCopy["components_services_WhyChooseUs"]["property_description_006"],
     icon: ShieldCheck,
   },
   {
-    title: "Fast & Agile Delivery",
+    title: siteCopy["components_services_WhyChooseUs"]["property_title_007"],
     description:
-      "Using agile development methodologies, we deliver projects faster while maintaining flexibility for evolving business needs.",
+      siteCopy["components_services_WhyChooseUs"]["property_description_008"],
     icon: Zap,
   },
   {
-    title: "On-Time Project Delivery",
+    title: siteCopy["components_services_WhyChooseUs"]["property_title_009"],
     description:
-      "We prioritize timely execution and efficient project management to ensure your product launches as planned.",
+      siteCopy["components_services_WhyChooseUs"]["property_description_010"],
     icon: Clock3,
   },
   {
-    title: "Long-Term Partnership",
+    title: siteCopy["components_services_WhyChooseUs"]["property_title_011"],
     description:
-      "Beyond project delivery, we provide maintenance, feature enhancements, technical support, and continuous improvements.",
+      siteCopy["components_services_WhyChooseUs"]["property_description_012"],
     icon: Headset,
   },
 ];
@@ -62,22 +64,17 @@ export default function WhyChooseUs() {
               color: "var(--ds-systems)",
             }}
           >
-            Why Choose Desai Systems
-          </span>
+            {siteCopy["components_services_WhyChooseUs"]["text_013"]}</span>
 
           <h2
             id="why-choose-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Your Trusted Technology Partner
-          </h2>
+            {siteCopy["components_services_WhyChooseUs"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            At Desai Systems, we combine technical expertise, innovative
-            thinking, and a client-first approach to deliver reliable digital
-            solutions that help businesses grow with confidence.
-          </p>
+            {siteCopy["components_services_WhyChooseUs"]["text_015"]}</p>
         </div>
 
         <div className="mt-14 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
@@ -121,20 +118,20 @@ export default function WhyChooseUs() {
           <div className="grid gap-8 text-center sm:grid-cols-2 lg:grid-cols-4">
             {[
               {
-                value: "100%",
-                label: "Client-Focused Solutions",
+                value: siteCopy["components_services_WhyChooseUs"]["property_value_016"],
+                label: siteCopy["components_services_WhyChooseUs"]["property_label_017"],
               },
               {
-                value: "Modern",
-                label: "Technology Stack",
+                value: siteCopy["components_services_WhyChooseUs"]["property_value_018"],
+                label: siteCopy["components_services_WhyChooseUs"]["property_label_019"],
               },
               {
-                value: "Secure",
-                label: "Development Practices",
+                value: siteCopy["components_services_WhyChooseUs"]["property_value_020"],
+                label: siteCopy["components_services_WhyChooseUs"]["property_label_021"],
               },
               {
-                value: "Ongoing",
-                label: "Support & Maintenance",
+                value: siteCopy["components_services_WhyChooseUs"]["property_value_022"],
+                label: siteCopy["components_services_WhyChooseUs"]["property_label_023"],
               },
             ].map((item) => (
               <div key={item.label}>
@@ -153,11 +150,7 @@ export default function WhyChooseUs() {
 
         {/* SEO */}
         <div className="sr-only">
-          Choose Desai Systems for custom software development, web development,
-          mobile app development, cloud solutions, AI services, secure software
-          engineering, agile development, transparent communication, and
-          long-term technical support.
-        </div>
+          {siteCopy["components_services_WhyChooseUs"]["text_024"]}</div>
       </Container>
     </section>
   );

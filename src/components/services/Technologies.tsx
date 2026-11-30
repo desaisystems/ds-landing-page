@@ -9,100 +9,97 @@ import {
   GitBranch,
   Smartphone,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/services";
+
 
 const technologies = [
   {
-    category: "Frontend",
+    category: siteCopy["components_services_Technologies"]["property_category_013"],
     icon: Atom,
-    items: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "JavaScript",
-      "Tailwind CSS",
-      "HTML5",
-      "CSS3",
-    ],
+    items: siteCopy["components_services_Technologies"]["list_items_001"],
   },
   {
-    category: "Backend",
+    category: siteCopy["components_services_Technologies"]["property_category_014"],
     icon: Server,
-    items: [
-      "Node.js",
-      "Express.js",
-      "REST APIs",
-      "GraphQL",
-      "Authentication",
-      "Microservices",
-    ],
+    items: siteCopy["components_services_Technologies"]["list_items_002"],
   },
   {
-    category: "Database",
+    category: siteCopy["components_services_Technologies"]["property_category_015"],
     icon: Database,
-    items: [
-      "MongoDB",
-      "PostgreSQL",
-      "MySQL",
-      "Firebase",
-      "Redis",
-    ],
+    items: siteCopy["components_services_Technologies"]["list_items_003"],
   },
   {
-    category: "Cloud & DevOps",
+    category: siteCopy["components_services_Technologies"]["property_category_016"],
     icon: Cloud,
-    items: [
-      "AWS",
-      "Google Cloud",
-      "Azure",
-      "Docker",
-      "CI/CD",
-      "Vercel",
-    ],
+    items: siteCopy["components_services_Technologies"]["list_items_004"],
   },
   {
-    category: "Mobile",
+    category: siteCopy["components_services_Technologies"]["property_category_017"],
     icon: Smartphone,
-    items: [
-      "React Native",
-      "Flutter",
-      "Android",
-      "iOS",
-      "Expo",
-    ],
+    items: siteCopy["components_services_Technologies"]["list_items_005"],
   },
   {
-    category: "AI & Automation",
+    category: siteCopy["components_services_Technologies"]["property_category_018"],
     icon: Cpu,
-    items: [
-      "OpenAI",
-      "Machine Learning",
-      "Chatbots",
-      "Automation",
-      "AI APIs",
-    ],
+    items: siteCopy["components_services_Technologies"]["list_items_006"],
   },
   {
-    category: "Security",
+    category: siteCopy["components_services_Technologies"]["property_category_019"],
     icon: ShieldCheck,
-    items: [
-      "JWT",
-      "OAuth",
-      "SSL",
-      "Encryption",
-      "Role-Based Access",
-    ],
+    items: siteCopy["components_services_Technologies"]["list_items_007"],
   },
   {
-    category: "Version Control",
+    category: siteCopy["components_services_Technologies"]["property_category_020"],
     icon: GitBranch,
-    items: [
-      "Git",
-      "GitHub",
-      "GitLab",
-      "Bitbucket",
-    ],
+    items: siteCopy["components_services_Technologies"]["list_items_008"],
   },
 ];
+
+const technologyBrandColors: Record<string, string> = {
+  React: "#087ea4",
+  "Next.js": "#111827",
+  TypeScript: "#3178c6",
+  JavaScript: "#9a7600",
+  "Tailwind CSS": "#0891b2",
+  HTML5: "#c2410c",
+  CSS3: "#264de4",
+  "Node.js": "#3c873a",
+  "Express.js": "#374151",
+  "REST APIs": "#0f766e",
+  GraphQL: "#c0267a",
+  Authentication: "#7c3aed",
+  Microservices: "#2563eb",
+  MongoDB: "#16864a",
+  PostgreSQL: "#336791",
+  MySQL: "#00758f",
+  Firebase: "#c77700",
+  Redis: "#b91c1c",
+  AWS: "#b45309",
+  "Google Cloud": "#2563eb",
+  Azure: "#0078d4",
+  Docker: "#086dd7",
+  "CI/CD": "#6d28d9",
+  Vercel: "#111827",
+  "React Native": "#087ea4",
+  Flutter: "#02569b",
+  Android: "#3d8b40",
+  iOS: "#475569",
+  Expo: "#4630eb",
+  OpenAI: "#0f766e",
+  "Machine Learning": "#7c3aed",
+  Chatbots: "#2563eb",
+  Automation: "#c2410c",
+  "AI APIs": "#0f766e",
+  JWT: "#7c3aed",
+  OAuth: "#2563eb",
+  SSL: "#16864a",
+  Encryption: "#0f766e",
+  "Role-Based Access": "#475569",
+  Git: "#e34f26",
+  GitHub: "#111827",
+  GitLab: "#e24329",
+  Bitbucket: "#0052cc",
+};
 
 export default function Technologies() {
   return (
@@ -119,22 +116,17 @@ export default function Technologies() {
               color: "var(--ds-systems)",
             }}
           >
-            Technologies We Use
-          </span>
+            {siteCopy["components_services_Technologies"]["text_009"]}</span>
 
           <h2
             id="technologies-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Modern Technology Stack
-          </h2>
+            {siteCopy["components_services_Technologies"]["text_010"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            We leverage industry-leading technologies, frameworks, and cloud
-            platforms to build secure, scalable, and high-performing software
-            solutions tailored to your business.
-          </p>
+            {siteCopy["components_services_Technologies"]["text_011"]}</p>
         </div>
 
         <div className="mt-14 grid gap-8 md:grid-cols-2 xl:grid-cols-4">
@@ -165,12 +157,28 @@ export default function Technologies() {
                   {tech.category}
                 </h3>
 
-                <div className="mt-5 flex flex-wrap gap-2">
+                <div
+                  className="technology-badge-scroll mt-5 -mx-2 flex gap-2 overflow-x-auto px-2 pb-2"
+                  role="region"
+                  aria-label={`${tech.category} technologies`}
+                  tabIndex={0}
+                >
                   {tech.items.map((item) => (
                     <span
                       key={item}
-                      className="rounded-full bg-gray-100 px-3 py-1.5 text-sm font-medium text-gray-700"
+                      className="inline-flex shrink-0 items-center gap-2 rounded-full border px-3 py-1.5 text-sm font-medium text-gray-700"
+                      style={{
+                        borderColor: `${technologyBrandColors[item] ?? "#014bb8"}55`,
+                        backgroundColor: `${technologyBrandColors[item] ?? "#014bb8"}12`,
+                      }}
                     >
+                      <span
+                        aria-hidden="true"
+                        className="size-2 rounded-full"
+                        style={{
+                          backgroundColor: technologyBrandColors[item] ?? "#014bb8",
+                        }}
+                      />
                       {item}
                     </span>
                   ))}
@@ -182,11 +190,7 @@ export default function Technologies() {
 
         {/* SEO */}
         <div className="sr-only">
-          Desai Systems builds software using React, Next.js, Node.js,
-          TypeScript, MongoDB, PostgreSQL, AWS, Google Cloud, Docker, React
-          Native, Flutter, OpenAI, AI technologies, cloud computing, DevOps,
-          Git, GitHub, and modern web development frameworks.
-        </div>
+          {siteCopy["components_services_Technologies"]["text_012"]}</div>
       </Container>
     </section>
   );

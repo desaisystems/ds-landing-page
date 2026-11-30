@@ -1,6 +1,8 @@
-import Link from "next/link";
 import Container from "@/components/layout/Container";
 import { ArrowRight, ShieldCheck } from "lucide-react";
+import { ButtonLink } from "@/components/ui/Button";
+import { siteCopy } from "@/data/content/privacy";
+
 
 export default function CTA() {
   return (
@@ -8,7 +10,7 @@ export default function CTA() {
       <Container>
         <div
           className="relative overflow-hidden rounded-3xl px-8 py-14 text-center text-white shadow-xl sm:px-12 lg:px-16 lg:py-20"
-          style={{ backgroundColor: "var(--ds-systems)" }}
+          style={{ backgroundColor: "var(--ds-panel)" }}
         >
           {/* Background */}
           <div className="pointer-events-none absolute inset-0">
@@ -22,42 +24,28 @@ export default function CTA() {
             </div>
 
             <h2 className="mt-8 text-3xl font-bold sm:text-4xl lg:text-5xl">
-              Your Privacy Is Our Priority
-            </h2>
+              {siteCopy["components_privacy_CTA"]["text_001"]}</h2>
 
             <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-blue-100">
-              We are committed to maintaining transparency, protecting your
-              personal information, and ensuring the highest standards of data
-              security. If you have any questions about this Privacy Policy or
-              how we handle your information, our team is here to help.
-            </p>
+              {siteCopy["components_privacy_CTA"]["text_002"]}</p>
 
             <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
-              <Link
+              <ButtonLink
                 href="/contact"
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 font-semibold transition hover:bg-gray-100"
-                style={{ color: "var(--ds-systems)" }}
+                variant="light"
               >
-                Contact Us
-                <ArrowRight size={18} />
-              </Link>
+                {siteCopy["components_privacy_CTA"]["text_003"]}<ArrowRight size={18} />
+              </ButtonLink>
 
-              <Link
+              <ButtonLink
                 href="mailto:hello@desaisystems.com"
-                className="inline-flex items-center justify-center rounded-xl border border-white/30 px-7 py-4 font-semibold text-white transition hover:bg-white/10"
+                variant="outline-light"
               >
-                hello@desaisystems.com
-              </Link>
+                {siteCopy["components_privacy_CTA"]["text_004"]}</ButtonLink>
             </div>
 
             <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
-              {[
-                "Privacy First",
-                "Secure Data",
-                "Transparent Policies",
-                "Trusted Partner",
-                "GDPR Friendly",
-              ].map((item) => (
+              {siteCopy["components_privacy_CTA"]["list_001"].map((item) => (
                 <span
                   key={item}
                   className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm"
@@ -71,11 +59,7 @@ export default function CTA() {
 
         {/* SEO */}
         <div className="sr-only">
-          Contact Desai Systems regarding privacy policy, data protection,
-          cookies, GDPR compliance, software development services, website
-          development, mobile app development, AI solutions, cloud services,
-          SaaS development, and enterprise software consulting.
-        </div>
+          {siteCopy["components_privacy_CTA"]["text_005"]}</div>
       </Container>
     </section>
   );

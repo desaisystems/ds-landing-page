@@ -7,42 +7,44 @@ import {
   Lock,
   CheckCircle2,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/privacy";
+
 
 const services = [
   {
-    title: "Hosting Providers",
+    title: siteCopy["components_privacy_ThirdPartyServices"]["property_title_001"],
     description:
-      "Our website and applications may be hosted using trusted cloud infrastructure providers that help ensure reliability, security, and performance.",
+      siteCopy["components_privacy_ThirdPartyServices"]["property_description_002"],
     icon: Cloud,
   },
   {
-    title: "Analytics Services",
+    title: siteCopy["components_privacy_ThirdPartyServices"]["property_title_003"],
     description:
-      "We may use website analytics tools to understand visitor behavior, improve user experience, and optimize website performance.",
+      siteCopy["components_privacy_ThirdPartyServices"]["property_description_004"],
     icon: BarChart3,
   },
   {
-    title: "Email & Communication",
+    title: siteCopy["components_privacy_ThirdPartyServices"]["property_title_005"],
     description:
-      "Trusted email service providers may be used to deliver responses, project updates, newsletters, or customer communications.",
+      siteCopy["components_privacy_ThirdPartyServices"]["property_description_006"],
     icon: Mail,
   },
   {
-    title: "Secure Infrastructure",
+    title: siteCopy["components_privacy_ThirdPartyServices"]["property_title_007"],
     description:
-      "Third-party security services help protect our website from unauthorized access, cyber threats, and malicious activity.",
+      siteCopy["components_privacy_ThirdPartyServices"]["property_description_008"],
     icon: Shield,
   },
   {
-    title: "Data Protection",
+    title: siteCopy["components_privacy_ThirdPartyServices"]["property_title_009"],
     description:
-      "All trusted partners are expected to implement appropriate security measures and process data only for authorized purposes.",
+      siteCopy["components_privacy_ThirdPartyServices"]["property_description_010"],
     icon: Lock,
   },
   {
-    title: "Limited Data Sharing",
+    title: siteCopy["components_privacy_ThirdPartyServices"]["property_title_011"],
     description:
-      "We never sell your personal information. Data is shared only when necessary to deliver our services or comply with legal obligations.",
+      siteCopy["components_privacy_ThirdPartyServices"]["property_description_012"],
     icon: CheckCircle2,
   },
 ];
@@ -62,24 +64,17 @@ export default function ThirdPartyServices() {
               color: "var(--ds-systems)",
             }}
           >
-            Third-Party Services
-          </span>
+            {siteCopy["components_privacy_ThirdPartyServices"]["text_013"]}</span>
 
           <h2
             id="third-party-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Trusted Third-Party Providers
-          </h2>
+            {siteCopy["components_privacy_ThirdPartyServices"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Desai Systems works with carefully selected third-party service
-            providers to operate our website, improve our services, and deliver
-            the best possible experience. These providers only receive the
-            information necessary to perform their specific services and are
-            expected to protect your data.
-          </p>
+            {siteCopy["components_privacy_ThirdPartyServices"]["text_015"]}</p>
         </div>
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -123,25 +118,15 @@ export default function ThirdPartyServices() {
             className="text-2xl font-bold"
             style={{ color: "var(--ds-desai)" }}
           >
-            Our Commitment
-          </h3>
+            {siteCopy["components_privacy_ThirdPartyServices"]["text_016"]}</h3>
 
           <p className="mt-5 leading-8 text-gray-600">
-            We carefully evaluate third-party providers before using their
-            services. Whenever possible, we work with providers that maintain
-            strong security practices and comply with applicable privacy and
-            data protection regulations. We only share information necessary for
-            them to perform their services on our behalf.
-          </p>
+            {siteCopy["components_privacy_ThirdPartyServices"]["text_017"]}</p>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Learn how Desai Systems works with trusted third-party providers,
-          cloud hosting services, analytics platforms, communication providers,
-          and security services while protecting customer privacy and personal
-          information.
-        </div>
+          {siteCopy["components_privacy_ThirdPartyServices"]["text_018"]}</div>
       </Container>
     </section>
   );

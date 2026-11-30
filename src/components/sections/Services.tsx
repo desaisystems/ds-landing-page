@@ -8,42 +8,45 @@ import {
   Smartphone,
 } from "lucide-react";
 import Container from "@/components/layout/Container";
+import { ButtonLink } from "@/components/ui/Button";
+import { siteCopy } from "@/data/content/home";
+
 
 const services = [
   {
-    title: "Web Development",
+    title: siteCopy["components_sections_Services"]["property_title_001"],
     description:
-      "Modern, scalable websites and web applications built for performance.",
+      siteCopy["components_sections_Services"]["property_description_002"],
     icon: Laptop,
   },
   {
-    title: "Mobile Apps",
+    title: siteCopy["components_sections_Services"]["property_title_003"],
     description:
-      "Native and cross-platform apps delivering seamless user experiences.",
+      siteCopy["components_sections_Services"]["property_description_004"],
     icon: Smartphone,
   },
   {
-    title: "AI Solutions",
+    title: siteCopy["components_sections_Services"]["property_title_005"],
     description:
-      "Custom AI integrations, automation, and intelligent business solutions.",
+      siteCopy["components_sections_Services"]["property_description_006"],
     icon: BrainCircuit,
   },
   {
-    title: "Cloud & DevOps",
+    title: siteCopy["components_sections_Services"]["property_title_007"],
     description:
-      "Cloud infrastructure, deployment pipelines, and scalable architecture.",
+      siteCopy["components_sections_Services"]["property_description_008"],
     icon: Cloud,
   },
   {
-    title: "UI/UX Design",
+    title: siteCopy["components_sections_Services"]["property_title_009"],
     description:
-      "Intuitive interfaces focused on usability, accessibility, and conversion.",
+      siteCopy["components_sections_Services"]["property_description_010"],
     icon: Palette,
   },
   {
-    title: "Enterprise Software",
+    title: siteCopy["components_sections_Services"]["property_title_011"],
     description:
-      "Tailored software that streamlines operations and drives business growth.",
+      siteCopy["components_sections_Services"]["property_description_012"],
     icon: Laptop,
   },
 ];
@@ -61,20 +64,16 @@ export default function Services() {
               color: "var(--ds-systems)",
             }}
           >
-            Our Services
-          </span>
+            {siteCopy["components_sections_Services"]["text_013"]}</span>
 
           <h2
             className="mt-4 text-3xl font-bold leading-tight sm:mt-5 sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Software Solutions Built Around Your Business
-          </h2>
+            {siteCopy["components_sections_Services"]["text_014"]}</h2>
 
           <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-gray-600 sm:text-lg sm:leading-8">
-            From concept to deployment, we deliver modern software solutions
-            that help businesses innovate, automate, and scale with confidence.
-          </p>
+            {siteCopy["components_sections_Services"]["text_015"]}</p>
         </div>
 
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:mt-14 lg:grid-cols-3">
@@ -126,8 +125,7 @@ export default function Services() {
     className="mt-6 inline-flex items-center gap-2 font-semibold transition-all duration-300 group-hover:gap-3"
     style={{ color: "var(--ds-systems)" }}
   >
-    Learn More
-    <ArrowRight className="h-4 w-4" />
+    {siteCopy["components_sections_Services"]["text_016"]}<ArrowRight className="h-4 w-4" />
   </Link>
 </div>
             );
@@ -136,13 +134,13 @@ export default function Services() {
 
         {/* Bottom CTA */}
         <div className="mt-12 text-center sm:mt-16">
-          <Link
+          <ButtonLink
             href="/services"
-            className="inline-flex items-center gap-2 rounded-xl border border-gray-300 px-6 py-3 font-semibold transition hover:border-[var(--ds-systems)] hover:text-[var(--ds-systems)]"
+            variant="outline"
+            size="sm"
           >
-            View All Services
-            <ArrowRight size={18} />
-          </Link>
+            {siteCopy["components_sections_Services"]["text_017"]}<ArrowRight size={18} />
+          </ButtonLink>
         </div>
       </Container>
     </section>

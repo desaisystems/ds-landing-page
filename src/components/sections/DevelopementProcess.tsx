@@ -7,48 +7,50 @@ import {
   Bug,
   Rocket,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/home";
+
 
 const process = [
   {
     step: "01",
-    title: "Discovery",
+    title: siteCopy["components_sections_DevelopementProcess"]["property_title_001"],
     description:
-      "We understand your business goals, challenges, and project requirements.",
+      siteCopy["components_sections_DevelopementProcess"]["property_description_002"],
     icon: Search,
   },
   {
     step: "02",
-    title: "Planning",
+    title: siteCopy["components_sections_DevelopementProcess"]["property_title_003"],
     description:
-      "We define the roadmap, technology stack, timelines, and project milestones.",
+      siteCopy["components_sections_DevelopementProcess"]["property_description_004"],
     icon: ClipboardList,
   },
   {
     step: "03",
-    title: "UI/UX Design",
+    title: siteCopy["components_sections_DevelopementProcess"]["property_title_005"],
     description:
-      "Our designers craft intuitive, user-friendly interfaces focused on great experiences.",
+      siteCopy["components_sections_DevelopementProcess"]["property_description_006"],
     icon: Palette,
   },
   {
     step: "04",
-    title: "Development",
+    title: siteCopy["components_sections_DevelopementProcess"]["property_title_007"],
     description:
-      "Our engineers build scalable, secure, and high-performance software solutions.",
+      siteCopy["components_sections_DevelopementProcess"]["property_description_008"],
     icon: Code2,
   },
   {
     step: "05",
-    title: "Testing",
+    title: siteCopy["components_sections_DevelopementProcess"]["property_title_009"],
     description:
-      "Every feature is thoroughly tested to ensure quality, security, and reliability.",
+      siteCopy["components_sections_DevelopementProcess"]["property_description_010"],
     icon: Bug,
   },
   {
     step: "06",
-    title: "Launch & Support",
+    title: siteCopy["components_sections_DevelopementProcess"]["property_title_011"],
     description:
-      "We deploy your product and provide ongoing maintenance, updates, and support.",
+      siteCopy["components_sections_DevelopementProcess"]["property_description_012"],
     icon: Rocket,
   },
 ];
@@ -66,20 +68,16 @@ export default function Process() {
               color: "var(--ds-systems)",
             }}
           >
-            Our Development Process
-          </span>
+            {siteCopy["components_sections_DevelopementProcess"]["text_013"]}</span>
 
           <h2
             className="mt-4 text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            From Idea to Launch
-          </h2>
+            {siteCopy["components_sections_DevelopementProcess"]["text_014"]}</h2>
 
           <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-gray-600 sm:text-lg sm:leading-8">
-            A proven development process that ensures transparency, quality, and
-            successful delivery at every stage.
-          </p>
+            {siteCopy["components_sections_DevelopementProcess"]["text_015"]}</p>
         </div>
 
         {/* Timeline */}
@@ -105,7 +103,7 @@ export default function Process() {
                       className="text-sm font-bold"
                       style={{ color: "var(--ds-systems)" }}
                     >
-                      Step {item.step}
+                      {siteCopy["components_sections_DevelopementProcess"]["text_016"]}{item.step}
                     </span>
 
                     <h3
@@ -124,7 +122,7 @@ export default function Process() {
                   <div
                     className="absolute left-0 flex h-12 w-12 items-center justify-center rounded-full border-4 border-white shadow-md lg:left-1/2 lg:-translate-x-1/2"
                     style={{
-                      backgroundColor: "var(--ds-systems)",
+                      backgroundColor: "var(--ds-action)",
                     }}
                   >
                     <Icon size={20} className="text-white" />

@@ -5,7 +5,7 @@ import { ChevronDown, Check } from "lucide-react";
 
 interface CustomSelectProps {
   label?: string;
-  options: string[];
+  options: readonly string[];
   value: string;
   onChange: (value: string) => void;
 }

@@ -2,21 +2,28 @@
 
 import { useState } from "react";
 import Container from "@/components/layout/Container";
+import { Button } from "@/components/ui/Button";
 import { Send } from "lucide-react";
 import CustomSelect from "@/components/ui/CustomSelect";
 import emailjs from "@emailjs/browser";
+import { siteCopy } from "@/data/content/contact";
+
 
 export default function ContactForm() {
   const [loading, setLoading] = useState(false);
-  const [service, setService] = useState("Custom Software Development");
-  const [budget, setBudget] = useState("Less than ₹50,000");
+  const [service, setService] = useState<string>(
+    siteCopy["components_contact_ContactForm"]["interaction_default_service"],
+  );
+  const [budget, setBudget] = useState<string>(
+    siteCopy["components_contact_ContactForm"]["interaction_default_budget"],
+  );
 
   const [form, setForm] = useState({
-    name: "",
+    name: siteCopy["components_contact_ContactForm"]["property_name_001"],
     company: "",
     email: "",
     phone: "",
-    message: "",
+    message: siteCopy["components_contact_ContactForm"]["property_message_002"],
   });
 
   function handleChange(
@@ -50,21 +57,29 @@ export default function ContactForm() {
         "OHaSVAUaCbEd-plOP",
       );
 
-      alert("Thank you! We'll get back to you shortly.");
+      alert(
+        siteCopy["components_contact_ContactForm"]["interaction_success_message"],
+      );
 
       setForm({
-        name: "",
+        name: siteCopy["components_contact_ContactForm"]["property_name_003"],
         company: "",
         email: "",
         phone: "",
-        message: "",
+        message: siteCopy["components_contact_ContactForm"]["property_message_004"],
       });
 
-      setService("Custom Software Development");
-      setBudget("Less than ₹50,000");
+      setService(
+        siteCopy["components_contact_ContactForm"]["interaction_default_service"],
+      );
+      setBudget(
+        siteCopy["components_contact_ContactForm"]["interaction_default_budget"],
+      );
     } catch (error) {
       console.error(error);
-      alert("Something went wrong. Please try again.");
+      alert(
+        siteCopy["components_contact_ContactForm"]["interaction_error_message"],
+      );
     } finally {
       setLoading(false);
     }
@@ -85,27 +100,23 @@ export default function ContactForm() {
               color: "var(--ds-systems)",
             }}
           >
-            Get In Touch
-          </span>
+            {siteCopy["components_contact_ContactForm"]["text_005"]}</span>
 
           <h2
             id="contact-form-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Tell Us About Your Project
-          </h2>
+            {siteCopy["components_contact_ContactForm"]["text_006"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Complete the form below and our team will contact you within one
-            business day to discuss your project requirements.
-          </p>
+            {siteCopy["components_contact_ContactForm"]["text_007"]}</p>
         </div>
 
         <div className="mx-auto mt-14 max-w-5xl rounded-3xl border border-gray-200 bg-white p-8 shadow-lg lg:p-12">
           <form onSubmit={handleSubmit} className="grid gap-6 md:grid-cols-2">
             <div>
-              <label className="mb-2 block font-semibold">Full Name *</label>
+              <label className="mb-2 block font-semibold">{siteCopy["components_contact_ContactForm"]["text_008"]}</label>
 
               <input
                 required
@@ -113,28 +124,27 @@ export default function ContactForm() {
                 type="text"
                 value={form.name}
                 onChange={handleChange}
-                placeholder="John Doe"
+                placeholder={siteCopy["components_contact_ContactForm"]["attribute_009"]}
                 className="block w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:border-[var(--ds-systems)]"
               />
             </div>
 
             <div>
-              <label className="mb-2 block font-semibold">Company Name</label>
+              <label className="mb-2 block font-semibold">{siteCopy["components_contact_ContactForm"]["text_010"]}</label>
 
               <input
                 name="company"
                 type="text"
                 value={form.company}
                 onChange={handleChange}
-                placeholder="ABC Pvt Ltd"
+                placeholder={siteCopy["components_contact_ContactForm"]["attribute_011"]}
                 className="block w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:border-[var(--ds-systems)]"
               />
             </div>
 
             <div>
               <label className="mb-2 block font-semibold">
-                Email Address *
-              </label>
+                {siteCopy["components_contact_ContactForm"]["text_012"]}</label>
 
               <input
                 required
@@ -142,59 +152,45 @@ export default function ContactForm() {
                 type="email"
                 value={form.email}
                 onChange={handleChange}
-                placeholder="john@example.com"
+                placeholder={siteCopy["components_contact_ContactForm"]["attribute_013"]}
                 className="block w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:border-[var(--ds-systems)]"
               />
             </div>
 
             <div>
-              <label className="mb-2 block font-semibold">Phone Number</label>
+              <label className="mb-2 block font-semibold">{siteCopy["components_contact_ContactForm"]["text_014"]}</label>
 
               <input
                 name="phone"
                 type="tel"
                 value={form.phone}
                 onChange={handleChange}
-                placeholder="+91 XXXXX XXXXX"
+                placeholder={siteCopy["components_contact_ContactForm"]["attribute_015"]}
                 className="block w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:border-[var(--ds-systems)]"
               />
             </div>
 
             <div>
               <CustomSelect
-                label="Service Required"
+                label={siteCopy["components_contact_ContactForm"]["attribute_001"]}
                 value={service}
                 onChange={setService}
-                options={[
-                  "Custom Software Development",
-                  "Web Development",
-                  "Mobile App Development",
-                  "AI Solutions",
-                  "UI/UX Design",
-                  "Cloud & DevOps",
-                  "Other",
-                ]}
+                options={siteCopy["components_contact_ContactForm"]["list_002"]}
               />
             </div>
 
             <div>
               <CustomSelect
-                label="Estimated Budget"
+                label={siteCopy["components_contact_ContactForm"]["attribute_003"]}
                 value={budget}
                 onChange={setBudget}
-                options={[
-                  "Less than ₹50,000",
-                  "₹50,000 – ₹2,00,000",
-                  "₹2,00,000 – ₹10,00,000",
-                  "Above ₹10,00,000",
-                ]}
+                options={siteCopy["components_contact_ContactForm"]["list_004"]}
               />
             </div>
 
             <div className="md:col-span-2">
               <label className="mb-2 block font-semibold">
-                Project Details *
-              </label>
+                {siteCopy["components_contact_ContactForm"]["text_016"]}</label>
 
               <textarea
                 required
@@ -202,34 +198,34 @@ export default function ContactForm() {
                 value={form.message}
                 onChange={handleChange}
                 rows={6}
-                placeholder="Tell us about your project..."
+                placeholder={siteCopy["components_contact_ContactForm"]["attribute_017"]}
                 className="block w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:border-[var(--ds-systems)]"
               />
             </div>
 
             <div className="md:col-span-2">
-              <button
+              <Button
                 type="submit"
                 disabled={loading}
-                className="inline-flex w-full items-center justify-center gap-3 rounded-xl px-8 py-4 font-semibold text-white transition hover:opacity-90 disabled:opacity-70"
-                style={{
-                  backgroundColor: "var(--ds-systems)",
-                }}
+                size="lg"
+                className="w-full"
               >
                 <Send size={18} />
 
-                {loading ? "Sending..." : "Send Message"}
-              </button>
+                {loading
+                  ? siteCopy["components_contact_ContactForm"][
+                      "interaction_sending_label"
+                    ]
+                  : siteCopy["components_contact_ContactForm"][
+                      "interaction_submit_label"
+                    ]}
+              </Button>
             </div>
           </form>
         </div>
 
         <div className="sr-only">
-          Contact Desai Systems for software development, custom software,
-          website development, mobile app development, SaaS development, AI
-          solutions, UI UX design, cloud services, software consulting and
-          enterprise software development.
-        </div>
+          {siteCopy["components_contact_ContactForm"]["text_018"]}</div>
       </Container>
     </section>
   );

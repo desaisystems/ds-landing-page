@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import { createSocialMetadata } from "@/lib/seo";
+import { siteAssets } from "@/data/assets";
 
+import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import Hero from "@/components/privacy/Hero";
 import Introduction from "@/components/privacy/Introduction";
 import InformationCollected from "@/components/privacy/InformationCollected";
@@ -11,47 +14,33 @@ import ThirdPartyServices from "@/components/privacy/ThirdPartyServices";
 import PolicyUpdates from "@/components/privacy/PolicyUpdates";
 import CTA from "@/components/privacy/CTA";
 import Footer from "@/components/sections/Footer";
+import { siteCopy } from "@/data/content/privacy";
+
 
 const url = "https://desaisystems.com/privacy-policy";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://desaisystems.com"),
 
-  title: "Privacy Policy | Desai Systems",
+  title: siteCopy["app_privacy_policy_page"]["property_title_001"],
 
   description:
-    "Read the Desai Systems Privacy Policy to understand how we collect, use, protect, and manage your personal information while providing software development, web development, mobile app development, AI solutions, cloud services, and technology consulting.",
+    siteCopy["app_privacy_policy_page"]["property_description_002"],
 
-  keywords: [
-    "Privacy Policy",
-    "Desai Systems Privacy Policy",
-    "Data Protection",
-    "Information Security",
-    "Personal Information",
-    "Software Development Company",
-    "Website Privacy",
-    "Web Development",
-    "Mobile App Development",
-    "AI Solutions",
-    "Cloud Services",
-    "Technology Consulting",
-    "Cookies Policy",
-    "User Rights",
-    "Data Security",
-  ],
+  keywords: [...siteCopy["app_privacy_policy_page"]["list_keywords"]],
 
   authors: [
     {
-      name: "Desai Systems",
+      name: siteCopy["app_privacy_policy_page"]["property_name_003"],
       url: "https://desaisystems.com",
     },
   ],
 
-  creator: "Desai Systems",
+  creator: siteCopy["app_privacy_policy_page"]["property_name_003"],
 
-  publisher: "Desai Systems",
+  publisher: siteCopy["app_privacy_policy_page"]["property_name_003"],
 
-  category: "Legal",
+  category: siteCopy["app_privacy_policy_page"]["property_category"],
 
   alternates: {
     canonical: url,
@@ -69,46 +58,17 @@ export const metadata: Metadata = {
     },
   },
 
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-
+  ...createSocialMetadata({
+    title: siteCopy["app_privacy_policy_page"]["property_title_004"],
+    description:
+      siteCopy["app_privacy_policy_page"]["property_description_005"],
     url,
-
-    siteName: "Desai Systems",
-
-    title: "Privacy Policy | Desai Systems",
-
-    description:
-      "Learn how Desai Systems collects, protects, stores, and manages your information while delivering secure software development services.",
-
-    images: [
-      {
-        url: "/images/og-privacy.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Desai Systems Privacy Policy",
-      },
-    ],
-  },
-
-  twitter: {
-    card: "summary_large_image",
-
-    title: "Privacy Policy | Desai Systems",
-
-    description:
-      "Read how Desai Systems protects and manages your personal information.",
-
-    creator: "@desaisystems",
-
-    images: ["/images/og-privacy.jpg"],
-  },
+  }),
 
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: siteAssets.brand.favicon,
+    shortcut: siteAssets.brand.favicon,
+    apple: siteAssets.brand.appleTouchIcon,
   },
 };
 
@@ -121,10 +81,10 @@ const privacyPolicySchema = {
 
   url,
 
-  name: "Privacy Policy",
+  name: siteCopy["app_privacy_policy_page"]["property_name_006"],
 
   description:
-    "Privacy Policy explaining how Desai Systems collects, uses, stores, and protects personal information.",
+    siteCopy["app_privacy_policy_page"]["property_description_007"],
 
   isPartOf: {
     "@type": "WebSite",
@@ -145,13 +105,13 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 1,
-      name: "Home",
+      name: siteCopy["app_privacy_policy_page"]["property_name_008"],
       item: "https://desaisystems.com",
     },
     {
       "@type": "ListItem",
       position: 2,
-      name: "Privacy Policy",
+      name: siteCopy["app_privacy_policy_page"]["property_name_009"],
       item: url,
     },
   ],
@@ -175,6 +135,9 @@ export default function PrivacyPolicyPage() {
       />
 
       <main>
+        <Breadcrumbs
+          items={[{ label: siteCopy["app_privacy_policy_page"]["property_label_010"], href: "/" }, { label: siteCopy["app_privacy_policy_page"]["property_label_011"] }]}
+        />
         <Hero />
         <Introduction />
         <InformationCollected />

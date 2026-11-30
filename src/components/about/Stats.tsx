@@ -7,49 +7,51 @@ import {
   Award,
   Headset,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/about";
+
 
 const stats = [
   {
     icon: BriefcaseBusiness,
     number: "50+",
-    title: "Projects Delivered",
+    title: siteCopy["components_about_Stats"]["property_title_001"],
     description:
-      "Successfully delivering modern software solutions across multiple industries.",
+      siteCopy["components_about_Stats"]["property_description_002"],
   },
   {
     icon: Users,
     number: "100%",
-    title: "Client Satisfaction",
+    title: siteCopy["components_about_Stats"]["property_title_003"],
     description:
-      "Building long-term partnerships through quality software and exceptional service.",
+      siteCopy["components_about_Stats"]["property_description_004"],
   },
   {
     icon: Code2,
     number: "15+",
-    title: "Technologies",
+    title: siteCopy["components_about_Stats"]["property_title_005"],
     description:
-      "Working with modern frameworks, cloud platforms, databases, AI, and DevOps.",
+      siteCopy["components_about_Stats"]["property_description_006"],
   },
   {
     icon: Globe,
     number: "Global",
-    title: "Worldwide Clients",
+    title: siteCopy["components_about_Stats"]["property_title_007"],
     description:
-      "Helping startups, SMEs, and enterprises transform digitally across the globe.",
+      siteCopy["components_about_Stats"]["property_description_008"],
   },
   {
     icon: Award,
     number: "Quality",
-    title: "Development Process",
+    title: siteCopy["components_about_Stats"]["property_title_009"],
     description:
-      "Following industry best practices for scalable, secure, and maintainable software.",
+      siteCopy["components_about_Stats"]["property_description_010"],
   },
   {
     icon: Headset,
     number: "24/7",
-    title: "Support",
+    title: siteCopy["components_about_Stats"]["property_title_011"],
     description:
-      "Reliable maintenance, updates, and technical assistance whenever you need it.",
+      siteCopy["components_about_Stats"]["property_description_012"],
   },
 ];
 
@@ -65,21 +67,16 @@ export default function Stats() {
               color: "var(--ds-systems)",
             }}
           >
-            Our Achievements
-          </span>
+            {siteCopy["components_about_Stats"]["text_013"]}</span>
 
           <h2
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Trusted Technology Partner
-          </h2>
+            {siteCopy["components_about_Stats"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            We build reliable software solutions that empower businesses to
-            innovate, streamline operations, and accelerate digital
-            transformation with confidence.
-          </p>
+            {siteCopy["components_about_Stats"]["text_015"]}</p>
         </div>
 
         <div className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -126,16 +123,7 @@ export default function Stats() {
         </div>
 
         <div className="mt-16 flex flex-wrap justify-center gap-3">
-          {[
-            "Custom Software",
-            "Web Development",
-            "Mobile Apps",
-            "AI Solutions",
-            "Cloud Services",
-            "Enterprise Software",
-            "Digital Transformation",
-            "Software Consulting",
-          ].map((item) => (
+          {siteCopy["components_about_Stats"]["list_001"].map((item) => (
             <span
               key={item}
               className="rounded-full border border-blue-200 bg-blue-50 px-5 py-2 text-sm font-medium text-gray-700"
@@ -147,12 +135,7 @@ export default function Stats() {
 
         {/* SEO */}
         <div className="sr-only">
-          Desai Systems has successfully delivered custom software, web
-          applications, mobile apps, AI solutions, enterprise software, cloud
-          applications, SaaS products, and digital transformation solutions for
-          startups, businesses, and enterprises worldwide using modern software
-          development technologies.
-        </div>
+          {siteCopy["components_about_Stats"]["text_016"]}</div>
       </Container>
     </section>
   );

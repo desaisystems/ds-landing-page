@@ -39,6 +39,8 @@ export default function NavDropdown({ item }: Props) {
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
+        aria-expanded={open}
+        aria-haspopup="true"
         className="flex items-center gap-1 font-medium transition hover:text-[var(--ds-systems)]"
       >
         {item.label}
@@ -53,7 +55,7 @@ export default function NavDropdown({ item }: Props) {
 
       <div
         className={`
-          absolute left-0 top-full mt-4 w-72
+          absolute left-1/2 top-full mt-4 w-[min(42rem,calc(100vw-2rem))] -translate-x-1/2
           rounded-2xl border border-gray-200
           bg-white shadow-xl
           transition-all duration-200
@@ -64,14 +66,21 @@ export default function NavDropdown({ item }: Props) {
           }
         `}
       >
-        <div className="p-2">
+        <div className="grid max-h-[75vh] grid-cols-1 gap-1 overflow-y-auto p-3 sm:grid-cols-2">
           {item.children?.map((child) => (
             <Link
               key={child.id}
               href={child.href}
               onClick={() => setOpen(false)}
-              className="block rounded-xl px-4 py-3 transition hover:bg-gray-50 hover:text-[var(--ds-systems)]"
+              className="flex items-center gap-3 rounded-xl px-4 py-3 text-sm transition hover:bg-gray-50 hover:text-[var(--ds-systems)]"
             >
+              {child.icon && (
+                <child.icon
+                  size={17}
+                  aria-hidden="true"
+                  className="shrink-0 text-[var(--ds-systems)]"
+                />
+              )}
               {child.label}
             </Link>
           ))}

@@ -1,4 +1,6 @@
 import Container from "@/components/layout/Container";
+import FeatureCard from "@/components/ui/FeatureCard";
+import SectionHeading from "@/components/ui/SectionHeading";
 import {
   BadgeCheck,
   Code2,
@@ -7,42 +9,44 @@ import {
   ShieldCheck,
   Users,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/about";
+
 
 const features = [
   {
-    title: "Experienced Development Team",
+    title: siteCopy["components_about_WhyChooseUs"]["property_title_001"],
     description:
-      "Our skilled software engineers build secure, scalable, and high-performance applications using modern technologies.",
+      siteCopy["components_about_WhyChooseUs"]["property_description_002"],
     icon: Users,
   },
   {
-    title: "Modern Technology Stack",
+    title: siteCopy["components_about_WhyChooseUs"]["property_title_003"],
     description:
-      "We leverage React, Next.js, Flutter, Node.js, AI, cloud platforms, and enterprise technologies to build future-ready software.",
+      siteCopy["components_about_WhyChooseUs"]["property_description_004"],
     icon: Cpu,
   },
   {
-    title: "Custom Software Solutions",
+    title: siteCopy["components_about_WhyChooseUs"]["property_title_005"],
     description:
-      "Every project is tailored to your business goals, ensuring maximum efficiency, flexibility, and long-term scalability.",
+      siteCopy["components_about_WhyChooseUs"]["property_description_006"],
     icon: Code2,
   },
   {
-    title: "End-to-End Development",
+    title: siteCopy["components_about_WhyChooseUs"]["property_title_007"],
     description:
-      "From discovery and UI/UX design to development, deployment, and maintenance, we handle the complete software lifecycle.",
+      siteCopy["components_about_WhyChooseUs"]["property_description_008"],
     icon: Layers3,
   },
   {
-    title: "Quality & Security",
+    title: siteCopy["components_about_WhyChooseUs"]["property_title_009"],
     description:
-      "Every solution undergoes rigorous testing and follows industry best practices for security, reliability, and performance.",
+      siteCopy["components_about_WhyChooseUs"]["property_description_010"],
     icon: ShieldCheck,
   },
   {
-    title: "Trusted Technology Partner",
+    title: siteCopy["components_about_WhyChooseUs"]["property_title_011"],
     description:
-      "We focus on long-term relationships, transparent communication, and delivering measurable business value with every project.",
+      siteCopy["components_about_WhyChooseUs"]["property_description_012"],
     icon: BadgeCheck,
   },
 ];
@@ -51,76 +55,25 @@ export default function WhyChooseUs() {
   return (
     <section className="bg-gray-50 py-16 sm:py-20 lg:py-24">
       <Container>
-        <div className="mx-auto max-w-3xl text-center">
-          <span
-            className="inline-flex rounded-full px-4 py-2 text-sm font-semibold"
-            style={{
-              backgroundColor: "rgba(1,75,184,0.08)",
-              color: "var(--ds-systems)",
-            }}
-          >
-            Why Choose Us
-          </span>
-
-          <h2
-            className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
-            style={{ color: "var(--ds-desai)" }}
-          >
-            Why Businesses Choose Desai Systems
-          </h2>
-
-          <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            We combine technical expertise, business understanding, and modern
-            software development practices to deliver digital solutions that
-            help organizations innovate, automate, and grow.
-          </p>
-        </div>
+        <SectionHeading
+          eyebrow={siteCopy["components_about_WhyChooseUs"]["attribute_001"]}
+          title={siteCopy["components_about_WhyChooseUs"]["attribute_013"]}
+          description={siteCopy["components_about_WhyChooseUs"]["attribute_002"]}
+        />
 
         <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-          {features.map((feature) => {
-            const Icon = feature.icon;
-
-            return (
-              <div
-                key={feature.title}
-                className="group rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[var(--ds-systems)] hover:shadow-xl"
-              >
-                <div
-                  className="inline-flex rounded-2xl p-4 transition group-hover:scale-110"
-                  style={{
-                    backgroundColor: "rgba(1,75,184,0.08)",
-                  }}
-                >
-                  <Icon
-                    size={30}
-                    style={{ color: "var(--ds-systems)" }}
-                  />
-                </div>
-
-                <h3
-                  className="mt-6 text-2xl font-bold"
-                  style={{ color: "var(--ds-desai)" }}
-                >
-                  {feature.title}
-                </h3>
-
-                <p className="mt-4 leading-8 text-gray-600">
-                  {feature.description}
-                </p>
-              </div>
-            );
-          })}
+          {features.map((feature) => (
+            <FeatureCard
+              key={feature.title}
+              title={feature.title}
+              description={feature.description}
+              icon={feature.icon}
+            />
+          ))}
         </div>
 
         <div className="mt-16 flex flex-wrap justify-center gap-3">
-          {[
-            "Client Focused",
-            "Scalable Solutions",
-            "Agile Development",
-            "Innovation",
-            "Secure Software",
-            "Reliable Support",
-          ].map((item) => (
+          {siteCopy["components_about_WhyChooseUs"]["list_003"].map((item) => (
             <span
               key={item}
               className="rounded-full border border-blue-200 bg-blue-50 px-5 py-2 text-sm font-medium text-gray-700"
@@ -132,12 +85,7 @@ export default function WhyChooseUs() {
 
         {/* SEO */}
         <div className="sr-only">
-          Desai Systems provides custom software development, website
-          development, mobile application development, AI solutions, SaaS
-          development, enterprise software, cloud applications, UI/UX design,
-          API development, DevOps, software consulting, and digital
-          transformation services for startups, SMEs, and enterprises.
-        </div>
+          {siteCopy["components_about_WhyChooseUs"]["text_014"]}</div>
       </Container>
     </section>
   );

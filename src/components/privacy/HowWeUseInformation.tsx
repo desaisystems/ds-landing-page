@@ -7,42 +7,44 @@ import {
   Bell,
   FileCheck,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/privacy";
+
 
 const usage = [
   {
-    title: "Deliver Our Services",
+    title: siteCopy["components_privacy_HowWeUseInformation"]["property_title_001"],
     description:
-      "We use your information to provide software development, web development, mobile app development, AI solutions, cloud services, and technology consulting.",
+      siteCopy["components_privacy_HowWeUseInformation"]["property_description_002"],
     icon: Settings,
   },
   {
-    title: "Respond to Inquiries",
+    title: siteCopy["components_privacy_HowWeUseInformation"]["property_title_003"],
     description:
-      "Your contact information allows us to respond to project requests, quotations, support inquiries, and general questions efficiently.",
+      siteCopy["components_privacy_HowWeUseInformation"]["property_description_004"],
     icon: MessageSquare,
   },
   {
-    title: "Improve Our Website",
+    title: siteCopy["components_privacy_HowWeUseInformation"]["property_title_005"],
     description:
-      "Website usage data helps us analyze visitor behavior, improve performance, enhance user experience, and optimize our services.",
+      siteCopy["components_privacy_HowWeUseInformation"]["property_description_006"],
     icon: TrendingUp,
   },
   {
-    title: "Security & Fraud Prevention",
+    title: siteCopy["components_privacy_HowWeUseInformation"]["property_title_007"],
     description:
-      "Information may be used to protect our systems, prevent unauthorized access, detect fraud, and maintain the security of our services.",
+      siteCopy["components_privacy_HowWeUseInformation"]["property_description_008"],
     icon: ShieldCheck,
   },
   {
-    title: "Service Updates",
+    title: siteCopy["components_privacy_HowWeUseInformation"]["property_title_009"],
     description:
-      "With your consent, we may send important updates, project notifications, newsletters, and information about our services.",
+      siteCopy["components_privacy_HowWeUseInformation"]["property_description_010"],
     icon: Bell,
   },
   {
-    title: "Legal Compliance",
+    title: siteCopy["components_privacy_HowWeUseInformation"]["property_title_011"],
     description:
-      "We may process personal information when necessary to comply with applicable laws, regulations, legal requests, or contractual obligations.",
+      siteCopy["components_privacy_HowWeUseInformation"]["property_description_012"],
     icon: FileCheck,
   },
 ];
@@ -62,24 +64,17 @@ export default function HowWeUseInformation() {
               color: "var(--ds-systems)",
             }}
           >
-            Information Usage
-          </span>
+            {siteCopy["components_privacy_HowWeUseInformation"]["text_013"]}</span>
 
           <h2
             id="how-we-use-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            How We Use Your Information
-          </h2>
+            {siteCopy["components_privacy_HowWeUseInformation"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Desai Systems uses the information we collect to deliver our
-            services, communicate with clients, improve our website, enhance
-            customer experience, maintain security, and comply with legal
-            obligations. We only use your information for legitimate business
-            purposes.
-          </p>
+            {siteCopy["components_privacy_HowWeUseInformation"]["text_015"]}</p>
         </div>
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -123,25 +118,15 @@ export default function HowWeUseInformation() {
             className="text-2xl font-bold"
             style={{ color: "var(--ds-desai)" }}
           >
-            Responsible Data Usage
-          </h3>
+            {siteCopy["components_privacy_HowWeUseInformation"]["text_016"]}</h3>
 
           <p className="mt-4 leading-8 text-gray-600">
-            We never sell your personal information. Your data is used only to
-            provide requested services, improve our solutions, communicate with
-            you, maintain security, and fulfill legal or contractual
-            requirements. We are committed to handling your information
-            responsibly and transparently.
-          </p>
+            {siteCopy["components_privacy_HowWeUseInformation"]["text_017"]}</p>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Learn how Desai Systems uses personal information for software
-          development services, project communication, website improvement,
-          customer support, security, analytics, legal compliance, cloud
-          services, and digital transformation solutions.
-        </div>
+          {siteCopy["components_privacy_HowWeUseInformation"]["text_018"]}</div>
       </Container>
     </section>
   );

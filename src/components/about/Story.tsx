@@ -1,5 +1,7 @@
 import Container from "@/components/layout/Container";
 import { Target, Lightbulb, ShieldCheck } from "lucide-react";
+import { siteCopy } from "@/data/content/about";
+
 
 export default function Story() {
   return (
@@ -15,37 +17,22 @@ export default function Story() {
                 color: "var(--ds-systems)",
               }}
             >
-              Our Story
-            </span>
+              {siteCopy["components_about_Story"]["text_001"]}</span>
 
             <h2
               className="mt-5 text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl"
               style={{ color: "var(--ds-desai)" }}
             >
-              Transforming Ideas Into Powerful Digital Solutions
-            </h2>
+              {siteCopy["components_about_Story"]["text_002"]}</h2>
 
             <p className="mt-6 text-lg leading-8 text-gray-600">
-              Desai Systems was founded with a simple vision — helping
-              businesses embrace technology through innovative, scalable, and
-              future-ready software solutions. We believe technology should make
-              businesses more efficient, more competitive, and easier to grow.
-            </p>
+              {siteCopy["components_about_Story"]["text_003"]}</p>
 
             <p className="mt-5 text-lg leading-8 text-gray-600">
-              Our team develops custom software, modern websites, mobile
-              applications, AI-powered solutions, enterprise platforms, and
-              cloud-based systems tailored to each client's unique business
-              requirements. Every solution we build focuses on quality,
-              performance, security, and long-term success.
-            </p>
+              {siteCopy["components_about_Story"]["text_004"]}</p>
 
             <p className="mt-5 text-lg leading-8 text-gray-600">
-              Whether you're a startup building your first product or an
-              enterprise modernizing existing systems, Desai Systems is committed
-              to delivering reliable technology that drives measurable business
-              growth.
-            </p>
+              {siteCopy["components_about_Story"]["text_005"]}</p>
           </div>
 
           {/* Right */}
@@ -53,18 +40,18 @@ export default function Story() {
             {[
               {
                 icon: Target,
-                title: "Business-Focused Development",
-                desc: "Every solution is designed around real business goals, ensuring measurable outcomes and long-term value.",
+                title: siteCopy["components_about_Story"]["property_title_006"],
+                desc: siteCopy["components_about_Story"]["property_description_010"],
               },
               {
                 icon: Lightbulb,
-                title: "Innovation & Creativity",
-                desc: "We leverage modern technologies including AI, cloud computing, and scalable architectures to build future-ready products.",
+                title: siteCopy["components_about_Story"]["property_title_007"],
+                desc: siteCopy["components_about_Story"]["property_description_011"],
               },
               {
                 icon: ShieldCheck,
-                title: "Quality & Reliability",
-                desc: "From planning to deployment, we prioritize clean code, security, performance, and exceptional user experience.",
+                title: siteCopy["components_about_Story"]["property_title_008"],
+                desc: siteCopy["components_about_Story"]["property_description_012"],
               },
             ].map((item) => {
               const Icon = item.icon;
@@ -104,13 +91,7 @@ export default function Story() {
 
         {/* SEO */}
         <div className="sr-only">
-          Desai Systems is a software development company providing custom
-          software development, web development, mobile application development,
-          enterprise software, SaaS development, AI solutions, cloud computing,
-          digital transformation, software consulting, UI/UX design, API
-          development, and scalable technology solutions for businesses
-          worldwide.
-        </div>
+          {siteCopy["components_about_Story"]["text_009"]}</div>
       </Container>
     </section>
   );

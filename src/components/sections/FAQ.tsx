@@ -3,37 +3,39 @@
 import { useState } from "react";
 import Container from "@/components/layout/Container";
 import { ChevronDown } from "lucide-react";
+import { siteCopy } from "@/data/content/home";
+
 
 const faqs = [
   {
-    question: "What software development services does Desai Systems offer?",
+    question: siteCopy["components_sections_FAQ"]["property_question_001"],
     answer:
-      "We provide custom software development, web development, mobile app development, enterprise software, SaaS development, CRM, ERP, AI-powered solutions, cloud applications, UI/UX design, and software maintenance services.",
+      siteCopy["components_sections_FAQ"]["property_answer_002"],
   },
   {
-    question: "How much does custom software development cost?",
+    question: siteCopy["components_sections_FAQ"]["property_question_003"],
     answer:
-      "The cost depends on your project requirements, features, technology stack, and timeline. We provide a free consultation and detailed quotation based on your business needs.",
+      siteCopy["components_sections_FAQ"]["property_answer_004"],
   },
   {
-    question: "How long does it take to develop a website or mobile app?",
+    question: siteCopy["components_sections_FAQ"]["property_question_005"],
     answer:
-      "Development timelines vary based on project complexity. Small websites may take 2–4 weeks, while enterprise software and mobile applications typically require several months.",
+      siteCopy["components_sections_FAQ"]["property_answer_006"],
   },
   {
-    question: "Do you develop software for startups and enterprises?",
+    question: siteCopy["components_sections_FAQ"]["property_question_007"],
     answer:
-      "Yes. We work with startups, small businesses, and large enterprises by building scalable software solutions that grow alongside your business.",
+      siteCopy["components_sections_FAQ"]["property_answer_008"],
   },
   {
-    question: "Which technologies do you use?",
+    question: siteCopy["components_sections_FAQ"]["property_question_009"],
     answer:
-      "Our team works with React, Next.js, Node.js, TypeScript, Flutter, MongoDB, PostgreSQL, Docker, Python, and other modern technologies to build secure and scalable software.",
+      siteCopy["components_sections_FAQ"]["property_answer_010"],
   },
   {
-    question: "Do you provide maintenance and support after launch?",
+    question: siteCopy["components_sections_FAQ"]["property_question_011"],
     answer:
-      "Absolutely. We offer ongoing maintenance, bug fixes, performance optimization, feature enhancements, security updates, and long-term technical support.",
+      siteCopy["components_sections_FAQ"]["property_answer_012"],
   },
 ];
 
@@ -55,23 +57,17 @@ export default function FAQ() {
               color: "var(--ds-systems)",
             }}
           >
-            Frequently Asked Questions
-          </span>
+            {siteCopy["components_sections_FAQ"]["text_013"]}</span>
 
           <h2
             id="faq-heading"
             className="mt-4 text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Frequently Asked Questions About Our Software Development Services
-          </h2>
+            {siteCopy["components_sections_FAQ"]["text_014"]}</h2>
 
           <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-gray-600 sm:text-lg sm:leading-8">
-            Learn more about our custom software development, web development,
-            mobile app development, AI solutions, SaaS platforms, enterprise
-            software, cloud development, pricing, timelines, technology stack,
-            and long-term software maintenance services.
-          </p>
+            {siteCopy["components_sections_FAQ"]["text_015"]}</p>
         </div>
 
         {/* FAQ */}
@@ -80,7 +76,7 @@ export default function FAQ() {
           itemScope
           itemType="https://schema.org/FAQPage"
         >
-          {" "}
+          {siteCopy["components_sections_FAQ"]["expression_016"]}
           {faqs.map((faq, index) => (
             <div
               key={faq.question}
@@ -119,7 +115,7 @@ export default function FAQ() {
                   itemProp="acceptedAnswer"
                   itemType="https://schema.org/Answer"
                 >
-                  {" "}
+                  {siteCopy["components_sections_FAQ"]["expression_017"]}
                   <p className="leading-7 text-gray-600" itemProp="text">
                     {faq.answer}
                   </p>
@@ -132,12 +128,7 @@ export default function FAQ() {
 
         {/* SEO */}
         <div className="sr-only">
-          Frequently asked questions about custom software development, web
-          development, mobile app development, enterprise software, SaaS
-          development, CRM, ERP, AI software, cloud applications, software
-          development cost, software development company, and software
-          maintenance services.
-        </div>
+          {siteCopy["components_sections_FAQ"]["text_018"]}</div>
       </Container>
     </section>
   );

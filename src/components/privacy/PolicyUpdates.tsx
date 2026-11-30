@@ -7,42 +7,44 @@ import {
   ShieldCheck,
   CheckCircle2,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/privacy";
+
 
 const updates = [
   {
-    title: "Policy Revisions",
+    title: siteCopy["components_privacy_PolicyUpdates"]["property_title_001"],
     description:
-      "We may update this Privacy Policy from time to time to reflect changes in our services, legal requirements, or business practices.",
+      siteCopy["components_privacy_PolicyUpdates"]["property_description_002"],
     icon: RefreshCw,
   },
   {
-    title: "Latest Version",
+    title: siteCopy["components_privacy_PolicyUpdates"]["property_title_003"],
     description:
-      "The most recent version of this Privacy Policy will always be published on this page for your reference.",
+      siteCopy["components_privacy_PolicyUpdates"]["property_description_004"],
     icon: FileText,
   },
   {
-    title: "Effective Date",
+    title: siteCopy["components_privacy_PolicyUpdates"]["property_title_005"],
     description:
-      "Each update includes an effective date so you can easily identify when changes were made.",
+      siteCopy["components_privacy_PolicyUpdates"]["property_description_006"],
     icon: CalendarClock,
   },
   {
-    title: "Important Notifications",
+    title: siteCopy["components_privacy_PolicyUpdates"]["property_title_007"],
     description:
-      "For significant policy changes, we may notify users through our website, email, or other appropriate communication channels.",
+      siteCopy["components_privacy_PolicyUpdates"]["property_description_008"],
     icon: Bell,
   },
   {
-    title: "Continued Use",
+    title: siteCopy["components_privacy_PolicyUpdates"]["property_title_009"],
     description:
-      "By continuing to use our website or services after updates become effective, you acknowledge and accept the revised Privacy Policy.",
+      siteCopy["components_privacy_PolicyUpdates"]["property_description_010"],
     icon: CheckCircle2,
   },
   {
-    title: "Our Commitment",
+    title: siteCopy["components_privacy_PolicyUpdates"]["property_title_011"],
     description:
-      "Desai Systems remains committed to transparency and protecting your personal information whenever policy changes occur.",
+      siteCopy["components_privacy_PolicyUpdates"]["property_description_012"],
     icon: ShieldCheck,
   },
 ];
@@ -62,23 +64,17 @@ export default function PolicyUpdates() {
               color: "var(--ds-systems)",
             }}
           >
-            Policy Updates
-          </span>
+            {siteCopy["components_privacy_PolicyUpdates"]["text_013"]}</span>
 
           <h2
             id="policy-updates-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Changes to This Privacy Policy
-          </h2>
+            {siteCopy["components_privacy_PolicyUpdates"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            As our services evolve and privacy regulations change, we may
-            periodically update this Privacy Policy. We encourage you to review
-            this page regularly to stay informed about how your information is
-            collected, used, and protected.
-          </p>
+            {siteCopy["components_privacy_PolicyUpdates"]["text_015"]}</p>
         </div>
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -122,24 +118,15 @@ export default function PolicyUpdates() {
             className="text-2xl font-bold"
             style={{ color: "var(--ds-desai)" }}
           >
-            Last Updated
-          </h3>
+            {siteCopy["components_privacy_PolicyUpdates"]["text_016"]}</h3>
 
           <p className="mt-4 leading-8 text-gray-600">
-            We recommend reviewing this Privacy Policy periodically to stay
-            informed about any updates. The latest version published on this
-            page supersedes all previous versions and becomes effective from
-            the stated update date.
-          </p>
+            {siteCopy["components_privacy_PolicyUpdates"]["text_017"]}</p>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Learn about updates to the Desai Systems Privacy Policy, including
-          policy revisions, effective dates, user notifications, privacy law
-          compliance, software development services, website usage, and data
-          protection practices.
-        </div>
+          {siteCopy["components_privacy_PolicyUpdates"]["text_018"]}</div>
       </Container>
     </section>
   );

@@ -1,4 +1,5 @@
 import Container from "@/components/layout/Container";
+import FeatureCard from "@/components/ui/FeatureCard";
 import {
   Award,
   Clock3,
@@ -7,42 +8,44 @@ import {
   Code2,
   Headset,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/contact";
+
 
 const reasons = [
   {
-    title: "Experienced Team",
+    title: siteCopy["components_contact_WhyChooseUs"]["property_title_001"],
     description:
-      "Our developers, designers, and engineers build scalable software solutions using modern technologies and industry best practices.",
+      siteCopy["components_contact_WhyChooseUs"]["property_description_002"],
     icon: Code2,
   },
   {
-    title: "Custom Solutions",
+    title: siteCopy["components_contact_WhyChooseUs"]["property_title_003"],
     description:
-      "Every project is tailored to your business goals instead of relying on one-size-fits-all software.",
+      siteCopy["components_contact_WhyChooseUs"]["property_description_004"],
     icon: Award,
   },
   {
-    title: "Transparent Communication",
+    title: siteCopy["components_contact_WhyChooseUs"]["property_title_005"],
     description:
-      "Stay updated throughout development with regular meetings, progress reports, and clear project milestones.",
+      siteCopy["components_contact_WhyChooseUs"]["property_description_006"],
     icon: Users,
   },
   {
-    title: "On-Time Delivery",
+    title: siteCopy["components_contact_WhyChooseUs"]["property_title_007"],
     description:
-      "We follow agile development to deliver high-quality software on schedule without compromising quality.",
+      siteCopy["components_contact_WhyChooseUs"]["property_description_008"],
     icon: Clock3,
   },
   {
-    title: "Secure & Reliable",
+    title: siteCopy["components_contact_WhyChooseUs"]["property_title_009"],
     description:
-      "Security, performance, scalability, and maintainability are built into every application we develop.",
+      siteCopy["components_contact_WhyChooseUs"]["property_description_010"],
     icon: ShieldCheck,
   },
   {
-    title: "Long-Term Support",
+    title: siteCopy["components_contact_WhyChooseUs"]["property_title_011"],
     description:
-      "Our partnership doesn't end after launch. We provide maintenance, updates, optimization, and technical support.",
+      siteCopy["components_contact_WhyChooseUs"]["property_description_012"],
     icon: Headset,
   },
 ];
@@ -62,58 +65,30 @@ export default function WhyChooseUs() {
               color: "var(--ds-systems)",
             }}
           >
-            Why Choose Desai Systems
-          </span>
+            {siteCopy["components_contact_WhyChooseUs"]["text_013"]}</span>
 
           <h2
             id="why-us-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Your Trusted Software Development Partner
-          </h2>
+            {siteCopy["components_contact_WhyChooseUs"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            We combine technical expertise, innovative thinking, and business
-            understanding to deliver software that drives measurable results.
-          </p>
+            {siteCopy["components_contact_WhyChooseUs"]["text_015"]}</p>
         </div>
 
         <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {reasons.map((item) => {
-            const Icon = item.icon;
-
-            return (
-              <div
-                key={item.title}
-                className="group rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[var(--ds-systems)] hover:shadow-xl"
-              >
-                <div
-                  className="inline-flex rounded-2xl p-4 transition-all duration-300 group-hover:bg-[var(--ds-systems)]"
-                  style={{
-                    backgroundColor: "rgba(1,75,184,0.08)",
-                  }}
-                >
-                  <Icon
-                    size={32}
-                    className="transition-colors duration-300 group-hover:text-white"
-                    style={{ color: "var(--ds-systems)" }}
-                  />
-                </div>
-
-                <h3
-                  className="mt-6 text-2xl font-bold"
-                  style={{ color: "var(--ds-desai)" }}
-                >
-                  {item.title}
-                </h3>
-
-                <p className="mt-4 leading-8 text-gray-600">
-                  {item.description}
-                </p>
-              </div>
-            );
-          })}
+          {reasons.map((item) => (
+            <FeatureCard
+              key={item.title}
+              title={item.title}
+              description={item.description}
+              icon={item.icon}
+              iconSize={32}
+              iconStyle="fill"
+            />
+          ))}
         </div>
 
         {/* Stats */}
@@ -124,9 +99,8 @@ export default function WhyChooseUs() {
                 className="text-4xl font-extrabold"
                 style={{ color: "var(--ds-systems)" }}
               >
-                100%
-              </h3>
-              <p className="mt-2 text-gray-600">Client-Focused Solutions</p>
+                {siteCopy["components_contact_WhyChooseUs"]["text_016"]}</h3>
+              <p className="mt-2 text-gray-600">{siteCopy["components_contact_WhyChooseUs"]["text_017"]}</p>
             </div>
 
             <div>
@@ -134,9 +108,8 @@ export default function WhyChooseUs() {
                 className="text-4xl font-extrabold"
                 style={{ color: "var(--ds-systems)" }}
               >
-                Modern
-              </h3>
-              <p className="mt-2 text-gray-600">Technology Stack</p>
+                {siteCopy["components_contact_WhyChooseUs"]["text_018"]}</h3>
+              <p className="mt-2 text-gray-600">{siteCopy["components_contact_WhyChooseUs"]["text_019"]}</p>
             </div>
 
             <div>
@@ -144,9 +117,8 @@ export default function WhyChooseUs() {
                 className="text-4xl font-extrabold"
                 style={{ color: "var(--ds-systems)" }}
               >
-                Agile
-              </h3>
-              <p className="mt-2 text-gray-600">Development Process</p>
+                {siteCopy["components_contact_WhyChooseUs"]["text_020"]}</h3>
+              <p className="mt-2 text-gray-600">{siteCopy["components_contact_WhyChooseUs"]["text_021"]}</p>
             </div>
 
             <div>
@@ -154,21 +126,15 @@ export default function WhyChooseUs() {
                 className="text-4xl font-extrabold"
                 style={{ color: "var(--ds-systems)" }}
               >
-                24/7
-              </h3>
-              <p className="mt-2 text-gray-600">Project Support</p>
+                {siteCopy["components_contact_WhyChooseUs"]["text_022"]}</h3>
+              <p className="mt-2 text-gray-600">{siteCopy["components_contact_WhyChooseUs"]["text_023"]}</p>
             </div>
           </div>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Desai Systems is a trusted software development company specializing
-          in custom software development, web development, mobile application
-          development, AI solutions, cloud applications, enterprise software,
-          SaaS platforms, UI/UX design, DevOps, and software consulting
-          services.
-        </div>
+          {siteCopy["components_contact_WhyChooseUs"]["text_024"]}</div>
       </Container>
     </section>
   );

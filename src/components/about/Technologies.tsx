@@ -13,66 +13,68 @@ import {
   Workflow,
   ShieldCheck,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/about";
+
 
 const technologies = [
   {
-    name: "React",
-    description: "Interactive and scalable user interfaces.",
+    name: siteCopy["components_about_Technologies"]["property_name_001"],
+    description: siteCopy["components_about_Technologies"]["property_description_002"],
     icon: Atom,
   },
   {
-    name: "Next.js",
-    description: "SEO-friendly full-stack React applications.",
+    name: siteCopy["components_about_Technologies"]["property_name_003"],
+    description: siteCopy["components_about_Technologies"]["property_description_004"],
     icon: Triangle,
   },
   {
-    name: "Flutter",
-    description: "Cross-platform mobile app development.",
+    name: siteCopy["components_about_Technologies"]["property_name_005"],
+    description: siteCopy["components_about_Technologies"]["property_description_006"],
     icon: Smartphone,
   },
   {
-    name: "Node.js",
-    description: "High-performance backend APIs and services.",
+    name: siteCopy["components_about_Technologies"]["property_name_007"],
+    description: siteCopy["components_about_Technologies"]["property_description_008"],
     icon: Server,
   },
   {
-    name: "MongoDB",
-    description: "Flexible NoSQL database solutions.",
+    name: siteCopy["components_about_Technologies"]["property_name_009"],
+    description: siteCopy["components_about_Technologies"]["property_description_010"],
     icon: Database,
   },
   {
-    name: "PostgreSQL",
-    description: "Reliable enterprise-grade relational database.",
+    name: siteCopy["components_about_Technologies"]["property_name_011"],
+    description: siteCopy["components_about_Technologies"]["property_description_012"],
     icon: Database,
   },
   {
-    name: "Cloud",
-    description: "AWS, Azure & cloud-native deployments.",
+    name: siteCopy["components_about_Technologies"]["property_name_013"],
+    description: siteCopy["components_about_Technologies"]["property_description_014"],
     icon: Cloud,
   },
   {
-    name: "Artificial Intelligence",
-    description: "AI-powered automation and intelligent solutions.",
+    name: siteCopy["components_about_Technologies"]["property_name_015"],
+    description: siteCopy["components_about_Technologies"]["property_description_016"],
     icon: Bot,
   },
   {
-    name: "Docker",
-    description: "Containerized deployment & DevOps workflows.",
+    name: siteCopy["components_about_Technologies"]["property_name_017"],
+    description: siteCopy["components_about_Technologies"]["property_description_018"],
     icon: Boxes,
   },
   {
-    name: "TypeScript",
-    description: "Type-safe modern JavaScript development.",
+    name: siteCopy["components_about_Technologies"]["property_name_019"],
+    description: siteCopy["components_about_Technologies"]["property_description_020"],
     icon: Code2,
   },
   {
-    name: "API Integration",
-    description: "Secure third-party API and microservices integration.",
+    name: siteCopy["components_about_Technologies"]["property_name_021"],
+    description: siteCopy["components_about_Technologies"]["property_description_022"],
     icon: Workflow,
   },
   {
-    name: "Cyber Security",
-    description: "Building secure and reliable software solutions.",
+    name: siteCopy["components_about_Technologies"]["property_name_023"],
+    description: siteCopy["components_about_Technologies"]["property_description_024"],
     icon: ShieldCheck,
   },
 ];
@@ -89,21 +91,16 @@ export default function Technologies() {
               color: "var(--ds-systems)",
             }}
           >
-            Our Tech Stack
-          </span>
+            {siteCopy["components_about_Technologies"]["text_025"]}</span>
 
           <h2
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Modern Technologies We Use
-          </h2>
+            {siteCopy["components_about_Technologies"]["text_026"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            We leverage industry-leading technologies, frameworks, and cloud
-            platforms to build secure, scalable, and future-ready software
-            solutions that help businesses innovate and grow.
-          </p>
+            {siteCopy["components_about_Technologies"]["text_027"]}</p>
         </div>
 
         <div className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -143,20 +140,7 @@ export default function Technologies() {
         </div>
 
         <div className="mt-16 flex flex-wrap justify-center gap-3">
-          {[
-            "React",
-            "Next.js",
-            "Flutter",
-            "Node.js",
-            "TypeScript",
-            "MongoDB",
-            "PostgreSQL",
-            "Docker",
-            "AWS",
-            "Azure",
-            "REST APIs",
-            "Artificial Intelligence",
-          ].map((item) => (
+          {siteCopy["components_about_Technologies"]["list_001"].map((item) => (
             <span
               key={item}
               className="rounded-full border border-blue-200 bg-blue-50 px-5 py-2 text-sm font-medium text-gray-700"
@@ -168,12 +152,7 @@ export default function Technologies() {
 
         {/* SEO */}
         <div className="sr-only">
-          Desai Systems develops software using React, Next.js, Flutter,
-          Node.js, TypeScript, MongoDB, PostgreSQL, Docker, cloud computing,
-          AI technologies, REST APIs, DevOps, enterprise software
-          architecture, mobile app development, and modern web development
-          technologies.
-        </div>
+          {siteCopy["components_about_Technologies"]["text_028"]}</div>
       </Container>
     </section>
   );

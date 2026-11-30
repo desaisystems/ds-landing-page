@@ -7,42 +7,44 @@ import {
   Download,
   Ban,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/privacy";
+
 
 const rights = [
   {
-    title: "Access Your Data",
+    title: siteCopy["components_privacy_UserRights"]["property_title_001"],
     description:
-      "You may request access to the personal information we hold about you at any time.",
+      siteCopy["components_privacy_UserRights"]["property_description_002"],
     icon: Eye,
   },
   {
-    title: "Update Information",
+    title: siteCopy["components_privacy_UserRights"]["property_title_003"],
     description:
-      "If your personal information is inaccurate or incomplete, you may request that we update or correct it.",
+      siteCopy["components_privacy_UserRights"]["property_description_004"],
     icon: Pencil,
   },
   {
-    title: "Delete Your Data",
+    title: siteCopy["components_privacy_UserRights"]["property_title_005"],
     description:
-      "You may request the deletion of your personal information, subject to legal or contractual obligations.",
+      siteCopy["components_privacy_UserRights"]["property_description_006"],
     icon: Trash2,
   },
   {
-    title: "Request a Copy",
+    title: siteCopy["components_privacy_UserRights"]["property_title_007"],
     description:
-      "You can request a copy of the personal information we maintain about you in a commonly used format.",
+      siteCopy["components_privacy_UserRights"]["property_description_008"],
     icon: Download,
   },
   {
-    title: "Object to Processing",
+    title: siteCopy["components_privacy_UserRights"]["property_title_009"],
     description:
-      "You may object to or restrict the processing of your personal information where permitted by applicable laws.",
+      siteCopy["components_privacy_UserRights"]["property_description_010"],
     icon: Ban,
   },
   {
-    title: "Privacy Protection",
+    title: siteCopy["components_privacy_UserRights"]["property_title_011"],
     description:
-      "We are committed to respecting your privacy rights and handling all requests fairly, securely, and transparently.",
+      siteCopy["components_privacy_UserRights"]["property_description_012"],
     icon: ShieldCheck,
   },
 ];
@@ -62,23 +64,17 @@ export default function UserRights() {
               color: "var(--ds-systems)",
             }}
           >
-            Your Rights
-          </span>
+            {siteCopy["components_privacy_UserRights"]["text_013"]}</span>
 
           <h2
             id="user-rights-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Your Privacy Rights
-          </h2>
+            {siteCopy["components_privacy_UserRights"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Desai Systems respects your privacy and provides you with control
-            over your personal information. Depending on applicable laws, you
-            may exercise the following rights regarding the data we collect and
-            process.
-          </p>
+            {siteCopy["components_privacy_UserRights"]["text_015"]}</p>
         </div>
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -122,25 +118,15 @@ export default function UserRights() {
             className="text-2xl font-bold"
             style={{ color: "var(--ds-desai)" }}
           >
-            Exercise Your Rights
-          </h3>
+            {siteCopy["components_privacy_UserRights"]["text_016"]}</h3>
 
           <p className="mt-4 leading-8 text-gray-600">
-            If you would like to access, update, correct, or delete your
-            personal information, or if you have any concerns about how your
-            data is processed, please contact our team. We will review and
-            respond to your request as quickly as reasonably possible in
-            accordance with applicable privacy laws.
-          </p>
+            {siteCopy["components_privacy_UserRights"]["text_017"]}</p>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Learn about your privacy rights at Desai Systems including access to
-          personal information, data correction, deletion requests, data
-          portability, processing restrictions, GDPR rights, and privacy
-          protection.
-        </div>
+          {siteCopy["components_privacy_UserRights"]["text_018"]}</div>
       </Container>
     </section>
   );

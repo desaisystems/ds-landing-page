@@ -7,42 +7,44 @@ import {
   Globe,
   FileText,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/privacy";
+
 
 const information = [
   {
-    title: "Personal Information",
+    title: siteCopy["components_privacy_InformationCollected"]["property_title_001"],
     description:
-      "Information such as your name, company name, email address, phone number, and other contact details that you voluntarily provide.",
+      siteCopy["components_privacy_InformationCollected"]["property_description_002"],
     icon: User,
   },
   {
-    title: "Contact Details",
+    title: siteCopy["components_privacy_InformationCollected"]["property_title_003"],
     description:
-      "Information submitted through our contact forms, consultation requests, support inquiries, or email communications.",
+      siteCopy["components_privacy_InformationCollected"]["property_description_004"],
     icon: Mail,
   },
   {
-    title: "Business Information",
+    title: siteCopy["components_privacy_InformationCollected"]["property_title_005"],
     description:
-      "Project requirements, organization details, business goals, and service-related information shared during discussions.",
+      siteCopy["components_privacy_InformationCollected"]["property_description_006"],
     icon: Building2,
   },
   {
-    title: "Technical Information",
+    title: siteCopy["components_privacy_InformationCollected"]["property_title_007"],
     description:
-      "Device information, browser type, operating system, IP address, and website usage data collected automatically.",
+      siteCopy["components_privacy_InformationCollected"]["property_description_008"],
     icon: Globe,
   },
   {
-    title: "Communication Records",
+    title: siteCopy["components_privacy_InformationCollected"]["property_title_009"],
     description:
-      "Records of conversations, emails, meeting requests, project discussions, and customer support interactions.",
+      siteCopy["components_privacy_InformationCollected"]["property_description_010"],
     icon: Phone,
   },
   {
-    title: "Project Documents",
+    title: siteCopy["components_privacy_InformationCollected"]["property_title_011"],
     description:
-      "Documents, files, specifications, and other information you choose to share for software development or consulting purposes.",
+      siteCopy["components_privacy_InformationCollected"]["property_description_012"],
     icon: FileText,
   },
 ];
@@ -62,24 +64,17 @@ export default function InformationCollected() {
               color: "var(--ds-systems)",
             }}
           >
-            Information We Collect
-          </span>
+            {siteCopy["components_privacy_InformationCollected"]["text_013"]}</span>
 
           <h2
             id="information-collected-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Information We Collect
-          </h2>
+            {siteCopy["components_privacy_InformationCollected"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            To provide our software development services and improve your
-            experience, Desai Systems may collect certain personal, business,
-            and technical information. We only collect information that is
-            necessary to communicate with you, deliver our services, and improve
-            our website.
-          </p>
+            {siteCopy["components_privacy_InformationCollected"]["text_015"]}</p>
         </div>
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -123,25 +118,15 @@ export default function InformationCollected() {
             className="text-2xl font-bold"
             style={{ color: "var(--ds-desai)" }}
           >
-            Information You Choose to Provide
-          </h3>
+            {siteCopy["components_privacy_InformationCollected"]["text_016"]}</h3>
 
           <p className="mt-5 leading-8 text-gray-600">
-            You are free to decide what information you share with us. Most of
-            the personal information we collect is voluntarily provided when you
-            fill out our contact forms, request a quote, apply for careers,
-            subscribe to updates, or communicate with our team regarding your
-            software development requirements.
-          </p>
+            {siteCopy["components_privacy_InformationCollected"]["text_017"]}</p>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Learn what information Desai Systems collects including personal
-          information, contact details, project requirements, website analytics,
-          business information, technical information, communication records,
-          software development inquiries, and customer support information.
-        </div>
+          {siteCopy["components_privacy_InformationCollected"]["text_018"]}</div>
       </Container>
     </section>
   );

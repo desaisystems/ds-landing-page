@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Container from "@/components/layout/Container";
+import { ButtonLink } from "@/components/ui/Button";
 import {
   Mail,
   Phone,
@@ -7,6 +8,8 @@ import {
   MapPin,
   ArrowRight,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/privacy";
+
 
 export default function ContactSection() {
   return (
@@ -23,22 +26,17 @@ export default function ContactSection() {
               color: "var(--ds-systems)",
             }}
           >
-            Contact Us
-          </span>
+            {siteCopy["components_privacy_ContactSection"]["text_001"]}</span>
 
           <h2
             id="privacy-contact-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Questions About Your Privacy?
-          </h2>
+            {siteCopy["components_privacy_ContactSection"]["text_002"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            If you have any questions regarding this Privacy Policy, your
-            personal information, or wish to exercise your privacy rights,
-            please contact our team. We will respond as quickly as possible.
-          </p>
+            {siteCopy["components_privacy_ContactSection"]["text_003"]}</p>
         </div>
 
         <div className="mt-14 grid gap-6 md:grid-cols-2">
@@ -47,8 +45,7 @@ export default function ContactSection() {
               className="text-2xl font-bold"
               style={{ color: "var(--ds-desai)" }}
             >
-              Contact Information
-            </h3>
+              {siteCopy["components_privacy_ContactSection"]["text_004"]}</h3>
 
             <div className="mt-8 space-y-6">
               <div className="flex items-start gap-4">
@@ -58,13 +55,12 @@ export default function ContactSection() {
                   style={{ color: "var(--ds-systems)" }}
                 />
                 <div>
-                  <p className="font-semibold">Email</p>
+                  <p className="font-semibold">{siteCopy["components_privacy_ContactSection"]["text_005"]}</p>
                   <Link
                     href="mailto:hello@desaisystems.com"
                     className="text-gray-600 hover:text-[var(--ds-systems)]"
                   >
-                    hello@desaisystems.com
-                  </Link>
+                    {siteCopy["components_privacy_ContactSection"]["text_006"]}</Link>
                 </div>
               </div>
 
@@ -75,13 +71,12 @@ export default function ContactSection() {
                   style={{ color: "var(--ds-systems)" }}
                 />
                 <div>
-                  <p className="font-semibold">Phone</p>
+                  <p className="font-semibold">{siteCopy["components_privacy_ContactSection"]["text_007"]}</p>
                   <Link
                     href="tel:+918160026509"
                     className="text-gray-600 hover:text-[var(--ds-systems)]"
                   >
-                    +91 81600 26509
-                  </Link>
+                    {siteCopy["components_privacy_ContactSection"]["text_008"]}</Link>
                 </div>
               </div>
 
@@ -92,10 +87,9 @@ export default function ContactSection() {
                   style={{ color: "var(--ds-systems)" }}
                 />
                 <div>
-                  <p className="font-semibold">Location</p>
+                  <p className="font-semibold">{siteCopy["components_privacy_ContactSection"]["text_009"]}</p>
                   <p className="text-gray-600">
-                    India
-                  </p>
+                    {siteCopy["components_privacy_ContactSection"]["text_010"]}</p>
                 </div>
               </div>
 
@@ -106,13 +100,12 @@ export default function ContactSection() {
                   style={{ color: "var(--ds-systems)" }}
                 />
                 <div>
-                  <p className="font-semibold">Website</p>
+                  <p className="font-semibold">{siteCopy["components_privacy_ContactSection"]["text_011"]}</p>
                   <Link
                     href="/"
                     className="text-gray-600 hover:text-[var(--ds-systems)]"
                   >
-                    https://desaisystems.com
-                  </Link>
+                    {siteCopy["components_privacy_ContactSection"]["text_012"]}</Link>
                 </div>
               </div>
             </div>
@@ -120,35 +113,27 @@ export default function ContactSection() {
 
           <div
             className="rounded-3xl p-8 text-white shadow-xl"
-            style={{ backgroundColor: "var(--ds-systems)" }}
+            style={{ backgroundColor: "var(--ds-panel)" }}
           >
             <h3 className="text-3xl font-bold">
-              Need Further Assistance?
-            </h3>
+              {siteCopy["components_privacy_ContactSection"]["text_013"]}</h3>
 
             <p className="mt-6 text-lg leading-8 text-blue-100">
-              Our team is committed to protecting your privacy and ensuring
-              complete transparency in how we collect, process, and safeguard
-              your information.
-            </p>
+              {siteCopy["components_privacy_ContactSection"]["text_014"]}</p>
 
-            <Link
+            <ButtonLink
               href="/contact"
-              className="mt-10 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-semibold transition hover:bg-gray-100"
-              style={{ color: "var(--ds-systems)" }}
+              variant="light"
+              size="sm"
+              className="mt-10"
             >
-              Contact Our Team
-              <ArrowRight size={18} />
-            </Link>
+              {siteCopy["components_privacy_ContactSection"]["text_015"]}<ArrowRight size={18} />
+            </ButtonLink>
           </div>
         </div>
 
         <div className="sr-only">
-          Contact Desai Systems regarding privacy policy, GDPR, data protection,
-          cookies, personal information, software development services, web
-          development, mobile application development, AI solutions, cloud
-          services, and enterprise software consulting.
-        </div>
+          {siteCopy["components_privacy_ContactSection"]["text_016"]}</div>
       </Container>
     </section>
   );

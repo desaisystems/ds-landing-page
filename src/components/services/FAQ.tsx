@@ -3,37 +3,39 @@
 import { useState } from "react";
 import Container from "@/components/layout/Container";
 import { ChevronDown } from "lucide-react";
+import { siteCopy } from "@/data/content/services";
+
 
 const faqs = [
   {
-    question: "What software development services does Desai Systems offer?",
+    question: siteCopy["components_services_FAQ"]["property_question_001"],
     answer:
-      "We provide web development, mobile application development, AI & machine learning solutions, cloud services, UI/UX design, CMS development, e-commerce development, CRM & ERP solutions, SaaS product development, and custom software development tailored to your business needs.",
+      siteCopy["components_services_FAQ"]["property_answer_002"],
   },
   {
-    question: "Which technologies do you work with?",
+    question: siteCopy["components_services_FAQ"]["property_question_003"],
     answer:
-      "Our team works with modern technologies including React, Next.js, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, MySQL, React Native, Flutter, AWS, Google Cloud, Docker, and AI technologies to build scalable digital products.",
+      siteCopy["components_services_FAQ"]["property_answer_004"],
   },
   {
-    question: "Do you build custom software for startups and enterprises?",
+    question: siteCopy["components_services_FAQ"]["property_question_005"],
     answer:
-      "Yes. We work with startups, SMEs, and enterprise organizations, delivering everything from MVPs and SaaS platforms to enterprise applications, CRM systems, ERP solutions, and business automation software.",
+      siteCopy["components_services_FAQ"]["property_answer_006"],
   },
   {
-    question: "How long does a software development project take?",
+    question: siteCopy["components_services_FAQ"]["property_question_007"],
     answer:
-      "Project timelines depend on complexity, required features, and integrations. After understanding your requirements, we provide a detailed project roadmap, milestones, and estimated delivery schedule.",
+      siteCopy["components_services_FAQ"]["property_answer_008"],
   },
   {
-    question: "Do you provide maintenance and support after launch?",
+    question: siteCopy["components_services_FAQ"]["property_question_009"],
     answer:
-      "Absolutely. We offer ongoing maintenance, performance optimization, bug fixes, feature enhancements, cloud management, security updates, and technical support after deployment.",
+      siteCopy["components_services_FAQ"]["property_answer_010"],
   },
   {
-    question: "How do I get started with my project?",
+    question: siteCopy["components_services_FAQ"]["property_question_011"],
     answer:
-      "Simply contact our team through the Contact page or request a quote. We'll schedule a consultation, understand your business objectives, discuss technical requirements, and prepare a tailored solution with a detailed proposal.",
+      siteCopy["components_services_FAQ"]["property_answer_012"],
   },
 ];
 
@@ -54,22 +56,17 @@ export default function FAQ() {
               color: "var(--ds-systems)",
             }}
           >
-            Frequently Asked Questions
-          </span>
+            {siteCopy["components_services_FAQ"]["text_013"]}</span>
 
           <h2
             id="faq-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Have Questions? We've Got Answers
-          </h2>
+            {siteCopy["components_services_FAQ"]["text_014"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            Find answers to some of the most common questions about our software
-            development services, technologies, project process, and ongoing
-            support.
-          </p>
+            {siteCopy["components_services_FAQ"]["text_015"]}</p>
         </div>
 
         <div className="mx-auto mt-14 max-w-4xl space-y-4">
@@ -120,11 +117,7 @@ export default function FAQ() {
 
         {/* SEO */}
         <div className="sr-only">
-          Frequently asked questions about Desai Systems including custom
-          software development, web development, mobile app development, AI
-          solutions, cloud services, SaaS development, project timelines,
-          technologies, maintenance, and support.
-        </div>
+          {siteCopy["components_services_FAQ"]["text_016"]}</div>
       </Container>
     </section>
   );

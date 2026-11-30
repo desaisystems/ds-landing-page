@@ -9,54 +9,56 @@ import {
   Users,
   HeartHandshake,
 } from "lucide-react";
+import { siteCopy } from "@/data/content/careers";
+
 
 const benefits = [
   {
-    title: "Flexible Working Hours",
+    title: siteCopy["components_careers_Benefits"]["property_title_001"],
     description:
-      "Maintain a healthy work-life balance with flexible schedules that support productivity.",
+      siteCopy["components_careers_Benefits"]["property_description_002"],
     icon: Clock3,
   },
   {
-    title: "Remote Work",
+    title: siteCopy["components_careers_Benefits"]["property_title_003"],
     description:
-      "Work from anywhere while collaborating seamlessly with our distributed team.",
+      siteCopy["components_careers_Benefits"]["property_description_004"],
     icon: Laptop,
   },
   {
-    title: "Paid Time Off",
+    title: siteCopy["components_careers_Benefits"]["property_title_005"],
     description:
-      "Recharge with generous leave policies to support your personal well-being.",
+      siteCopy["components_careers_Benefits"]["property_description_006"],
     icon: Plane,
   },
   {
-    title: "Learning & Development",
+    title: siteCopy["components_careers_Benefits"]["property_title_007"],
     description:
-      "Access mentorship, technical discussions, and continuous learning opportunities.",
+      siteCopy["components_careers_Benefits"]["property_description_008"],
     icon: GraduationCap,
   },
   {
-    title: "Performance Rewards",
+    title: siteCopy["components_careers_Benefits"]["property_title_009"],
     description:
-      "Outstanding contributions are recognized with performance-based incentives.",
+      siteCopy["components_careers_Benefits"]["property_description_010"],
     icon: BadgeDollarSign,
   },
   {
-    title: "Modern Tech Stack",
+    title: siteCopy["components_careers_Benefits"]["property_title_011"],
     description:
-      "Build products using React, Next.js, Flutter, Node.js, AI, and cloud technologies.",
+      siteCopy["components_careers_Benefits"]["property_description_012"],
     icon: Code2,
   },
   {
-    title: "Career Growth",
+    title: siteCopy["components_careers_Benefits"]["property_title_013"],
     description:
-      "Take ownership of projects and accelerate your professional development.",
+      siteCopy["components_careers_Benefits"]["property_description_014"],
     icon: Users,
   },
   {
-    title: "Supportive Culture",
+    title: siteCopy["components_careers_Benefits"]["property_title_015"],
     description:
-      "Work in a collaborative environment where ideas, innovation, and teamwork thrive.",
+      siteCopy["components_careers_Benefits"]["property_description_016"],
     icon: HeartHandshake,
   },
 ];
@@ -77,22 +79,17 @@ export default function Benefits() {
               color: "var(--ds-systems)",
             }}
           >
-            Employee Benefits
-          </span>
+            {siteCopy["components_careers_Benefits"]["text_017"]}</span>
 
           <h2
             id="benefits-heading"
             className="mt-5 text-3xl font-bold sm:text-4xl lg:text-5xl"
             style={{ color: "var(--ds-desai)" }}
           >
-            Benefits Designed For Your Success
-          </h2>
+            {siteCopy["components_careers_Benefits"]["text_018"]}</h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-600">
-            At Desai Systems, we invest in our people by providing an
-            environment where you can learn, innovate, and build a rewarding
-            career while maintaining a healthy work-life balance.
-          </p>
+            {siteCopy["components_careers_Benefits"]["text_019"]}</p>
         </div>
 
         {/* Benefit Cards */}
@@ -133,27 +130,18 @@ export default function Benefits() {
         {/* Bottom Highlight */}
         <div
           className="mt-16 rounded-3xl px-8 py-10 text-center text-white"
-          style={{ backgroundColor: "var(--ds-systems)" }}
+          style={{ backgroundColor: "var(--ds-panel)" }}
         >
           <h3 className="text-2xl font-bold">
-            More Than Just a Job — Build Your Future
-          </h3>
+            {siteCopy["components_careers_Benefits"]["text_020"]}</h3>
 
           <p className="mx-auto mt-4 max-w-3xl text-lg leading-8 text-blue-100">
-            We believe talented people deserve opportunities to grow,
-            collaborate, innovate, and enjoy a fulfilling career while building
-            world-class software products for businesses around the globe.
-          </p>
+            {siteCopy["components_careers_Benefits"]["text_021"]}</p>
         </div>
 
         {/* SEO */}
         <div className="sr-only">
-          Employee benefits at Desai Systems include flexible working hours,
-          remote software jobs, paid leave, learning opportunities, career
-          growth, performance rewards, modern technology stack, software
-          engineering careers, AI development jobs, web development careers,
-          mobile app development opportunities, and collaborative work culture.
-        </div>
+          {siteCopy["components_careers_Benefits"]["text_022"]}</div>
       </Container>
     </section>
   );

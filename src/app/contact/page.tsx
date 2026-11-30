@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
+import { siteAssets, siteOrigin } from "@/data/assets";
+import { createSocialMetadata } from "@/lib/seo";
 
+import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import Hero from "@/components/contact/Hero";
 import Services from "@/components/contact/Services";
 import ContactInfo from "@/components/contact/ContactInfo";
@@ -8,44 +11,34 @@ import WhyChooseUs from "@/components/contact/WhyChooseUs";
 import FAQ from "@/components/contact/FAQ";
 import CTA from "@/components/contact/CTA";
 import Footer from "@/components/sections/Footer";
+import { siteCopy } from "@/data/content/contact";
+import { siteCopy as sharedCopy } from "@/data/content/shared";
 
-const url = "https://desaisystems.com/contact";
+
+const url = `${siteOrigin}/contact`;
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://desaisystems.com"),
 
-  title: "Contact Desai Systems | Custom Software Development Company",
+  title: siteCopy["app_contact_page"]["property_title_001"],
 
   description:
-    "Contact Desai Systems for custom software development, web development, mobile app development, AI solutions, SaaS development, cloud solutions, UI/UX design, and software consulting services.",
+    siteCopy["app_contact_page"]["property_description_002"],
 
-  keywords: [
-    "Contact Desai Systems",
-    "Software Development Company",
-    "Custom Software Development",
-    "Web Development",
-    "Mobile App Development",
-    "AI Solutions",
-    "Cloud Solutions",
-    "SaaS Development",
-    "Software Consulting",
-    "UI UX Design",
-    "Enterprise Software",
-    "Contact Software Company",
-  ],
+  keywords: [...siteCopy["app_contact_page"]["list_keywords"]],
 
   authors: [
     {
-      name: "Desai Systems",
+      name: siteCopy["app_contact_page"]["property_name_003"],
       url: "https://desaisystems.com",
     },
   ],
 
-  creator: "Desai Systems",
+  creator: siteCopy["app_contact_page"]["property_name_003"],
 
-  publisher: "Desai Systems",
+  publisher: siteCopy["app_contact_page"]["property_name_003"],
 
-  category: "Technology",
+  category: siteCopy["app_contact_page"]["property_category"],
 
   alternates: {
     canonical: url,
@@ -64,46 +57,17 @@ export const metadata: Metadata = {
     },
   },
 
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-
+  ...createSocialMetadata({
+    title: siteCopy["app_contact_page"]["property_title_004"],
+    description:
+      siteCopy["app_contact_page"]["property_description_005"],
     url,
-
-    siteName: "Desai Systems",
-
-    title: "Contact Desai Systems | Let's Build Something Great",
-
-    description:
-      "Get in touch with Desai Systems for custom software development, AI solutions, web applications, mobile apps, SaaS platforms, cloud software, and digital transformation.",
-
-    images: [
-      {
-        url: "/images/og-contact.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Contact Desai Systems",
-      },
-    ],
-  },
-
-  twitter: {
-    card: "summary_large_image",
-
-    title: "Contact Desai Systems",
-
-    description:
-      "Let's discuss your next web, mobile, AI, SaaS, or enterprise software project.",
-
-    creator: "@desaisystems",
-
-    images: ["/images/og-contact.jpg"],
-  },
+  }),
 
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: siteAssets.brand.favicon,
+    shortcut: siteAssets.brand.favicon,
+    apple: siteAssets.brand.appleTouchIcon,
   },
 };
 
@@ -116,10 +80,10 @@ const contactPageSchema = {
 
   url,
 
-  name: "Contact Desai Systems",
+  name: siteCopy["app_contact_page"]["property_name_006"],
 
   description:
-    "Contact Desai Systems for custom software development, web development, mobile applications, AI solutions, SaaS development, cloud software, and software consulting.",
+    siteCopy["app_contact_page"]["property_description_007"],
 
   isPartOf: {
     "@type": "WebSite",
@@ -140,13 +104,13 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       position: 1,
-      name: "Home",
+      name: siteCopy["app_contact_page"]["property_name_008"],
       item: "https://desaisystems.com",
     },
     {
       "@type": "ListItem",
       position: 2,
-      name: "Contact",
+      name: siteCopy["app_contact_page"]["property_name_009"],
       item: url,
     },
   ],
@@ -159,27 +123,23 @@ const organizationSchema = {
 
   "@id": "https://desaisystems.com/#organization",
 
-  name: "Desai Systems",
+  name: siteCopy["app_contact_page"]["property_name_010"],
 
   url: "https://desaisystems.com",
 
   logo: {
     "@type": "ImageObject",
-    url: "https://desaisystems.com/images/ds_logo.png",
+    url: `${siteOrigin}${siteAssets.brand.logo}`,
   },
 
-  image: "https://desaisystems.com/images/ds_logo.png",
+  image: `${siteOrigin}${siteAssets.brand.logo}`,
 
   description:
-    "Desai Systems is a custom software development company delivering web development, mobile app development, AI solutions, cloud applications, enterprise software, SaaS platforms, UI/UX design, and software consulting.",
+    siteCopy["app_contact_page"]["property_description_011"],
 
-  areaServed: "Worldwide",
+  areaServed: sharedCopy["app_layout"]["list_area_served"],
 
-  sameAs: [
-    "https://linkedin.com/company/desaisystems",
-    "https://github.com/desaisystems",
-    "https://x.com/desaisystems",
-  ],
+  sameAs: sharedCopy["app_layout"]["list_same_as"],
 };
 
 export default function ContactPage() {
@@ -207,6 +167,7 @@ export default function ContactPage() {
       />
 
       <main>
+        <Breadcrumbs items={[{ label: siteCopy["app_contact_page"]["property_label_012"], href: "/" }, { label: siteCopy["app_contact_page"]["property_label_013"] }]} />
         <Hero />
         <Services />
         <ContactInfo />
