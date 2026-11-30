@@ -2685,7 +2685,9 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   ...additionalBlogPosts,
-];
+].sort((first, second) =>
+  second.publishedAt.localeCompare(first.publishedAt),
+);
 
 export function getBlogPost(slug: string) {
   return blogPosts.find((post) => post.slug === slug);
