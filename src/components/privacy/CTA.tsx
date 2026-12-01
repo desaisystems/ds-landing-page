@@ -31,7 +31,7 @@ export default function CTA() {
 
             <div className="mt-10 flex flex-col justify-center gap-4 sm:flex-row">
               <ButtonLink
-                href="/contact"
+                href="/contact-us"
                 variant="light"
               >
                 {siteCopy["components_privacy_CTA"]["text_003"]}<ArrowRight size={18} />

@@ -31,7 +31,7 @@ export default function IndustryDirectory() {
               healthcare, finance, education, manufacturing, logistics,
               e-commerce, real estate, hospitality, and many other industries.
             </p>
-            <ButtonLink href="/contact" className="mt-8">
+            <ButtonLink href="/contact-us" className="mt-8">
               Discuss your industry project
               <ArrowRight size={18} aria-hidden="true" />
             </ButtonLink>
@@ -115,7 +115,7 @@ export default function IndustryDirectory() {
                 understanding your users, processes, and goals, then recommend
                 a practical solution and delivery plan.
               </p>
-              <ButtonLink href="/contact" className="mt-7">
+              <ButtonLink href="/contact-us" className="mt-7">
                 Tell us what you need
                 <ArrowRight size={18} aria-hidden="true" />
               </ButtonLink>

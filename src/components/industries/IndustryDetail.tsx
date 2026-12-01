@@ -48,7 +48,7 @@ export default function IndustryDetail({
               <p className="mt-4 text-lg leading-8 text-gray-600">
                 {industry.introduction}
               </p>
-              <ButtonLink href="/contact" className="mt-8">
+              <ButtonLink href="/contact-us" className="mt-8">
                 Discuss your {industry.name.toLowerCase()} project
                 <ArrowRight size={18} aria-hidden="true" />
               </ButtonLink>
@@ -233,7 +233,7 @@ export default function IndustryDetail({
                 Tell us about your users, workflows, and goals. We will help
                 shape a practical digital solution for your business.
               </p>
-              <ButtonLink href="/contact" variant="light" className="mt-8">
+              <ButtonLink href="/contact-us" variant="light" className="mt-8">
                 Talk to our team
                 <ArrowRight size={18} aria-hidden="true" />
               </ButtonLink>

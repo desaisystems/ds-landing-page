@@ -11,7 +11,7 @@ import { siteCopy } from "@/data/content/blog";
 
 
 const siteUrl = "https://desaisystems.com";
-const url = `${siteUrl}/blog/topics`;
+const url = `${siteUrl}/blogs/topics`;
 const title = siteCopy["app_blog_topics_page"]["value_title_001"];
 const description =
   siteCopy["app_blog_topics_page"]["value_description_002"];
@@ -41,7 +41,7 @@ export default function BlogTopicsPage() {
         "@type": "ListItem",
         position: index + 1,
         name: topic.name,
-        url: `${siteOrigin}/blog/topic/${topic.slug}`,
+        url: `${siteOrigin}/blogs/topic/${topic.slug}`,
       })),
     },
   };
@@ -54,7 +54,7 @@ export default function BlogTopicsPage() {
         "@type": "ListItem",
         position: 2,
         name: siteCopy["app_blog_topics_page"]["property_name_004"],
-        item: `${siteUrl}/blog`,
+        item: `${siteUrl}/blogs`,
       },
       { "@type": "ListItem", position: 3, name: siteCopy["app_blog_topics_page"]["property_name_005"], item: url },
     ],
@@ -76,7 +76,7 @@ export default function BlogTopicsPage() {
         <Breadcrumbs
           items={[
             { label: siteCopy["app_blog_topics_page"]["property_label_006"], href: "/" },
-            { label: siteCopy["app_blog_topics_page"]["property_label_007"], href: "/blog" },
+            { label: siteCopy["app_blog_topics_page"]["property_label_007"], href: "/blogs" },
             { label: siteCopy["app_blog_topics_page"]["property_label_008"] },
           ]}
         />

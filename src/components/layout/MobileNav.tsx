@@ -79,7 +79,7 @@ export default function MobileNav() {
           ))}
 
           <ButtonLink
-            href="/contact"
+            href="/contact-us"
             onClick={() => setOpen(false)}
             className="mt-8 w-full"
           >

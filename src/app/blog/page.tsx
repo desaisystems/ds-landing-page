@@ -17,7 +17,7 @@ import { siteCopy } from "@/data/content/blog";
 
 
 const siteUrl = "https://desaisystems.com";
-const url = `${siteUrl}/blog`;
+const url = `${siteUrl}/blogs`;
 
 export const metadata: Metadata = {
   title: siteCopy["app_blog_page"]["property_title_001"],
@@ -106,7 +106,7 @@ export default function BlogIndexPage() {
                   {siteCopy["app_blog_page"]["text_014"]}</h2>
               </div>
               <Link
-                href="/blog/topics"
+                href="/blogs/topics"
                 className="font-semibold text-[var(--ds-systems)] underline underline-offset-4"
               >
                 {siteCopy["app_blog_page"]["text_015"]}</Link>
@@ -163,7 +163,7 @@ export default function BlogIndexPage() {
                 {blogTags.map((tag) => (
                   <Link
                     key={tag.slug}
-                    href={`/blog/tag/${tag.slug}`}
+                    href={`/blogs/tag/${tag.slug}`}
                     className="rounded-full border border-gray-200 px-4 py-2 text-sm font-medium text-gray-700 transition hover:border-[var(--ds-systems)] hover:text-[var(--ds-systems)]"
                   >
                     {tag.name}
@@ -171,7 +171,7 @@ export default function BlogIndexPage() {
                 ))}
               </div>
               <Link
-                href="/blog/tags"
+                href="/blogs/tags"
                 className="mt-6 inline-block font-semibold text-[var(--ds-systems)] underline underline-offset-4"
               >
                 {siteCopy["app_blog_page"]["text_020"]}</Link>

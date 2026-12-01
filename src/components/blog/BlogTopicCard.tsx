@@ -15,7 +15,7 @@ export default function BlogTopicCard({
 
   return (
     <Link
-      href={`/blog/topic/${topic.slug}`}
+      href={`/blogs/topic/${topic.slug}`}
       className="group rounded-2xl border border-gray-200 bg-white p-6 transition hover:border-[var(--ds-systems)] hover:shadow-lg"
     >
       <span className="inline-flex rounded-xl bg-blue-50 p-3 text-[var(--ds-systems)]">

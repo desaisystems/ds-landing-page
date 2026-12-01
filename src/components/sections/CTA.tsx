@@ -35,7 +35,7 @@ export default function CTA() {
           {/* Buttons */}
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <ButtonLink
-              href="/contact"
+              href="/contact-us"
               variant="light"
               size="lg"
             >

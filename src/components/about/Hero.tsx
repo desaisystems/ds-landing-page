@@ -73,7 +73,7 @@ export default function Hero() {
               {siteCopy["components_about_Hero"]["text_021"]}</ButtonLink>
 
             <ButtonLink
-              href="/contact"
+              href="/contact-us"
               variant="outline"
               size="lg"
             >

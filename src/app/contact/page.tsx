@@ -15,7 +15,7 @@ import { siteCopy } from "@/data/content/contact";
 import { siteCopy as sharedCopy } from "@/data/content/shared";
 
 
-const url = `${siteOrigin}/contact`;
+const url = `${siteOrigin}/contact-us`;
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://desaisystems.com"),

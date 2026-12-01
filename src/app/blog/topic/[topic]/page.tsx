@@ -29,7 +29,7 @@ export async function generateMetadata({
 
   const title = `${topic.name} | Desai Systems Blogs`;
   const description = topic.description;
-  const url = `${siteUrl}/blog/topic/${topic.slug}`;
+  const url = `${siteUrl}/blogs/topic/${topic.slug}`;
 
   return {
     title,

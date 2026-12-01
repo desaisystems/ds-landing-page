@@ -59,7 +59,7 @@ export default function OpenPositions() {
             {siteCopy["components_careers_OpenPositions"]["text_006"]}</p>
 
           <ButtonLink
-            href="/contact"
+            href="/contact-us"
             className="mt-8"
             size="sm"
           >

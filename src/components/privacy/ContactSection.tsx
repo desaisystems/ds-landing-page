@@ -105,7 +105,7 @@ export default function ContactSection() {
               {siteCopy["components_privacy_ContactSection"]["text_014"]}</p>
 
             <ButtonLink
-              href="/contact"
+              href="/contact-us"
               variant="light"
               size="sm"
               className="mt-10"

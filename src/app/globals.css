@@ -122,24 +122,6 @@
   background-color: #ffffff;
 }
 
-.technology-badge-scroll {
-  scrollbar-color: #94a3b8 transparent;
-  scrollbar-width: thin;
-}
-
-.technology-badge-scroll::-webkit-scrollbar {
-  height: 6px;
-}
-
-.technology-badge-scroll::-webkit-scrollbar-thumb {
-  border-radius: 9999px;
-  background-color: #94a3b8;
-}
-
-.technology-badge-scroll::-webkit-scrollbar-track {
-  background-color: transparent;
-}
-
 @keyframes marquee {
   from {
     transform: translateX(0%);

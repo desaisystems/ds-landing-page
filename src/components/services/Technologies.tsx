@@ -158,10 +158,7 @@ export default function Technologies() {
                 </h3>
 
                 <div
-                  className="technology-badge-scroll mt-5 -mx-2 flex gap-2 overflow-x-auto px-2 pb-2"
-                  role="region"
-                  aria-label={`${tech.category} technologies`}
-                  tabIndex={0}
+                  className="mt-5 flex flex-wrap gap-2"
                 >
                   {tech.items.map((item) => (
                     <span

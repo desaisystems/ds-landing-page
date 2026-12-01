@@ -13,7 +13,7 @@ export default function BlogPostCard({ post }: BlogPostCardProps) {
   return (
     <article className="overflow-hidden rounded-3xl border border-gray-200 bg-white transition hover:-translate-y-1 hover:shadow-xl">
       <Link
-        href={`/blog/${post.slug}`}
+        href={`/blogs/${post.slug}`}
         className="group block"
         aria-label={`Read ${post.title}`}
       >
@@ -39,7 +39,7 @@ export default function BlogPostCard({ post }: BlogPostCardProps) {
         {post.tags.slice(0, 3).map((tag) => (
           <Link
             key={tag}
-            href={`/blog/tag/${tag}`}
+            href={`/blogs/tag/${tag}`}
             className="rounded-full bg-blue-50 px-3 py-1 text-xs font-medium text-[var(--ds-systems)] transition hover:bg-blue-100"
           >
             {getBlogTag(tag)?.name ?? tag.replaceAll("-", " ")}

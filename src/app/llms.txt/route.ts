@@ -28,21 +28,21 @@ export function GET() {
   const articleLinks = blogPosts
     .map(
       (post) =>
-        `- [${post.title}](${link(`/blog/${post.slug}`)}): ${post.excerpt} (Published ${post.publishedAt})`,
+        `- [${post.title}](${link(`/blogs/${post.slug}`)}): ${post.excerpt} (Published ${post.publishedAt})`,
     )
     .join("\n");
 
   const topicLinks = blogTopics
     .map(
       (topic) =>
-        `- [${topic.name}](${link(`/blog/topic/${topic.slug}`)}): ${topic.description}`,
+        `- [${topic.name}](${link(`/blogs/topic/${topic.slug}`)}): ${topic.description}`,
     )
     .join("\n");
 
   const tagLinks = blogTags
     .map(
       (tag) =>
-        `- [${tag.name}](${link(`/blog/tag/${tag.slug}`)}): ${tag.description}`,
+        `- [${tag.name}](${link(`/blogs/tag/${tag.slug}`)}): ${tag.description}`,
     )
     .join("\n");
 
@@ -56,14 +56,14 @@ Desai Systems is an India-based software development company. The team works rem
 
 - [AI-readable site index](${link("/llms.txt")}): Structured directory of Desai Systems pages, services, industries, topics, tags, and articles.
 - [Home](${link("/")}): Company overview, software capabilities, industries, projects, and frequently asked questions.
-- [About Desai Systems](${link("/about")}): Company approach, values, delivery process, and industries served.
+- [About Desai Systems](${link("/about-us")}): Company approach, values, delivery process, and industries served.
 - [Software development services](${link("/services")}): Overview of custom software and technology services.
 - [Industries served](${link("/industries")}): Industry-specific software solutions and implementation considerations.
-- [Blogs and guides](${link("/blog")}): Articles about software, websites, mobile apps, business systems, and technology.
-- [Blog topics](${link("/blog/topics")}): Browse articles grouped by subject.
-- [Blog tags](${link("/blog/tags")}): Browse articles by keyword.
+- [Blogs and guides](${link("/blogs")}): Articles about software, websites, mobile apps, business systems, and technology.
+- [Blog topics](${link("/blogs/topics")}): Browse articles grouped by subject.
+- [Blog tags](${link("/blogs/tags")}): Browse articles by keyword.
 - [Careers](${link("/careers")}): Current company and hiring information.
-- [Contact](${link("/contact")}): Contact the team by email at ${siteCopy["app_layout"]["property_contact_email"]}.
+- [Contact](${link("/contact-us")}): Contact the team by email at ${siteCopy["app_layout"]["property_contact_email"]}.
 - [Privacy policy](${link("/privacy-policy")}): Information about website and inquiry data handling.
 - [Terms and conditions](${link("/terms-and-conditions")}): Website and service terms.
 - [XML sitemap](${link("/sitemap.xml")}): Indexable site URLs.
@@ -91,7 +91,7 @@ ${tagLinks}
 ## Contact and source notes
 
 - Email: ${siteCopy["app_layout"]["property_contact_email"]}
-- Service-area details: ${link("/contact")}
+- Service-area details: ${link("/contact-us")}
 - Each linked page is the canonical source for its current information. Service availability, project scope, integrations, compliance requirements, and delivery estimates depend on project discovery and client requirements.
 `;
 

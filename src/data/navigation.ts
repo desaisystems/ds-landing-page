@@ -17,8 +17,8 @@ export const navigation: NavigationItem[] = [
   },
     {
     id: "about",
-    label: "About",
-    href: "/about",
+      label: "About Us",
+      href: "/about-us",
   },
   {
     id: "services",
@@ -53,11 +53,11 @@ export const navigation: NavigationItem[] = [
   {
     id: "blog",
     label: "Blogs",
-    href: "/blog",
+    href: "/blogs",
   },
   {
     id: "contact",
-    label: "Contact",
-    href: "/contact",
+    label: "Contact Us",
+    href: "/contact-us",
   },
 ];

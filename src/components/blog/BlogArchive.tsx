@@ -23,7 +23,7 @@ export default function BlogArchive({
   archiveType,
   archiveName,
 }: BlogArchiveProps) {
-  const archiveUrl = `/blog/${archiveType}/${archiveName}`;
+  const archiveUrl = `/blogs/${archiveType}/${archiveName}`;
   const collectionSchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -31,14 +31,14 @@ export default function BlogArchive({
     url: `https://desaisystems.com${archiveUrl}`,
     name: title,
     description,
-    isPartOf: { "@id": "https://desaisystems.com/blog/#blog" },
+    isPartOf: { "@id": "https://desaisystems.com/blogs/#blog" },
     mainEntity: {
       "@type": "ItemList",
       itemListElement: posts.map((post, index) => ({
         "@type": "ListItem",
         position: index + 1,
         name: post.title,
-        url: `https://desaisystems.com/blog/${post.slug}`,
+        url: `https://desaisystems.com/blogs/${post.slug}`,
       })),
     },
   };
@@ -51,7 +51,7 @@ export default function BlogArchive({
         "@type": "ListItem",
         position: 2,
         name: siteCopy["components_blog_BlogArchive"]["property_name_002"],
-        item: "https://desaisystems.com/blog",
+        item: "https://desaisystems.com/blogs",
       },
       {
         "@type": "ListItem",
@@ -80,7 +80,7 @@ export default function BlogArchive({
         <Breadcrumbs
           items={[
             { label: siteCopy["components_blog_BlogArchive"]["property_label_003"], href: "/" },
-            { label: siteCopy["components_blog_BlogArchive"]["property_label_004"], href: "/blog" },
+            { label: siteCopy["components_blog_BlogArchive"]["property_label_004"], href: "/blogs" },
             { label: title },
           ]}
         />
@@ -88,7 +88,7 @@ export default function BlogArchive({
           <Container>
             <div className="mx-auto max-w-4xl text-center">
               <Link
-                href="/blog"
+                href="/blogs"
                 className="text-sm font-semibold text-[var(--ds-systems)] underline underline-offset-4"
               >
                 {siteCopy["components_blog_BlogArchive"]["text_005"]}</Link>
@@ -109,7 +109,7 @@ export default function BlogArchive({
                 {posts.length} {posts.length === 1 ? "article" : "articles"} {siteCopy["components_blog_BlogArchive"]["text_006"]}{archiveType}
               </p>
               <Link
-                href={archiveType === "tag" ? "/blog/tags" : "/blog/topics"}
+                href={archiveType === "tag" ? "/blogs/tags" : "/blogs/topics"}
                 className="font-semibold text-[var(--ds-systems)] underline underline-offset-4"
               >
                 {siteCopy["components_blog_BlogArchive"]["text_007"]}{archiveType}{siteCopy["components_blog_BlogArchive"]["text_008"]}</Link>
@@ -124,7 +124,7 @@ export default function BlogArchive({
               <p className="mt-8 rounded-2xl bg-gray-50 p-6 leading-7 text-gray-700">
                 {siteCopy["components_blog_BlogArchive"]["text_009"]}{siteCopy["components_blog_BlogArchive"]["expression_010"]}
                 <Link
-                  href="/blog"
+                  href="/blogs"
                   className="font-semibold text-[var(--ds-systems)] underline underline-offset-4"
                 >
                   {siteCopy["components_blog_BlogArchive"]["text_011"]}</Link>

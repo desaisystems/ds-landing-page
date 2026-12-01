@@ -36,7 +36,7 @@ export default function Hero() {
           {/* CTA */}
           <div className="mt-6 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:justify-center">
             <ButtonLink
-              href="/contact"
+              href="/contact-us"
               size="lg"
             >
               {siteCopy["components_sections_Hero"]["text_006"]}</ButtonLink>

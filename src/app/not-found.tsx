@@ -49,7 +49,7 @@ export default function NotFound() {
                 >
                   {siteCopy["app_not_found"]["text_006"]}</ButtonLink>
                 <ButtonLink
-                  href="/contact"
+                  href="/contact-us"
                   variant="outline"
                   size="sm"
                 >

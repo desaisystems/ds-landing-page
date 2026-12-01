@@ -10,7 +10,7 @@ import { siteCopy } from "@/data/content/blog";
 
 
 const siteUrl = "https://desaisystems.com";
-const url = `${siteUrl}/blog/tags`;
+const url = `${siteUrl}/blogs/tags`;
 const title = siteCopy["app_blog_tags_page"]["value_title_001"];
 const description =
   siteCopy["app_blog_tags_page"]["value_description_002"];
@@ -40,7 +40,7 @@ export default function BlogTagsPage() {
         "@type": "ListItem",
         position: index + 1,
         name: tag.name,
-        url: `${siteUrl}/blog/tag/${tag.slug}`,
+        url: `${siteUrl}/blogs/tag/${tag.slug}`,
       })),
     },
   };
@@ -53,7 +53,7 @@ export default function BlogTagsPage() {
         "@type": "ListItem",
         position: 2,
         name: siteCopy["app_blog_tags_page"]["property_name_004"],
-        item: `${siteUrl}/blog`,
+        item: `${siteUrl}/blogs`,
       },
       { "@type": "ListItem", position: 3, name: siteCopy["app_blog_tags_page"]["property_name_005"], item: url },
     ],
@@ -75,7 +75,7 @@ export default function BlogTagsPage() {
         <Breadcrumbs
           items={[
             { label: siteCopy["app_blog_tags_page"]["property_label_006"], href: "/" },
-            { label: siteCopy["app_blog_tags_page"]["property_label_007"], href: "/blog" },
+            { label: siteCopy["app_blog_tags_page"]["property_label_007"], href: "/blogs" },
             { label: siteCopy["app_blog_tags_page"]["property_label_008"] },
           ]}
         />
@@ -95,7 +95,7 @@ export default function BlogTagsPage() {
               {blogTags.map((tag) => (
                 <Link
                   key={tag.slug}
-                  href={`/blog/tag/${tag.slug}`}
+                  href={`/blogs/tag/${tag.slug}`}
                   className="rounded-2xl border border-gray-200 p-6 transition hover:border-[var(--ds-systems)] hover:shadow-lg"
                 >
                   <h2 className="text-xl font-bold text-[var(--ds-desai)]">

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="cover-title cover-description">
+  <title id="cover-title">Website Redesign vs Website Rebuild</title>
+  <desc id="cover-description">Original blog cover comparing a visual redesign with a complete website rebuild.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#081426"/>
+      <stop offset="1" stop-color="#172e4b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#55c3a8" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#55c3a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="1010" cy="220" r="360" fill="url(#glow)"/>
+  <path d="M0 558 570 0h110L110 630H0z" fill="#fff" opacity=".025"/>
+  <rect x="88" y="78" width="9" height="69" rx="5" fill="#55c3a8"/>
+  <text x="119" y="108" fill="#d0dced" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="2">WEBSITE DESIGN AND CONTENT</text>
+  <text x="89" y="190" fill="#83aef4" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="2">DESAI SYSTEMS  /  INSIGHTS 31</text>
+  <text x="90" y="278" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="47" font-weight="700">Website Redesign</text>
+  <text x="90" y="340" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="47" font-weight="700">vs Website Rebuild:</text>
+  <text x="90" y="402" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="47" font-weight="700">Which Do You Need?</text>
+  <text x="89" y="550" fill="#a9bad1" font-family="Arial,Helvetica,sans-serif" font-size="18">Choose based on the problem, not the appearance</text>
+  <rect x="790" y="82" width="345" height="462" rx="34" fill="#fff" opacity=".055" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+  <rect x="820" y="145" width="285" height="205" rx="20" fill="#13233b" stroke="#55c3a8" stroke-width="7"/>
+  <path d="M820 201h285" stroke="#55c3a8" stroke-width="7"/>
+  <circle cx="851" cy="173" r="7" fill="#83aef4"/>
+  <circle cx="876" cy="173" r="7" fill="#83aef4"/>
+  <circle cx="901" cy="173" r="7" fill="#83aef4"/>
+  <rect x="851" y="229" width="74" height="92" rx="10" fill="#29445f"/>
+  <rect x="945" y="229" width="127" height="15" rx="7" fill="#83aef4"/>
+  <rect x="945" y="260" width="103" height="12" rx="6" fill="#66809a"/>
+  <rect x="945" y="287" width="116" height="12" rx="6" fill="#66809a"/>
+  <rect x="820" y="382" width="285" height="95" rx="18" fill="#0f2036" stroke="#83aef4" stroke-width="3"/>
+  <path d="M848 428h229" stroke="#55c3a8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M848 450h148" stroke="#66809a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="1088" cy="126" r="9" fill="#83aef4"/>
+  <circle cx="1101" cy="507" r="8" fill="#55c3a8"/>
+  <path d="M848 507h180" stroke="#d0dced" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/>
+</svg>

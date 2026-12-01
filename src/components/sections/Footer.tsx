@@ -9,11 +9,11 @@ import { siteCopy } from "@/data/content/shared";
 
 const quickLinks = [
   { name: siteCopy["components_sections_Footer"]["property_name_001"], href: "/" },
-  { name: siteCopy["components_sections_Footer"]["property_name_002"], href: "/about" },
+  { name: siteCopy["components_sections_Footer"]["property_name_002"], href: "/about-us" },
   { name: siteCopy["components_sections_Footer"]["property_name_003"], href: "/services" },
   { name: siteCopy["components_sections_Footer"]["property_name_026"], href: "/industries" },
-  { name: siteCopy["components_sections_Footer"]["property_name_004"], href: "/blog" },
-  { name: siteCopy["components_sections_Footer"]["property_name_005"], href: "/contact" },
+  { name: siteCopy["components_sections_Footer"]["property_name_004"], href: "/blogs" },
+  { name: siteCopy["components_sections_Footer"]["property_name_005"], href: "/contact-us" },
 ];
 
 export default function Footer() {

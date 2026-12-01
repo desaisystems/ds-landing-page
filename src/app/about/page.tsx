@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   category: siteCopy["app_about_page"]["property_category"],
 
   alternates: {
-    canonical: "https://desaisystems.com/about",
+    canonical: "https://desaisystems.com/about-us",
   },
 
   robots: {
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     title: siteCopy["app_about_page"]["property_title_004"],
     description:
       siteCopy["app_about_page"]["property_description_005"],
-    url: "https://desaisystems.com/about",
+    url: "https://desaisystems.com/about-us",
   }),
 
 };
@@ -104,9 +104,9 @@ const aboutPageSchema = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
 
-  "@id": "https://desaisystems.com/about/#webpage",
+  "@id": "https://desaisystems.com/about-us/#webpage",
 
-  url: "https://desaisystems.com/about",
+  url: "https://desaisystems.com/about-us",
 
   name: siteCopy["app_about_page"]["property_name_010"],
 
@@ -138,7 +138,7 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       position: 2,
       name: siteCopy["app_about_page"]["property_name_013"],
-      item: "https://desaisystems.com/about",
+      item: "https://desaisystems.com/about-us",
     },
   ],
 };

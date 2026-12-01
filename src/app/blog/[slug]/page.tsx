@@ -41,7 +41,7 @@ export async function generateMetadata({
     };
   }
 
-  const url = `${siteUrl}/blog/${post.slug}`;
+  const url = `${siteUrl}/blogs/${post.slug}`;
 
   return {
     title: post.metaTitle,
@@ -71,7 +71,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   const topic = getBlogTopic(post.topic);
   const relatedPosts = getRelatedPosts(post);
-  const url = `${siteUrl}/blog/${post.slug}`;
+  const url = `${siteUrl}/blogs/${post.slug}`;
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -115,7 +115,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         "@type": "ListItem",
         position: 2,
         name: siteCopy["app_blog_slug_page"]["property_name_004"],
-        item: `${siteUrl}/blog`,
+        item: `${siteUrl}/blogs`,
       },
       { "@type": "ListItem", position: 3, name: post.title, item: url },
     ],
@@ -138,7 +138,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         <Breadcrumbs
           items={[
             { label: siteCopy["app_blog_slug_page"]["property_label_005"], href: "/" },
-            { label: siteCopy["app_blog_slug_page"]["property_label_006"], href: "/blog" },
+            { label: siteCopy["app_blog_slug_page"]["property_label_006"], href: "/blogs" },
             { label: post.title },
           ]}
         />
@@ -148,7 +148,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <div className="mx-auto max-w-4xl">
                 {topic && (
                   <Link
-                    href={`/blog/topic/${topic.slug}`}
+                    href={`/blogs/topic/${topic.slug}`}
                     className="inline-flex rounded-full bg-white px-4 py-2 text-sm font-semibold text-[var(--ds-systems)] transition hover:bg-blue-100"
                   >
                     {topic.name}
@@ -265,7 +265,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                       return (
                         <Link
                           key={tag.slug}
-                          href={`/blog/tag/${tag.slug}`}
+                          href={`/blogs/tag/${tag.slug}`}
                           className="rounded-full border border-gray-200 px-4 py-2 text-sm font-medium text-gray-700 transition hover:border-[var(--ds-systems)] hover:text-[var(--ds-systems)]"
                         >
                           {tag.name}
@@ -277,7 +277,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     <p className="mt-5 text-sm text-gray-600">
                       {siteCopy["app_blog_slug_page"]["text_013"]}{siteCopy["app_blog_slug_page"]["expression_014"]}
                       <Link
-                        href={`/blog/topic/${topic.slug}`}
+                        href={`/blogs/topic/${topic.slug}`}
                         className="font-semibold text-[var(--ds-systems)] underline underline-offset-4"
                       >
                         {topic.name}
@@ -298,7 +298,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   <p className="mt-3 leading-7 text-gray-700">
                     {siteCopy["app_blog_slug_page"]["text_016"]}</p>
                   <ButtonLink
-                    href="/contact"
+                    href="/contact-us"
                     size="sm"
                     className="mt-5"
                   >
@@ -330,7 +330,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     {blogTopics.map((item) => (
                       <li key={item.slug}>
                         <Link
-                          href={`/blog/topic/${item.slug}`}
+                          href={`/blogs/topic/${item.slug}`}
                           className="text-sm text-gray-600 transition hover:text-[var(--ds-systems)]"
                         >
                           {item.name}
@@ -361,7 +361,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     {siteCopy["app_blog_slug_page"]["text_022"]}</h2>
                 </div>
                 <Link
-                  href="/blog"
+                  href="/blogs"
                   className="font-semibold text-[var(--ds-systems)] underline underline-offset-4"
                 >
                   {siteCopy["app_blog_slug_page"]["text_023"]}</Link>

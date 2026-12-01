@@ -102,7 +102,7 @@ export default function Industries() {
           </div>
 
           <ButtonLink
-            href="/contact"
+            href="/contact-us"
             className="mt-8"
             size="sm"
           >

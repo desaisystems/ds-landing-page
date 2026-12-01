@@ -24,14 +24,14 @@ const contactDetails = [
   {
     title: siteCopy["components_contact_ContactInfo"]["property_title_007"],
     value: siteCopy["components_contact_ContactInfo"]["property_value_008"],
-    href: "/contact",
+    href: "/contact-us",
     description: siteCopy["components_contact_ContactInfo"]["property_description_009"],
     icon: MapPin,
   },
   {
     title: siteCopy["components_contact_ContactInfo"]["property_title_010"],
     value: siteCopy["components_contact_ContactInfo"]["property_value_011"],
-    href: "/contact",
+    href: "/contact-us",
     description: siteCopy["components_contact_ContactInfo"]["property_description_012"],
     icon: Clock3,
   },

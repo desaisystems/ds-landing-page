@@ -156,7 +156,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 <p className="mt-4 leading-7 text-gray-600">
                   {siteCopy["app_services_slug_page"]["text_010"]}</p>
                 <ButtonLink
-                  href="/contact"
+                  href="/contact-us"
                   className="mt-8"
                 >
                   {siteCopy["app_services_slug_page"]["text_011"]}{service.shortTitle} {siteCopy["app_services_slug_page"]["text_012"]}</ButtonLink>
@@ -431,7 +431,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               <p className="mt-5 leading-7 text-gray-600">
                 {siteCopy["app_services_slug_page"]["text_035"]}{siteCopy["app_services_slug_page"]["expression_036"]}
                 <Link
-                  href="/contact"
+                  href="/contact-us"
                   className="font-semibold text-[var(--ds-systems)] underline underline-offset-4"
                 >
                   {siteCopy["app_services_slug_page"]["text_037"]}</Link>
@@ -450,7 +450,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               </div>
 
               <ButtonLink
-                href="/contact"
+                href="/contact-us"
                 className="mt-10"
               >
                 {siteCopy["app_services_slug_page"]["text_039"]}</ButtonLink>
