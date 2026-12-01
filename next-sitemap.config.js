@@ -3,8 +3,8 @@ module.exports = {
   siteUrl: "https://desaisystems.com",
   generateRobotsTxt: true,
   generateIndexSitemap: false,
-  changefreq: "weekly",
-  priority: 0.7,
+  changefreq: "daily",
+  priority: 1.0,
   transform: async (config, path) => {
     let canonicalPath = path;
 
