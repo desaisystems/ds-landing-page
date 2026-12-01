@@ -1,5 +1,7 @@
 import Container from "@/components/layout/Container";
 import { Target, Lightbulb, ShieldCheck } from "lucide-react";
+import Image from "next/image";
+import { siteAssets } from "@/data/assets";
 import { siteCopy } from "@/data/content/about";
 
 
@@ -86,6 +88,45 @@ export default function Story() {
                 </div>
               );
             })}
+          </div>
+        </div>
+
+        <div className="mt-14 overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-sm">
+          <div className="grid lg:grid-cols-[0.75fr_1.25fr]">
+            <div className="relative min-h-80 overflow-hidden bg-gray-100 sm:min-h-96 lg:min-h-[440px]">
+              <Image
+                src={siteAssets.team.neelDesai}
+                alt="Neel Desai, Founder of Desai Systems"
+                fill
+                sizes="(max-width: 1024px) 100vw, 40vw"
+                className="object-cover object-center"
+                priority
+              />
+            </div>
+
+            <div className="flex flex-col justify-center p-8 sm:p-10 lg:p-12">
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--ds-systems)]">
+                {siteCopy["components_about_Story"]["text_013"]}
+              </p>
+              <h3
+                className="mt-3 text-3xl font-bold"
+                style={{ color: "var(--ds-desai)" }}
+              >
+                {siteCopy["components_about_Story"]["text_014"]}
+              </h3>
+              <p className="mt-3 text-gray-600">
+                {siteCopy["components_about_Story"]["text_015"]}
+              </p>
+
+              <div className="mt-8 border-l-4 border-[var(--ds-systems)] pl-6">
+                <p className="text-sm font-bold uppercase tracking-wide text-[var(--ds-desai)]">
+                  {siteCopy["components_about_Story"]["text_016"]}
+                </p>
+                <blockquote className="mt-3 text-lg leading-8 text-gray-700">
+                  “{siteCopy["components_about_Story"]["text_017"]}”
+                </blockquote>
+              </div>
+            </div>
           </div>
         </div>
 

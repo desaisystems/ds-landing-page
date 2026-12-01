@@ -141,6 +141,13 @@ const organizationSchema = {
   description:
     siteCopy["app_layout"]["property_description_006"],
 
+  founder: {
+    "@type": "Person",
+    "@id": "https://desaisystems.com/about-us/#neel-desai",
+    name: "Neel Desai",
+    jobTitle: "Founder",
+  },
+
   foundingLocation: {
     "@type": "Place",
     name: siteCopy["app_layout"]["property_name_007"],

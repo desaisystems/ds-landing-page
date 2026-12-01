@@ -12,6 +12,9 @@ export const siteAssets = {
     faviconDark32: "/favicon-dark-32x32.png",
     appleTouchIcon: "/apple-touch-icon.png",
   },
+  team: {
+    neelDesai: "/images/neel-desai.png",
+  },
   services: {
     aiMachineLearning: "/images/services/ai-machine-learning.png",
     cloudSolutions: "/images/services/cloud-solutions.png",

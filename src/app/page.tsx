@@ -13,6 +13,37 @@ import Footer from "@/components/sections/Footer";
 import { siteCopy } from "@/data/content/home";
 import { createFaqPageSchema } from "@/lib/structured-data";
 
+const siteUrl = "https://desaisystems.com";
+
+const homepageWebPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": `${siteUrl}/#webpage`,
+  url: siteUrl,
+  name: siteCopy["app_page"]["property_title_001"],
+  description: siteCopy["app_page"]["property_description_002"],
+  isPartOf: {
+    "@id": `${siteUrl}/#website`,
+  },
+  about: {
+    "@id": `${siteUrl}/#organization`,
+  },
+  inLanguage: "en",
+};
+
+const homepageBreadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: siteUrl,
+    },
+  ],
+};
+
 const homepageFaqSchema = createFaqPageSchema([
   {
     question: siteCopy["components_sections_FAQ"]["property_question_001"],
@@ -47,6 +78,16 @@ export const metadata: Metadata = {
   description:
     siteCopy["app_page"]["property_description_002"],
 
+  keywords: [
+    "Desai Systems",
+    "custom software development",
+    "web development",
+    "mobile app development",
+    "AI solutions",
+    "SaaS development",
+    "enterprise software",
+  ],
+
   alternates: {
     canonical: "/",
   },
@@ -61,6 +102,14 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageWebPageSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageBreadcrumbSchema) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageFaqSchema) }}

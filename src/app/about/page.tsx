@@ -83,6 +83,22 @@ const organizationSchema = {
   description:
     siteCopy["app_about_page"]["property_description_007"],
 
+  founder: {
+    "@type": "Person",
+    "@id": "https://desaisystems.com/about-us/#neel-desai",
+    name: "Neel Desai",
+    jobTitle: "Founder",
+    image: `${siteOrigin}/images/neel-desai.png`,
+    description: "Neel Desai is the founder of Desai Systems and an MCA graduate from CHARUSAT University.",
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "CHARUSAT University",
+    },
+    worksFor: {
+      "@id": "https://desaisystems.com/#organization",
+    },
+  },
+
   foundingLocation: {
     "@type": "Place",
     name: siteCopy["app_about_page"]["property_name_008"],
@@ -121,6 +137,43 @@ const aboutPageSchema = {
   about: {
     "@id": "https://desaisystems.com/#organization",
   },
+
+  mainEntity: {
+    "@id": "https://desaisystems.com/about-us/#neel-desai",
+  },
+};
+
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+
+  "@id": "https://desaisystems.com/about-us/#neel-desai-profile",
+
+  url: "https://desaisystems.com/about-us",
+
+  name: "Neel Desai - Founder of Desai Systems",
+
+  description: "Neel Desai is the founder of Desai Systems and an MCA graduate from CHARUSAT University.",
+
+  mainEntity: {
+    "@type": "Person",
+    "@id": "https://desaisystems.com/about-us/#neel-desai",
+    name: "Neel Desai",
+    alternateName: "Desai Systems Founder Neel Desai",
+    jobTitle: "Founder",
+    image: `${siteOrigin}/images/neel-desai.png`,
+    description: "Founder of Desai Systems and MCA graduate from CHARUSAT University.",
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "CHARUSAT University",
+    },
+    worksFor: {
+      "@type": "Organization",
+      "@id": "https://desaisystems.com/#organization",
+      name: "Desai Systems",
+      url: "https://desaisystems.com",
+    },
+  },
 };
 
 const breadcrumbSchema = {
@@ -157,6 +210,13 @@ export default function AboutPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(aboutPageSchema),
+        }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(personSchema),
         }}
       />
 
