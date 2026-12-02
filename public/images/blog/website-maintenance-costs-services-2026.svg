@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="cover-title cover-description">
+  <title id="cover-title">Website Maintenance in 2026</title>
+  <desc id="cover-description">Original illustration showing website monitoring, updates, backups, and ongoing care.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#081426"/>
+      <stop offset="1" stop-color="#172e4b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#55c3a8" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#55c3a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="1010" cy="220" r="360" fill="url(#glow)"/>
+  <path d="M0 558 570 0h110L110 630H0z" fill="#fff" opacity=".025"/>
+  <rect x="88" y="78" width="9" height="69" rx="5" fill="#55c3a8"/>
+  <text x="119" y="108" fill="#d0dced" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="2">WEBSITE COST AND PLANNING</text>
+  <text x="89" y="190" fill="#83aef4" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="2">DESAI SYSTEMS  /  INSIGHTS</text>
+  <text x="90" y="278" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700">Website Maintenance</text>
+  <text x="90" y="340" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700">in 2026: Costs, Services</text>
+  <text x="90" y="402" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700">and Why It Matters</text>
+  <text x="89" y="550" fill="#a9bad1" font-family="Arial,Helvetica,sans-serif" font-size="18">Keep your site secure, reliable, and ready for customers</text>
+  <rect x="790" y="82" width="345" height="462" rx="34" fill="#fff" opacity=".055" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+  <rect x="820" y="145" width="285" height="205" rx="20" fill="#13233b" stroke="#55c3a8" stroke-width="7"/>
+  <path d="M820 201h285" stroke="#55c3a8" stroke-width="7"/>
+  <circle cx="851" cy="173" r="7" fill="#83aef4"/>
+  <circle cx="876" cy="173" r="7" fill="#83aef4"/>
+  <circle cx="901" cy="173" r="7" fill="#83aef4"/>
+  <path d="M858 286h42l20-31 28 54 22-38h55" fill="none" stroke="#83aef4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1025" cy="271" r="7" fill="#55c3a8"/>
+  <rect x="820" y="382" width="285" height="95" rx="18" fill="#0f2036" stroke="#83aef4" stroke-width="3"/>
+  <path d="M861 425a35 35 0 0 1 61-23l10 12m0 0v-19m0 19h-19" fill="none" stroke="#55c3a8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1064 426a35 35 0 0 1-61 23l-10-12m0 0v19m0-19h19" fill="none" stroke="#83aef4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1088" cy="126" r="9" fill="#83aef4"/>
+  <circle cx="1101" cy="507" r="8" fill="#55c3a8"/>
+  <path d="M848 507h180" stroke="#d0dced" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/>
+</svg>
