@@ -49,18 +49,8 @@ export default function Hero() {
           </h1>
 
           <p className="mx-auto mt-8 max-w-3xl text-lg leading-8 text-gray-600 sm:text-xl">
-            {siteCopy["components_careers_Hero"]["text_004"]}<strong>{siteCopy["components_careers_Hero"]["text_005"]}</strong>{siteCopy["components_careers_Hero"]["text_006"]}<strong> {siteCopy["components_careers_Hero"]["text_007"]}</strong>{siteCopy["components_careers_Hero"]["text_008"]}<strong> {siteCopy["components_careers_Hero"]["text_009"]}</strong>{siteCopy["components_careers_Hero"]["text_010"]}<strong> {siteCopy["components_careers_Hero"]["text_011"]}</strong>{siteCopy["components_careers_Hero"]["text_012"]}<strong> {siteCopy["components_careers_Hero"]["text_013"]}</strong>{siteCopy["components_careers_Hero"]["text_014"]}</p>
-
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
-            {siteCopy["components_careers_Hero"]["list_001"].map((item) => (
-              <span
-                key={item}
-                className="rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-medium text-gray-700"
-              >
-                {item}
-              </span>
-            ))}
-          </div>
+            {siteCopy["components_careers_Hero"]["text_014"]}
+          </p>
 
           <div className="mt-12 flex flex-col justify-center gap-4 sm:flex-row">
             <Button
@@ -72,16 +62,13 @@ export default function Hero() {
               {siteCopy["components_careers_Hero"]["text_015"]}</Button>
 
             <ButtonLink
-              href="/contact-us"
+              href="mailto:hello@desaisystems.com?subject=Career%20enquiry%20-%20Desai%20Systems"
               variant="outline"
               size="lg"
             >
-              {siteCopy["components_careers_Hero"]["text_016"]}<ArrowRight size={18} />
+              Email a career enquiry<ArrowRight size={18} />
             </ButtonLink>
           </div>
-
-          <p className="mx-auto mt-8 max-w-3xl text-sm leading-7 text-gray-500">
-            {siteCopy["components_careers_Hero"]["text_017"]}</p>
         </div>
       </Container>
     </section>

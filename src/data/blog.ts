@@ -39,6 +39,9 @@ export type BlogPost = {
   excerpt: string;
   metaTitle: string;
   metaDescription: string;
+  author?: string;
+  reviewedAt?: string;
+  serviceLinks?: { label: string; href: string }[];
   coverImage: string;
   coverAlt: string;
   icon: LucideIcon;
@@ -127,6 +130,8 @@ const additionalBlogPosts: BlogPost[] = [
     metaTitle: "Website Maintenance in 2026: Costs and Services",
     metaDescription:
       "Learn what website maintenance includes, what affects its cost in 2026, how to compare support plans, and why regular updates protect your business website.",
+    author: "Neel Desai",
+    reviewedAt: "2026-12-02",
     coverImage: siteAssets.blogCover("website-maintenance-costs-services-2026"),
     coverAlt: "Illustration of website maintenance tasks including updates, backups, security, and monitoring",
     icon: RefreshCw,

@@ -186,6 +186,11 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               <p className="mt-6 text-lg leading-8 text-gray-600">
                 {service.introduction}
               </p>
+              {service.exampleEngagement && (
+                <p className="mt-6 rounded-2xl border border-blue-100 bg-blue-50 px-6 py-5 leading-7 text-gray-700">
+                  {service.exampleEngagement}
+                </p>
+              )}
             </div>
           </Container>
         </section>

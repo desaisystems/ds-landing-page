@@ -11,6 +11,10 @@ import { siteCopy } from "@/data/content/contact";
 
 export default function ContactForm() {
   const [loading, setLoading] = useState(false);
+  const [status, setStatus] = useState<{
+    kind: "success" | "error";
+    message: string;
+  } | null>(null);
   const [service, setService] = useState<string>(
     siteCopy["components_contact_ContactForm"]["interaction_default_service"],
   );
@@ -38,6 +42,7 @@ export default function ContactForm() {
     e.preventDefault();
 
     setLoading(true);
+    setStatus(null);
 
     try {
       await emailjs.send(
@@ -55,9 +60,11 @@ export default function ContactForm() {
         "OHaSVAUaCbEd-plOP",
       );
 
-      alert(
-        siteCopy["components_contact_ContactForm"]["interaction_success_message"],
-      );
+      setStatus({
+        kind: "success",
+        message:
+          siteCopy["components_contact_ContactForm"]["interaction_success_message"],
+      });
 
       setForm({
         name: siteCopy["components_contact_ContactForm"]["property_name_003"],
@@ -73,10 +80,12 @@ export default function ContactForm() {
         siteCopy["components_contact_ContactForm"]["interaction_default_budget"],
       );
     } catch (error) {
-      console.error(error);
-      alert(
-        siteCopy["components_contact_ContactForm"]["interaction_error_message"],
-      );
+      console.error("Contact form submission failed:", error);
+      setStatus({
+        kind: "error",
+        message:
+          siteCopy["components_contact_ContactForm"]["interaction_error_message"],
+      });
     } finally {
       setLoading(false);
     }
@@ -113,12 +122,14 @@ export default function ContactForm() {
         <div className="mx-auto mt-14 max-w-5xl rounded-3xl border border-gray-200 bg-white p-8 shadow-lg lg:p-12">
           <form onSubmit={handleSubmit} className="grid gap-6 md:grid-cols-2">
             <div>
-              <label className="mb-2 block font-semibold">{siteCopy["components_contact_ContactForm"]["text_008"]}</label>
+              <label htmlFor="contact-name" className="mb-2 block font-semibold">{siteCopy["components_contact_ContactForm"]["text_008"]}</label>
 
               <input
+                id="contact-name"
                 required
                 name="name"
                 type="text"
+                maxLength={120}
                 value={form.name}
                 onChange={handleChange}
                 placeholder={siteCopy["components_contact_ContactForm"]["attribute_009"]}
@@ -127,11 +138,13 @@ export default function ContactForm() {
             </div>
 
             <div>
-              <label className="mb-2 block font-semibold">{siteCopy["components_contact_ContactForm"]["text_010"]}</label>
+              <label htmlFor="contact-company" className="mb-2 block font-semibold">{siteCopy["components_contact_ContactForm"]["text_010"]}</label>
 
               <input
+                id="contact-company"
                 name="company"
                 type="text"
+                maxLength={160}
                 value={form.company}
                 onChange={handleChange}
                 placeholder={siteCopy["components_contact_ContactForm"]["attribute_011"]}
@@ -140,13 +153,15 @@ export default function ContactForm() {
             </div>
 
             <div>
-              <label className="mb-2 block font-semibold">
+              <label htmlFor="contact-email" className="mb-2 block font-semibold">
                 {siteCopy["components_contact_ContactForm"]["text_012"]}</label>
 
               <input
+                id="contact-email"
                 required
                 name="email"
                 type="email"
+                maxLength={254}
                 value={form.email}
                 onChange={handleChange}
                 placeholder={siteCopy["components_contact_ContactForm"]["attribute_013"]}
@@ -173,12 +188,14 @@ export default function ContactForm() {
             </div>
 
             <div className="md:col-span-2">
-              <label className="mb-2 block font-semibold">
+              <label htmlFor="contact-message" className="mb-2 block font-semibold">
                 {siteCopy["components_contact_ContactForm"]["text_016"]}</label>
 
               <textarea
+                id="contact-message"
                 required
                 name="message"
+                maxLength={5000}
                 value={form.message}
                 onChange={handleChange}
                 rows={6}
@@ -205,6 +222,19 @@ export default function ContactForm() {
                     ]}
               </Button>
             </div>
+            {status && (
+              <p
+                className={`md:col-span-2 rounded-xl px-4 py-3 ${
+                  status.kind === "success"
+                    ? "bg-green-50 text-green-800"
+                    : "bg-red-50 text-red-800"
+                }`}
+                role={status.kind === "error" ? "alert" : "status"}
+                aria-live="polite"
+              >
+                {status.message}
+              </p>
+            )}
           </form>
         </div>
 

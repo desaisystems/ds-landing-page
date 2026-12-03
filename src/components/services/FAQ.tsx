@@ -44,6 +44,7 @@ export default function FAQ() {
 
   return (
     <section
+      id="faq"
       className="bg-white py-12 sm:py-16 lg:py-20"
       aria-labelledby="faq-heading"
     >

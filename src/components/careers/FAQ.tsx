@@ -107,9 +107,6 @@ export default function FAQ() {
           })}
         </div>
 
-        {/* SEO */}
-        <div className="sr-only">
-          {siteCopy["components_careers_FAQ"]["text_004"]}</div>
       </Container>
     </section>
   );

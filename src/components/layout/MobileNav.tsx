@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Logo from "./Logo";
 import { Menu, X, ArrowRight } from "lucide-react";
@@ -12,17 +12,36 @@ import { siteCopy } from "@/data/content/shared";
 export default function MobileNav() {
   const [open, setOpen] = useState(false);
 
+  useEffect(() => {
+    function handleKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") {
+        setOpen(false);
+      }
+    }
+
+    document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
+  }, []);
+
   return (
     <>
       <button
         onClick={() => setOpen(!open)}
         className="rounded-xl p-2 transition hover:bg-gray-100 lg:hidden"
         aria-label={siteCopy["components_layout_MobileNav"]["attribute_001"]}
+        aria-expanded={open}
+        aria-controls="mobile-navigation"
       >
         {open ? <X size={28} /> : <Menu size={28} />}
       </button>
 
       <div
+        id="mobile-navigation"
+        role="dialog"
+        aria-label="Mobile navigation"
+        aria-modal={open || undefined}
+        aria-hidden={!open}
+        inert={!open}
         className={`fixed inset-0 top-0 left-0 h-screen w-screen bg-white z-[9999] overflow-y-auto transition-transform duration-300 lg:hidden ${
           open
             ? "translate-y-0 opacity-100"

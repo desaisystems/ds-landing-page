@@ -24,9 +24,8 @@ const reasons = [
     icon: Award,
   },
   {
-    title: siteCopy["components_services_WhyChooseUs"]["property_title_005"],
-    description:
-      siteCopy["components_services_WhyChooseUs"]["property_description_006"],
+    title: "Progress stays reviewable",
+    description: "Working outputs and milestones make it easier to test assumptions and decide what should happen next.",
     icon: ShieldCheck,
   },
   {

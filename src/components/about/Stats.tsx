@@ -13,42 +13,42 @@ import { siteCopy } from "@/data/content/about";
 const stats = [
   {
     icon: BriefcaseBusiness,
-    number: "50+",
+    number: "Plan",
     title: siteCopy["components_about_Stats"]["property_title_001"],
     description:
       siteCopy["components_about_Stats"]["property_description_002"],
   },
   {
     icon: Users,
-    number: "100%",
+    number: "Review",
     title: siteCopy["components_about_Stats"]["property_title_003"],
     description:
       siteCopy["components_about_Stats"]["property_description_004"],
   },
   {
     icon: Code2,
-    number: "15+",
+    number: "Select",
     title: siteCopy["components_about_Stats"]["property_title_005"],
     description:
       siteCopy["components_about_Stats"]["property_description_006"],
   },
   {
     icon: Globe,
-    number: "Global",
+    number: "Remote",
     title: siteCopy["components_about_Stats"]["property_title_007"],
     description:
       siteCopy["components_about_Stats"]["property_description_008"],
   },
   {
     icon: Award,
-    number: "Quality",
+    number: "Test",
     title: siteCopy["components_about_Stats"]["property_title_009"],
     description:
       siteCopy["components_about_Stats"]["property_description_010"],
   },
   {
     icon: Headset,
-    number: "24/7",
+    number: "Scope",
     title: siteCopy["components_about_Stats"]["property_title_011"],
     description:
       siteCopy["components_about_Stats"]["property_description_012"],

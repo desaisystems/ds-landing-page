@@ -59,7 +59,7 @@ export default function OpenPositions() {
             {siteCopy["components_careers_OpenPositions"]["text_006"]}</p>
 
           <ButtonLink
-            href="/contact-us"
+            href="mailto:hello@desaisystems.com?subject=Career%20enquiry%20-%20Desai%20Systems"
             className="mt-8"
             size="sm"
           >
@@ -67,9 +67,6 @@ export default function OpenPositions() {
           </ButtonLink>
         </div>
 
-        {/* SEO */}
-        <div className="sr-only">
-          {siteCopy["components_careers_OpenPositions"]["text_008"]}</div>
       </Container>
     </section>
   );

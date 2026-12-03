@@ -22,6 +22,7 @@ export type ServiceContent = {
   title: string;
   shortTitle: string;
   summary: string;
+  exampleEngagement?: string;
   icon: LucideIcon;
   image: string;
   imageAlt: string;
@@ -45,6 +46,8 @@ export const services: ServiceContent[] = [
     shortTitle: "Web Development",
     summary:
       "High-performance, responsive websites and web applications built around your users, business goals, and future growth.",
+    exampleEngagement:
+      "Example: replace a spreadsheet-based quote process with a responsive customer portal that validates requests, routes approvals, and gives staff a searchable record.",
     icon: CodeXml,
     image: siteAssets.services.webDevelopment,
     imageAlt:
@@ -201,6 +204,8 @@ export const services: ServiceContent[] = [
     shortTitle: "Mobile App Development",
     summary:
       "Native and cross-platform Android and iOS applications designed for useful features, reliable performance, and a thoughtful user experience.",
+    exampleEngagement:
+      "Example: give field staff an offline-ready app for assignments, inspections, photo capture, and synchronized status updates.",
     icon: Smartphone,
     image: siteAssets.services.mobileAppDevelopment,
     imageAlt:
@@ -357,6 +362,8 @@ export const services: ServiceContent[] = [
     shortTitle: "Cloud Solutions",
     summary:
       "Cloud infrastructure, migration, deployment, and DevOps practices designed to make your applications easier to operate and scale.",
+    exampleEngagement:
+      "Example: containerize an existing web application, separate staging and production, and add repeatable deployments with health and error monitoring.",
     icon: CloudCog,
     image: siteAssets.services.cloudSolutions,
     imageAlt:
@@ -513,6 +520,8 @@ export const services: ServiceContent[] = [
     shortTitle: "UI/UX Design",
     summary:
       "User-centered product design that makes digital experiences easier to understand, navigate, and use.",
+    exampleEngagement:
+      "Example: map a self-service onboarding journey, test the highest-friction screens, and deliver a tested interface specification for development.",
     icon: PanelsTopLeft,
     image: siteAssets.services.uiUxDesign,
     imageAlt:
@@ -669,6 +678,8 @@ export const services: ServiceContent[] = [
     shortTitle: "AI & Machine Learning",
     summary:
       "Practical AI features and machine learning workflows that address a defined business need and fit into your existing product.",
+    exampleEngagement:
+      "Example: prototype a document-review assistant with source citations, confidence signals, access controls, and a clear escalation path.",
     icon: BrainCircuit,
     image: siteAssets.services.aiMachineLearning,
     imageAlt:
@@ -825,6 +836,8 @@ export const services: ServiceContent[] = [
     shortTitle: "CMS Development",
     summary:
       "Flexible content management systems that help your team publish and maintain website content without routine developer involvement.",
+    exampleEngagement:
+      "Example: replace a slow, inconsistent company site with a structured CMS covering approvals, reusable page blocks, media, and preview.",
     icon: Files,
     image: siteAssets.services.cmsDevelopment,
     imageAlt:
@@ -981,6 +994,8 @@ export const services: ServiceContent[] = [
     shortTitle: "E-Commerce Development",
     summary:
       "Secure online shopping experiences with product discovery, checkout, payment integrations, inventory workflows, and order management.",
+    exampleEngagement:
+      "Example: improve a product catalog and checkout by connecting inventory, payment, order status, returns, and customer notifications.",
     icon: Store,
     image: siteAssets.services.ecommerceDevelopment,
     imageAlt:
@@ -1137,6 +1152,8 @@ export const services: ServiceContent[] = [
     shortTitle: "CRM & ERP Solutions",
     summary:
       "Custom customer and business operations software that brings important data, processes, and teams into a more connected workflow.",
+    exampleEngagement:
+      "Example: replace disconnected spreadsheets with role-based leads, approvals, audit history, reporting, and integrations to existing systems.",
     icon: Workflow,
     image: siteAssets.services.crmErpSolutions,
     imageAlt:
@@ -1293,6 +1310,8 @@ export const services: ServiceContent[] = [
     shortTitle: "SaaS Product Development",
     summary:
       "End-to-end SaaS product engineering, from validating core workflows through building a maintainable, subscription-ready application.",
+    exampleEngagement:
+      "Example: define a focused MVP for team work management, including account setup, roles, billing, core workflows, analytics, and a support handover.",
     icon: Blocks,
     image: siteAssets.services.saasProductDevelopment,
     imageAlt:

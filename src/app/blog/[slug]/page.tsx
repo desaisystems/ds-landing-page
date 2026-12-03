@@ -56,7 +56,7 @@ export async function generateMetadata({
       description: post.metaDescription,
       url,
       publishedTime: post.publishedAt,
-      authors: [sharedCopy["app_layout"]["property_name_002"]],
+      authors: [post.author ?? sharedCopy["app_layout"]["property_name_002"]],
     }),
   };
 }
@@ -72,6 +72,30 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const topic = getBlogTopic(post.topic);
   const relatedPosts = getRelatedPosts(post);
   const url = `${siteUrl}/blogs/${post.slug}`;
+  const authorName = post.author ?? sharedCopy["app_layout"]["property_name_002"];
+  const reviewedAt = post.reviewedAt;
+
+  const serviceLinkMap: Record<string, { label: string; href: string }[]> = {
+    "business-website-strategy": [{ label: "Web Development", href: "/services/web-development" }],
+    "website-cost-planning": [{ label: "Web Development", href: "/services/web-development" }],
+    "website-design-and-content": [{ label: "UI/UX Design", href: "/services/ui-ux-design" }],
+    "website-platforms-and-development": [{ label: "Web Development", href: "/services/web-development" }],
+    "mobile-app-development": [{ label: "Mobile App Development", href: "/services/mobile-app-development" }],
+    "custom-software-development": [{ label: "CRM & ERP Solutions", href: "/services/crm-erp-solutions" }],
+    "crm-erp-business-automation": [{ label: "CRM & ERP Solutions", href: "/services/crm-erp-solutions" }],
+    "ecommerce-and-saas": [
+      { label: "E-Commerce Development", href: "/services/ecommerce-development" },
+      { label: "SaaS Product Development", href: "/services/saas-product-development" },
+    ],
+    "ai-cloud-technology-trends": [
+      { label: "AI & Machine Learning", href: "/services/ai-machine-learning" },
+      { label: "Cloud Solutions", href: "/services/cloud-solutions" },
+    ],
+  };
+  const serviceLinks =
+    post.serviceLinks ?? serviceLinkMap[post.topic] ?? [
+      { label: "Software Development Services", href: "/services" },
+    ];
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -81,11 +105,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     description: post.metaDescription,
     image: [`${siteUrl}${post.coverImage}`],
     datePublished: post.publishedAt,
-    dateModified: post.publishedAt,
+    dateModified: reviewedAt ?? post.publishedAt,
     author: {
-      "@type": "Organization",
-      name: siteCopy["app_blog_slug_page"]["property_name_002"],
-      url: siteUrl,
+      "@type": post.author ? "Person" : "Organization",
+      name: authorName,
     },
     publisher: {
       "@id": `${siteUrl}/#organization`,
@@ -169,7 +192,17 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                     )}
                   </time>
                   <span>{post.readingMinutes} {siteCopy["app_blog_slug_page"]["text_009"]}</span>
-                  <span>{siteCopy["app_blog_slug_page"]["text_010"]}</span>
+                  <span>
+                    {post.author ? `By ${authorName}` : `Published by ${authorName}`}
+                  </span>
+                  {reviewedAt && (
+                    <time dateTime={reviewedAt}>
+                      Reviewed {new Date(`${reviewedAt}T12:00:00`).toLocaleDateString(
+                        "en-IN",
+                        { day: "numeric", month: "long", year: "numeric" },
+                      )}
+                    </time>
+                  )}
                 </div>
                 <div className="relative mt-9 aspect-[16/8] overflow-hidden rounded-3xl bg-white shadow-lg ring-1 ring-blue-100">
                   <Image
@@ -207,6 +240,32 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                         {takeaway}
                       </li>
                     ))}
+                  </ul>
+                </aside>
+
+                <aside className="mt-6 rounded-2xl border border-gray-200 p-6">
+                  <h2 className="text-lg font-bold text-[var(--ds-desai)]">
+                    Relevant services and project guidance
+                  </h2>
+                  <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-3">
+                    {serviceLinks.map((link) => (
+                      <li key={link.href}>
+                        <Link
+                          href={link.href}
+                          className="font-semibold text-[var(--ds-systems)] underline underline-offset-4"
+                        >
+                          {link.label}
+                        </Link>
+                      </li>
+                    ))}
+                    <li>
+                      <Link
+                        href="/services#faq"
+                        className="font-semibold text-[var(--ds-systems)] underline underline-offset-4"
+                      >
+                        Service FAQs
+                      </Link>
+                    </li>
                   </ul>
                 </aside>
 

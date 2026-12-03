@@ -71,6 +71,11 @@ export default function ServicesGrid() {
                   <p className="mt-4 leading-7 text-gray-600">
                     {service.summary}
                   </p>
+                  {service.exampleEngagement && (
+                    <p className="mt-4 border-t border-gray-100 pt-4 text-sm leading-6 text-gray-500">
+                      {service.exampleEngagement}
+                    </p>
+                  )}
 
                   <span className="mt-6 inline-flex font-semibold text-[var(--ds-systems)]">
                     {siteCopy["components_services_ServicesGrid"]["text_004"]}<span className="ml-2" aria-hidden="true">

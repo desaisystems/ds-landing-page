@@ -4,14 +4,8 @@ import { createSocialMetadata } from "@/lib/seo";
 
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
 import Hero from "@/components/careers/Hero";
-import WhyJoin from "@/components/careers/WhyJoin";
-import LifeAtDesai from "@/components/careers/LifeAtDesai";
-import Technologies from "@/components/careers/Technologies";
 import OpenPositions from "@/components/careers/OpenPositions";
-import HiringProcess from "@/components/careers/HiringProcess";
-import Benefits from "@/components/careers/Benefits";
 import FAQ from "@/components/careers/FAQ";
-import CTA from "@/components/careers/CTA";
 import Footer from "@/components/sections/Footer";
 import { siteCopy } from "@/data/content/careers";
 
@@ -166,14 +160,8 @@ export default function CareersPage() {
       <main>
         <Breadcrumbs items={[{ label: siteCopy["app_careers_page"]["property_label_012"], href: "/" }, { label: siteCopy["app_careers_page"]["property_label_013"] }]} />
         <Hero />
-        <WhyJoin />
-        <LifeAtDesai />
-        <Technologies />
         <OpenPositions />
-        <HiringProcess />
-        <Benefits />
         <FAQ />
-        <CTA />
       </main>
 
       <Footer />

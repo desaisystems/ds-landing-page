@@ -29,6 +29,12 @@ export default function BlogPostCard({ post }: BlogPostCardProps) {
         <div className="p-6 sm:p-7">
           <span className="text-sm font-semibold text-[var(--ds-systems)]">
             {post.readingMinutes} {siteCopy["components_blog_BlogPostCard"]["text_001"]}</span>
+          <span className="mt-2 block text-xs text-gray-500">
+            {post.author ? `By ${post.author}` : "Published by Desai Systems"}
+            {post.reviewedAt && (
+              <> · Reviewed {new Date(`${post.reviewedAt}T12:00:00`).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}</>
+            )}
+          </span>
           <h3 className="mt-3 text-xl font-bold leading-snug text-[var(--ds-desai)] group-hover:text-[var(--ds-systems)]">
             {post.title}
           </h3>
