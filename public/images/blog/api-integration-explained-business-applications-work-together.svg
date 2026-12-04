@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="cover-title cover-description">
+  <title id="cover-title">API Integration Explained</title>
+  <desc id="cover-description">Original illustration of business applications exchanging data through a central API integration layer.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#081426"/>
+      <stop offset="1" stop-color="#172e4b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#55c3a8" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#55c3a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="1010" cy="220" r="360" fill="url(#glow)"/>
+  <path d="M0 558 570 0h110L110 630H0z" fill="#fff" opacity=".025"/>
+  <rect x="88" y="78" width="9" height="69" rx="5" fill="#55c3a8"/>
+  <text x="119" y="108" fill="#d0dced" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="2">CUSTOM SOFTWARE AND AUTOMATION</text>
+  <text x="89" y="190" fill="#83aef4" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="2">DESAI SYSTEMS  /  INSIGHTS</text>
+  <text x="90" y="278" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700">API Integration Explained</text>
+  <text x="90" y="340" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700">How Business Applications</text>
+  <text x="90" y="402" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700">Work Together</text>
+  <text x="89" y="550" fill="#a9bad1" font-family="Arial,Helvetica,sans-serif" font-size="18">Connect data, workflows, and actions across systems</text>
+  <rect x="750" y="92" width="365" height="438" rx="34" fill="#fff" opacity=".055" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+  <rect x="884" y="242" width="104" height="104" rx="24" fill="#55c3a8"/>
+  <path d="M918 278h36v36h-36z" fill="none" stroke="#081426" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M930 278v-16m12 16v-16m12 16v-16M930 314v16m12-16v16m12-16v16" fill="none" stroke="#081426" stroke-width="7" stroke-linecap="round"/>
+  <rect x="790" y="135" width="112" height="72" rx="16" fill="#13233b" stroke="#83aef4" stroke-width="4"/>
+  <text x="846" y="178" text-anchor="middle" fill="#d0dced" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">CRM</text>
+  <rect x="990" y="135" width="112" height="72" rx="16" fill="#13233b" stroke="#83aef4" stroke-width="4"/>
+  <text x="1046" y="178" text-anchor="middle" fill="#d0dced" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">ERP</text>
+  <rect x="790" y="410" width="112" height="72" rx="16" fill="#13233b" stroke="#83aef4" stroke-width="4"/>
+  <text x="846" y="453" text-anchor="middle" fill="#d0dced" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">PAYMENTS</text>
+  <rect x="990" y="410" width="112" height="72" rx="16" fill="#13233b" stroke="#83aef4" stroke-width="4"/>
+  <text x="1046" y="453" text-anchor="middle" fill="#d0dced" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">STORE</text>
+  <path d="M846 207v35l90 24M1046 207v35l-58 24M846 410v-35l90-24M1046 410v-35l-58-24" fill="none" stroke="#83aef4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="936" cy="266" r="7" fill="#55c3a8"/>
+  <circle cx="988" cy="266" r="7" fill="#55c3a8"/>
+  <circle cx="936" cy="322" r="7" fill="#55c3a8"/>
+  <circle cx="988" cy="322" r="7" fill="#55c3a8"/>
+  <circle cx="1088" cy="126" r="9" fill="#83aef4"/>
+  <circle cx="1101" cy="507" r="8" fill="#55c3a8"/>
+</svg>
