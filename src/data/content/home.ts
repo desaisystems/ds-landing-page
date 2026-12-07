@@ -68,10 +68,10 @@ export const siteCopy = {
     "property_category_019": "Full Stack Web Application",
   },
   "components_sections_Hero": {
-    "text_001": "Software Partner for Growing Businesses",
-    "text_002": "Turn Your Business",
-    "text_003": "Challenges Into Digital",
-    "text_004": "Solutions.",
+    "text_001": "Software Development Company for Growing Businesses",
+    "text_002": "Custom Software",
+    "text_003": "Built for Your Business",
+    "text_004": "Goals.",
     "text_005": "We work with startups and established businesses to plan, design, and build software that improves operations, serves customers better, and supports sustainable growth.",
     "text_006": "Get a Free Quote",
     "expression_007": " ",
@@ -164,9 +164,9 @@ export const siteCopy = {
     "text_015": "We focus on your priorities, communicate openly, and build around the outcomes that matter to your customers and team.",
   },
   "app_page": {
-    "property_title_001": "Custom Software for Business Growth | Desai Systems",
-    "property_description_002": "Partner with Desai Systems to build custom websites, mobile apps, AI solutions, SaaS products, and enterprise software for your business goals.",
-    "property_title_003": "Custom Software for Business Growth | Desai Systems",
-    "property_description_004": "Desai Systems helps startups and businesses plan, design, and build scalable digital products through transparent software development.",
+    "property_title_001": "Software Development Company in India | Desai Systems",
+    "property_description_002": "Desai Systems is a software development company in India building custom websites, mobile apps, AI solutions, SaaS products, CRM/ERP systems, and enterprise software.",
+    "property_title_003": "Software Development Company in India | Desai Systems",
+    "property_description_004": "Desai Systems is a software development company helping startups and businesses plan, design, and build secure, scalable digital products.",
   },
 } as const;

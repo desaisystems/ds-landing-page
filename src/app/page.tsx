@@ -80,6 +80,8 @@ export const metadata: Metadata = {
 
   keywords: [
     "Desai Systems",
+    "software development company",
+    "software development company in India",
     "custom software development",
     "web development",
     "mobile app development",

@@ -45,10 +45,10 @@ export const siteCopy = {
     "text_002": "/",
   },
   "app_layout": {
-    "property_description_001": "India-based Desai Systems builds custom software for businesses in Ahmedabad, Vadodara, Anand, Nadiad, across Gujarat, India, and worldwide—working remotely.",
+    "property_description_001": "Desai Systems is a software development company in India building custom software for businesses in Ahmedabad, Vadodara, Anand, Nadiad, across Gujarat, and worldwide.",
     "property_name_002": "Desai Systems",
     "property_title_003": "Custom Software Development Company in India | Desai Systems",
-    "property_description_004": "India-based Desai Systems builds custom software for businesses in Ahmedabad, Vadodara, Anand, Nadiad, across Gujarat, India, and worldwide—working remotely.",
+    "property_description_004": "Desai Systems is a software development company in India building custom software for businesses in Ahmedabad, Vadodara, Anand, Nadiad, across Gujarat, and worldwide.",
     "property_name_005": "Desai Systems",
     "property_description_006": "Desai Systems is a custom software development company providing web development, mobile app development, AI solutions, cloud software, SaaS development, enterprise applications, UI/UX design, CRM & ERP development, and software consulting.",
     "property_name_007": "India",
